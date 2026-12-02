@@ -37402,6 +37402,7 @@ var BEN_DICT = {
 var ON = false, applying = false;
 var converted = []; // 変換済み要素（オフ時の復元用）
 var claimed = new Set(); // 変換済み要素が占有したテキストノード（親の二重変換を防ぐ）
+var lastRestore = []; // オフ直後の遅延復元スイープ用スナップショット
 function sSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 function sGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
 // v2 候補：文章を持つ要素は全部候補にする。
@@ -37513,6 +37514,11 @@ function applyConvert(el, segs, bm, target){
       if(before && after && before.seg === after.seg && segs[before.seg].ruby) return false;
     }
   }
+  // v3: 復元用に、変換前の innerHTML と要素全体の組み立てテキストも控える（初回のみ）。
+  // サイト側スクリプトが innerHTML 往復などでテキストノードを差し替えると、ノード単位の
+  // 復元が空振りして変換文が残るため、オフ時はスナップショットで照合して直す。
+  var snapHtml = el.innerHTML;
+  var fullText = buildMap(segments(el)).text;
   var saved = segs.map(function(sg){ return { node: sg.node, val: sg.node.nodeValue }; });
   var created = [];
   for(h = hunks.length-1; h >= 0; h--){
@@ -37551,7 +37557,7 @@ function applyConvert(el, segs, bm, target){
         var nd = segs[bfr.seg].node;
         nd.nodeValue = nd.nodeValue.slice(0, bfr.off+1) + hk2.txt + nd.nodeValue.slice(bfr.off+1);
         placed = true;
-      } else if(aft && !segs[aft.seg].ruby){
+      } else if(aft && !segs[aft.seg].node){
         var nd2 = segs[aft.seg].node;
         nd2.nodeValue = nd2.nodeValue.slice(0, aft.off) + hk2.txt + nd2.nodeValue.slice(aft.off);
         placed = true;
@@ -37569,7 +37575,7 @@ function applyConvert(el, segs, bm, target){
   }
   segs.forEach(function(sg){ claimed.add(sg.node); });
   created.forEach(function(n){ claimed.add(n); });
-  el._ben = { saved: saved, created: created };
+  el._ben = { saved: saved, created: created, html: snapHtml, fullText: fullText, target: target };
   converted.push(el);
   return true;
 }
@@ -37615,8 +37621,26 @@ function tryConvert(el){
   }
 }
 function depth(e){ var d = 0; while(e.parentNode){ d++; e = e.parentNode; } return d; }
-function processRoot(root){
+// v3: claim の棚卸し。_ben を持つ要素の中にいるノードの claim だけが有効。
+// サイト側がノードを移動・再利用して claim だけ残ったノードは、ここで解放する
+// （遅延カードの流し込み先で「先祖が claim 済み」と誤判定して取りこぼすのを防ぐ）。
+function refreshClaims(root){
+  if(!claimed.size || !root || root.nodeType !== 1) return;
+  var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  var n;
+  while(n = walker.nextNode()){
+    if(!claimed.has(n)) continue;
+    var p = n.parentNode, owned = false;
+    while(p){ if(p._ben){ owned = true; break; } p = p.parentNode; }
+    if(!owned) claimed.delete(n);
+  }
+}
+function cleanupClaims(){
+  claimed.forEach(function(n){ if(!n.isConnected) claimed.delete(n); });
+}
+function processRoot(root, fresh){
   if(!ON || !root) return;
+  if(fresh) refreshClaims(root);
   var els = [];
   if(root.nodeType === 1){
     if(isCand(root)) els.push(root);
@@ -37627,21 +37651,55 @@ function processRoot(root){
   } else if(root.nodeType === 3 && root.parentNode && isCand(root.parentNode)){
     els.push(root.parentNode);
   }
-  els.sort(function(a, b){ return depth(a) - depth(b); }); // 浅い要素から（親の全文変換を優先し、成功したら部分木を占有。親が発火しなかった要素の子は後続で個別に試す）
+  // v3: summary は独立に扱う。summary の中身（見出し・要約などの子候補）を先に処理し、
+  // 中でどれも発火しなかった場合だけ summary 全体を試す。summary を含む先祖候補は
+  // 最後に回し、claim 済みの summary 内ノードを理由に全体ごと飲み込ませない。
+  var summaries = [], inner = [], rest = [];
+  els.forEach(function(el){
+    if(el.nodeName === "SUMMARY") summaries.push(el);
+    else if(el.closest && el.closest("summary")) inner.push(el);
+    else rest.push(el);
+  });
+  summaries.sort(function(a, b){ return depth(b) - depth(a); });
+  inner.sort(function(a, b){ return depth(a) - depth(b); }); // summary 内は浅い要素から（従来の規則どおり）
+  rest.sort(function(a, b){ return depth(a) - depth(b); }); // 浅い要素から（親の全文変換を優先し、成功したら部分木を占有。親が発火しなかった要素の子は後続で個別に試す）
   applying = true;
   try{
-    els.forEach(function(el){
+    inner.forEach(function(el){
+      if(isExcluded(el)) return;
+      tryConvert(el);
+    });
+    summaries.forEach(function(el){
+      if(isExcluded(el) || el._ben) return;
+      var fired = false, desc = el.querySelectorAll("*");
+      for(var i = 0; i < desc.length; i++) if(desc[i]._ben){ fired = true; break; }
+      if(!fired) tryConvert(el);
+    });
+    rest.forEach(function(el){
       if(isExcluded(el)) return;
       tryConvert(el);
     });
   } finally { applying = false; }
 }
+function restoreSweep(snaps){
+  // ノード単位で戻らなかった要素（サイト側がノードを差し替えた等）を、控えた innerHTML で戻す。
+  // 浅い要素から：先祖を戻すと子孫は元の姿で作り直されるため、子孫側の控えは自然に不要になる。
+  var sorted = snaps.slice().sort(function(a, b){ return depth(a.el) - depth(b.el); });
+  sorted.forEach(function(s){
+    var el = s.el;
+    if(!el.isConnected) return;
+    var now = buildMap(segments(el)).text;
+    if(now !== s.text) el.innerHTML = s.html;
+  });
+}
 function restoreAll(){
   applying = true;
   try{
+    var snaps = [];
     for(var i = converted.length-1; i >= 0; i--){
       var el = converted[i], st = el._ben;
       if(st){
+        snaps.push({ el: el, html: st.html, text: st.fullText });
         st.saved.forEach(function(s){ s.node.nodeValue = s.val; });
         st.created.forEach(function(n){ if(n.parentNode) n.parentNode.removeChild(n); });
         delete el._ben;
@@ -37649,42 +37707,83 @@ function restoreAll(){
     }
     converted = [];
     claimed.clear();
+    restoreSweep(snaps);
+    lastRestore = snaps;
+    // オフ直後にサイト側スクリプトが描き直しても残らないよう、遅延スイープも回す
+    [60, 350, 1000].forEach(function(ms){
+      setTimeout(function(){ if(!ON && lastRestore.length) restoreSweep(lastRestore); }, ms);
+    });
   } finally { applying = false; }
 }
 function syncBtn(){
   var b = document.getElementById("benBtn");
   if(b){ b.textContent = ON ? "オン" : "オフ"; b.classList.toggle("on", ON); b.setAttribute("aria-pressed", ON); }
 }
+function scheduleFullPasses(){
+  // 読み込み直後・オン直後は、サイト側の遅延描画（自動で開くカード等）に追いつくため
+  // 全体パスを時間差で回す。変換済み要素は _ben で冪等にスキップされる。
+  [400, 1200, 3000].forEach(function(ms){
+    setTimeout(function(){ if(ON){ cleanupClaims(); processRoot(document.body, true); } }, ms);
+  });
+}
 window.toggleBen = function(){
   ON = !ON;
   document.body.classList.toggle("ben", ON);
   syncBtn();
   sSet("maruto_ben", ON ? "1" : "0");
-  if(ON){ processRoot(document.body); startObs(); }
+  if(ON){ lastRestore = []; processRoot(document.body); startObs(); scheduleFullPasses(); }
   else { stopObs(); restoreAll(); }
 };
 var mo = new MutationObserver(function(muts){
   if(!ON || applying) return;
-  var roots = [];
+  var seen = new Set(), roots = [];
+  function push(r){ if(r && !seen.has(r)){ seen.add(r); roots.push(r); } }
   muts.forEach(function(mu){
     if(mu.type === "characterData"){
-      if(mu.target.parentNode) roots.push(mu.target.parentNode);
+      push(mu.target.parentNode);
     } else {
       mu.addedNodes.forEach(function(n){
-        if(n.nodeType === 1) roots.push(n);
-        else if(n.nodeType === 3 && n.parentNode) roots.push(n.parentNode);
+        if(n.nodeType === 1) push(n);
+        else if(n.nodeType === 3) push(n.parentNode);
       });
     }
   });
+  // v3: 重複を落としてから包含で間引く（v2 は重複した要素自身を contains の反射性で落としていた）
   roots = roots.filter(function(r, i){
     return roots.every(function(o, j){ return i === j || !o.contains(r); });
   });
-  roots.forEach(function(r){ processRoot(r); });
+  roots.forEach(function(r){
+    try{ processRoot(r, true); }catch(e){}
+  });
 });
 function startObs(){
   if(document.body) mo.observe(document.body, { childList: true, subtree: true, characterData: true });
 }
 function stopObs(){ mo.disconnect(); }
+// v3: カードや details が「オンの後」に開かれた場合の取りこぼし対策。
+// 開く操作を capture で拾い、流し込み・再描画が落ち着く頃に開いた部分木へパスを回す。
+function laterPass(targetFn){
+  [60, 350].forEach(function(ms){
+    setTimeout(function(){
+      if(!ON) return;
+      var t = targetFn();
+      if(t) processRoot(t, true);
+    }, ms);
+  });
+}
+document.addEventListener("toggle", function(e){
+  if(!ON) return;
+  var t = e.target;
+  if(t && t.nodeName === "DETAILS") laterPass(function(){ return t; });
+}, true);
+document.addEventListener("click", function(e){
+  if(!ON) return;
+  var c = e.target && e.target.closest ? e.target.closest(".cat[data-cat]") : null;
+  if(c){
+    var id = c.getAttribute("data-cat");
+    laterPass(function(){ return document.getElementById(id) || document.body; });
+  }
+}, true);
 function init(){
   if(sGet("maruto_ben") === "1"){
     ON = true;
@@ -37692,6 +37791,7 @@ function init(){
     syncBtn();
     processRoot(document.body);
     startObs();
+    scheduleFullPasses();
   }
 }
 if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
