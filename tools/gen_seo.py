@@ -44,6 +44,36 @@ for cid,body in re.findall(r'<script type="text/html" id="lazy-([^"]+)">(.*?)</s
     b=re.sub(r'(src|href)="(?!https?:|data:|#|/|mailto:|tel:)([^"]+)"',r'\1="../\2"',b)
     cards.append((cid,title,desc,b))
 
+# 読み物なのに lazy でない2枚（まだ分からないこと・議員名鑑）も1ページにする
+def static_sec(cid):
+    i=s.index(f'id="{cid}"'); st=s.rfind('<section',0,i); d=0
+    for mm in re.finditer(r'<section\b|</section>',s[st:]):
+        d+=1 if mm.group()=='<section' else -1
+        if d==0: return s[st:st+mm.end()]
+for cid in ['shukudai','meikan']:
+    b=noruby(static_sec(cid))
+    b=re.sub(r'^<section[^>]*>|</section>$','',b)
+    if cid=='meikan':
+        items=re.findall(r"'([^']+)'",re.search(r'const MK_ITEMS=\[(.*?)\];',s,re.S).group(1))
+        mem=re.findall(r"\['([^']+)','([^']+)','([^']+)'\]",re.search(r'const MEIKAN=\[(.*?)\];',s,re.S).group(1))
+        mk={'o':'◯ 賛成','x':'× 反対','/':'／ 議長'}
+        grid=''.join(f'<details><summary>{html.escape(n)}（{html.escape(k)}）</summary>'+''.join(f'<div>{html.escape(items[j])}：{mk.get(c,c)}</div>' for j,c in enumerate(v))+'</details>' for n,k,v in mem)
+        b=b.replace('<div class="meikan-grid" id="mkGrid"></div>',grid)
+        b=re.sub(r'<div class="jtabs" id="mkTabs"[^>]*></div>','',b)
+    m=re.search(r'<h2[^>]*>(.*?)</h2>',b,re.S); title=text(m.group(1))
+    note=re.search(r'<span class="note">(.*?)</span>',b,re.S)
+    intro=re.search(r'<p class="sub"[^>]*>(.*?)</p>',b,re.S)
+    desc=(text(note.group(1))+'。' if note else '')+(text(intro.group(1)) if intro else '')
+    desc=(desc[:118]+'…') if len(desc)>120 else desc
+    b=re.sub(r'<div class="sec-head[^"]*"[^>]*>.*?</div>','',b,count=1,flags=re.S)
+    b=re.sub(r'<button[^>]*class="cat-close"[^>]*>.*?</button>','',b,flags=re.S)
+    b=re.sub(r'<div class="money-tabs".*?</div>','',b,count=1,flags=re.S)
+    b=re.sub(r'\son[a-z]+="[^"]*"','',b)
+    b=re.sub(r'<script.*?</script>','',b,flags=re.S)
+    b=re.sub(r'href="#([A-Za-z0-9_-]+)"',lambda mm:f'href="{BASE}#{mm.group(1)}"',b)
+    b=re.sub(r'(src|href)="(?!https?:|data:|#|/|mailto:|tel:)([^"]+)"',r'\1="../\2"',b)
+    cards.append((cid,title,desc,b))
+
 CSS='''body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f4ec;color:#1e2733;line-height:1.8}
 .w{max-width:760px;margin:0 auto;padding:16px}
 a{color:#9a7420}
