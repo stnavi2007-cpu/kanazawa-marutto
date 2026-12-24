@@ -7,6 +7,7 @@
 判定:
   - 削除されたキーごとに、同じ変更で追加されたキーの中から「差し替え先」を探す。
     (1) 書き出し20文字が同じ、または (2) difflib の類似度が0.6以上、のどちらかに当たれば差し替え。
+  - 変更前の本文（辞書の外）にキーの文がどこにも無い削除は、使われていない辞書の掃除として合格扱い。
   - 差し替え先が見つからない削除が1件でもあれば「不合格」（終了コード1）。
   - 差し替えの組は、記録ファイル（既定: tools/ben_replacements.log）に1行ずつ追記する。
 """
@@ -26,6 +27,13 @@ def load_ben(path):
     if not m:
         sys.exit(f'BEN_DICT が見つかりません: {path}')
     return json.loads(m.group(1))
+
+
+def body_text(path):
+    s = open(path, encoding='utf-8').read()
+    s = re.sub(r'var BEN_DICT = \{.*?\};\n', '', s, flags=re.S)
+    s = re.sub(r'<rt>.*?</rt>|<rp>.*?</rp>', '', s, flags=re.S)
+    return re.sub(r'<[^>]+>', '', s)
 
 
 def best_match(key, candidates):
@@ -49,10 +57,16 @@ def main():
     deleted = [k for k in old if k not in new]
     added = [k for k in new if k not in old]
     changed = [k for k in old if k in new and old[k] != new[k]]
-    pairs, missing = [], []
+    pairs, missing, orphans = [], [], []
+    old_body = body_text(sys.argv[1])
     for k in deleted:
         c, r, why = best_match(k, added)
-        (pairs if c else missing).append((k, c, why, r))
+        if c:
+            pairs.append((k, c, why, r))
+        elif k not in old_body:
+            orphans.append(k)
+        else:
+            missing.append((k, c, why, r))
     now = datetime.now(timezone(timedelta(hours=9))).strftime('%Y-%m-%d %H:%M JST')
     with open(log, 'a', encoding='utf-8') as f:
         for k, c, why, _ in pairs:
@@ -62,6 +76,9 @@ def main():
     print(f'差し替え: {len(pairs)}件（記録: {log}）')
     for k, c, why, _ in pairs:
         print(f'  ✓ [{why}] {k[:40]} → {c[:40]}')
+    print(f'本文で使われていない辞書の掃除: {len(orphans)}件')
+    for k in orphans:
+        print(f'  ・ {k[:40]}')
     print(f'差し替え先のない削除: {len(missing)}件')
     for k, _, _, r in missing:
         print(f'  ✖ （最も近い類似度{r:.2f}） {k[:60]}')
