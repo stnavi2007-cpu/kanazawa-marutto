@@ -34,7 +34,7 @@ ALLOW = os.path.join(HERE, 'ben_allow.json')
 BAD_FORMS = [
     (r'[たっ]げん', '過去形＋げん（なってん／なったんや にする）'),
     (r'(?<![ぁ-ん])だげん', '過去形＋げん'),
-    (r'(あり|分かり|わかり|減り|まとまり|作り|贈り|送り|見つかり|なり|入り|取り|乗り|残り|終わり|始まり|決まり|変わり|集まり|広がり|上がり|下がり|かかり|掛かり|頑張り|守り|祭り|切り|配り|座り|移り|語り|戻り|走り|知り|帰り|通り|渡り|参り|至り|当たり|加わり|関わり|伝わり|携わり|向かい|払い|言い|思い|使い|会い|買い|習い|願い|行い|歌い|戦い|笑い|手伝い|洗い|拾い|会い|持ち|立ち|勝ち|待ち|打ち|保ち|育ち|相次ぎ|泳ぎ|急ぎ|稼ぎ|継ぎ|読み|住み|進み|込み|休み|済み|頼み|盛り込み|生み|悩み|望み|飲み|編み|喜び|選び|呼び|学び|遊び|並び|結び|運び|死に)てん', '五段動詞の過去のまちがい（例：ありてん→あってん、相次ぎてん→相次いでん）'),
+    (r'(上回り|下回り|回り|振り返り|張り|祈り|譲り|握り|眠り|あり|分かり|わかり|減り|まとまり|作り|贈り|送り|見つかり|なり|入り|取り|乗り|残り|終わり|始まり|決まり|変わり|集まり|広がり|上がり|下がり|かかり|掛かり|頑張り|守り|祭り|切り|配り|座り|移り|語り|戻り|走り|知り|帰り|通り|渡り|参り|至り|当たり|加わり|関わり|伝わり|携わり|向かい|払い|言い|思い|使い|会い|買い|習い|願い|行い|歌い|戦い|笑い|手伝い|洗い|拾い|会い|持ち|立ち|勝ち|待ち|打ち|保ち|育ち|相次ぎ|泳ぎ|急ぎ|稼ぎ|継ぎ|読み|住み|進み|込み|休み|済み|頼み|盛り込み|生み|悩み|望み|飲み|編み|喜び|選び|呼び|学び|遊び|並び|結び|運び|死に)てん', '五段動詞の過去のまちがい（例：ありてん→あってん、相次ぎてん→相次いでん）'),
     (r'(?<![おこそとのほもよろごぞどぼぽう])としとる', '「〜としとる」は使わない（恐れがあるとしとるげん→恐れがあるげん／恐れがあるげんよ。人の発表なら「〜と言うとる」）'),
     (r'(ある|おる|する|なる|いる|やる|来る|とる|てる|れる|せる|ない|ん)ねん(?![ぁ-ん])', '関西弁の「ねん」（金沢弁は「げん」：あるげん）'),
     (r'(?<![ぁ-ん])(見|来|食べ|着|寝|受け|借り|起き|降り)られるげん', '可能形はら抜き（見られるげん→見れるげん）'),
@@ -106,7 +106,7 @@ document.querySelectorAll('body *').forEach(function(el){
   if(skip)return;
   seen.add(t);
   var sec=el.closest('section.cat-panel[id]');
-  out.push([sec?sec.id:'top',t]);
+  out.push([sec?sec.id:'top',t,el.getAttribute('data-ben-orig')||'']);
 });
 return out;
 """
@@ -139,6 +139,9 @@ def dynamic_check(path):
         time.sleep(3)
         d.execute_script("document.querySelectorAll('details').forEach(x=>x.open=true)")
         time.sleep(2)
+        # 切りかえる前の文（＝辞書の見出しにすべき文）を覚えておく
+        d.execute_script("""function tx(el){var c=el.cloneNode(true);c.querySelectorAll('rt,rp').forEach(x=>x.remove());return c.textContent.replace(/\\s+/g,' ').trim();}
+document.querySelectorAll('body *').forEach(function(el){if(el.closest('script,style,svg,noscript,template'))return;try{el.setAttribute('data-ben-orig',tx(el))}catch(e){}});""")
         d.execute_script("toggleBen()")
         time.sleep(25)
         res = d.execute_script(DYN_JS)
@@ -177,9 +180,9 @@ def main():
         print('判定: ⛔ 公開停止' if ng else '判定: ⚠️ 辞書の検査は合格（[3]が未実施のため公開はまだ不可）')
         sys.exit(1)
     ids, res = dynamic_check(path)
-    left = [(sec, t) for sec, t in res if t not in allow]
+    left = [(r[0], r[1], r[2] if len(r) > 2 else '') for r in res if r[1] not in allow]
     print(f'[3] 開いたカード {len(ids)}枚／標準語のまま残った文 {len(res)}件（うち登録済みの例外 {len(res) - len(left)}件）')
-    for sec, t in left[:80]:
+    for sec, t, _o in left[:80]:
         print(f'  ✖ {sec}｜{t[:110]}')
     if len(left) > 80:
         print(f'  …ほか {len(left) - 80}件')
