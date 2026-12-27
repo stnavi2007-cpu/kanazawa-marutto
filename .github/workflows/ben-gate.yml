@@ -15,8 +15,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: 道具を入れる
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q webkit2gtk-driver xvfb fonts-noto-cjk
-          pip install -q selenium
+          sudo apt-get update -q
+          sudo apt-get install -y -q webkitgtk-webdriver xvfb fonts-noto-cjk || sudo apt-get install -y -q webkit2gtk-driver xvfb fonts-noto-cjk
+          [ -x /usr/bin/WebKitWebDriver ] || sudo ln -s "$(find / -name WebKitWebDriver -type f 2>/dev/null | head -1)" /usr/bin/WebKitWebDriver
+          ls -l /usr/bin/WebKitWebDriver
+          pip install -q --break-system-packages selenium || pip install -q selenium
       - name: 語尾を散らす（1つの文の中）＋検索用ページ
         run: |
           python3 tools/ben_balance.py index.html --fix || true
