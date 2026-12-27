@@ -1,0 +1,42 @@
+name: 金沢弁の関所（だれが上げても自動で検査・語尾を散らす）
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'kyou.json']
+  workflow_dispatch:
+concurrency: { group: ben-gate, cancel-in-progress: true }
+permissions: { contents: write }
+jobs:
+  gate:
+    if: "!contains(github.event.head_commit.message, '[関所自動]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: 道具を入れる
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q webkit2gtk-driver xvfb fonts-noto-cjk
+          pip install -q selenium
+      - name: 語尾を散らす（1つの文の中）＋検索用ページ
+        run: |
+          python3 tools/ben_balance.py index.html --fix || true
+          python3 tools/gen_seo.py
+      - name: 金沢弁の関所（画面で見て、続いた語尾は直してもう一度）
+        run: |
+          for n in 1 2 3 4 5; do
+            if xvfb-run -a python3 tools/ben_gate.py index.html > gate.txt 2>&1; then cat gate.txt | grep -E '^\[|判定'; echo OK > gate.ok; break; fi
+            grep -E '^\[|判定|✖' gate.txt | head -60
+            [ -f /tmp/ben_gate_repeat.json ] && python3 tools/ben_balance_screen.py index.html || true
+            python3 tools/ben_balance.py index.html --fix || true
+          done
+      - name: 直した分を戻す（先に上げた人の中身は消さない・辞書の語尾だけ）
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "kanazawa-ben-gate"; git config user.email "actions@users.noreply.github.com"
+            git add index.html c sitemap.xml
+            git commit -m "金沢弁の語尾を自動で散らす・検索用ページを作り直す [関所自動]"
+            git pull --rebase -q origin main && git push -q origin HEAD:main
+          fi
+      - name: 結果
+        run: |
+          if [ ! -f gate.ok ]; then echo "⛔ 金沢弁に直っていない文があります（上の ✖ を見て辞書に入れてください）"; exit 1; fi

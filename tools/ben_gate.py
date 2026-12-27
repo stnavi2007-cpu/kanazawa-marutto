@@ -18,7 +18,7 @@
       例：何も→なんも、違い→ちがい、来ない→こん）
  [4] 辞書の値（金沢弁の文）に、標準語の語尾（です・ます・ています等）が1つでも残っていないか
      （最初の1文だけ直して、あとの文が標準語のまま、を止める。「」の引用の中は対象外）
- [5] 語尾のつり合い：カードごとに上から順に見て、「げん」「げんて」「げんよ」が2文続けて同じになっていないか、
+ [5] 語尾のつり合い：カードごとに上から順に見て、「げん／げんて／げんよ」「てん／てんて／てんよ」「や／やよ／やわいね」のどれも、同じ終わり方が2文続いていないか、
      「げん」ばかりに偏っていないか（直すときは python3 tools/ben_balance.py index.html --fix）
  [3] サイトを WebKit で開き、全カード・全タブ・全たたみを開いて金沢弁オンにし、
      標準語の語尾のまま残っている文がないか。
@@ -145,9 +145,14 @@ document.querySelectorAll('body *').forEach(function(el){if(el.closest('script,s
         d.execute_script("toggleBen()")
         time.sleep(25)
         res = d.execute_script(DYN_JS)
+        global SEC_TEXT
+        SEC_TEXT = d.execute_script("""var out=[];document.querySelectorAll('section.cat-panel[id], [id^=kyou]').forEach(function(s){var c=s.cloneNode(true);c.querySelectorAll('rt,rp,script,style').forEach(x=>x.remove());c.querySelectorAll('p,li,div,h1,h2,h3,h4,summary,dt,dd,br,td,th').forEach(x=>x.insertAdjacentText('beforeend','\\n'));out.push([s.id,c.textContent]);});return out;""")
     finally:
         d.quit()
     return ids, res
+
+
+SEC_TEXT = None
 
 
 def main():
@@ -168,6 +173,7 @@ def main():
         ng = True
     # [5] 語尾のつり合い（げん・げんて・げんよ を散らす。同じ終わり方を2文続けない）
     import ben_balance as BB
+    BB.PATH = path
     s_, i_, j_, d_ = BB.load(path)
     bp = BB.check(d_, BB.card_order(s_, i_, j_, d_))
     print(f'[5] 語尾のつり合い：{len(bp)}件')
@@ -190,6 +196,24 @@ def main():
         ng = True
         json.dump(left, open(os.path.join(tempfile.gettempdir(), 'ben_gate_left.json'), 'w'), ensure_ascii=False, indent=0)
         print(f'  （全件：{os.path.join(tempfile.gettempdir(), "ben_gate_left.json")}）')
+    # [6] 画面に出た金沢弁の文を、上から順に読んで同じ終わり方が2文続いていないか（段落をまたいでも）
+    rp = []
+    for sid, txt in (SEC_TEXT or []):
+        seq = []
+        for m in BB.END.finditer(txt):
+            if BB.in_quote(txt, m.start()):
+                continue
+            st = max(txt.rfind('。', 0, m.start()), txt.rfind('\n', 0, m.start()))
+            seq.append((m.group(1), txt[st + 1:m.end()].strip()))
+        for (a, sa), (b, sb) in zip(seq, seq[1:]):
+            if a == b and a in BB.FAM_OF and sa != sb:
+                rp.append((sid, a, sa[-40:], sb[-40:]))
+    json.dump(rp, open(os.path.join(tempfile.gettempdir(), 'ben_gate_repeat.json'), 'w'), ensure_ascii=False)
+    print(f'[6] 画面で同じ終わり方が2文続いた所：{len(rp)}件')
+    for sid, a, sa, sb in rp[:40]:
+        print(f'  ✖ {sid}｜「{a}」｜…{sa} → …{sb}')
+    if rp:
+        ng = True
     print('判定: ⛔ 公開停止' if ng else '判定: ✅ 金沢弁の関所を通過')
     sys.exit(1 if ng else 0)
 
