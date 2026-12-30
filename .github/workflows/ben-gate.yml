@@ -40,7 +40,7 @@ jobs:
             git config user.name "kanazawa-ben-gate"; git config user.email "actions@users.noreply.github.com"
             git add index.html jiji.json c sitemap.xml
             git commit -m "金沢弁の語尾を自動で散らす・検索用ページを作り直す [関所自動]"
-            git pull --rebase -q origin main && git push -q origin HEAD:main
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: 結果
         run: |
