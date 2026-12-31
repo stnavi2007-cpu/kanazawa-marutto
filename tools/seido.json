@@ -1,0 +1,5576 @@
+[
+ {
+  "id": "ninpu_kyufu",
+  "name": "妊婦支援給付金（妊婦のための支援給付）",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "妊娠で5万円＋赤ちゃん1人5万円",
+  "what": "妊娠したときと赤ちゃんが生まれたあと、2回に分けてお金がもらえる制度。ふたごなら2回目は2人分。",
+  "who": "妊娠した人（お医者さんが赤ちゃんの心拍を確認）。流産・死産になった場合も対象。",
+  "when": "1回目は妊娠確定から2年以内、2回目は予定日の8週前から2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "福祉健康センター総務課",
+  "tel": "076-234-5106",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html",
+  "any": [
+   "preg",
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "流産・死産の場合は2回目の期限が違うので、早めに電話で確認を。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "妊婦支援給付金（1回目）：妊娠時に5万円 妊婦支援給付金（2回目）：出産後に胎児1人につき5万円",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html"
+   },
+   {
+    "quote": "妊娠（医師による胎児心拍の確認）した方",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html"
+   },
+   {
+    "quote": "流産等で出産に至らない場合も1回目･2回目ともに給付対象となります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html"
+   },
+   {
+    "quote": "1回目：妊娠が確定（医師による胎児心拍の確認）した日の2年後の前日まで（必着） 2回目：出産予定日の8週間前の日から2年後の前日まで（必着）",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html"
+   },
+   {
+    "quote": "福祉健康センター総務課（076-234-5106）",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html"
+   },
+   {
+    "quote": "1回目：妊娠時に5万円／2回目：出産後に胎児1人につき5万円／1回目：妊娠が確定した日の2年後の前日まで（必着）2回目：出産予定日の8週間前の日から2年後の前日まで（必着）",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/25820.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shussan_ichijikin",
+  "name": "出産育児一時金",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "赤ちゃん1人につき原則50万円",
+  "what": "出産の費用を助けるため、入っている健康保険からお金が出る制度。病院に直接払ってもらう方法もある。",
+  "who": "公的な健康保険に入っていて、妊娠4か月（85日）以上で出産した人。流産・死産も含む。",
+  "when": "出産日の翌日から2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "国保は保険年金課／会社の保険は健保・協会けんぽ",
+  "tel": "050-1792-1620",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan",
+  "any": [
+   "preg",
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "産科医療補償制度の対象でない出産は48万8千円。費用が下回れば差額がもらえる。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "お子さん１人につき原則50万円がご加入の保険者から支給される制度です。",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan"
+   },
+   {
+    "quote": "出産した時点で日本の公的医療保険に加入していること 妊娠4ヶ月（85日）以上での出産であること",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan"
+   },
+   {
+    "quote": "妊娠12 週目（85日）以降であれば、死産、流産でも支給されます。",
+    "url": "https://www.kanazawa-kosodate.net/aid/born.html"
+   },
+   {
+    "quote": "申請期限は出産日の翌日から2年以内です。",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan"
+   },
+   {
+    "quote": "国民健康保険の方⇒保険年金課 TEL 050-1792-1620（自動応答）",
+    "url": "https://www.kanazawa-kosodate.net/aid/born.html"
+   },
+   {
+    "quote": "お子さん１人につき原則50万円／申請期限は出産日の翌日から2年以内／（市）48万8千円、産科医療補償制度の対象は1万2千円加算／保険年金課 TEL 050-1792-1620（自動応答）",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "sango_care",
+  "name": "産後ケア事業",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "1日3,000円〜で使える（計7日まで）",
+  "what": "産後のお母さんと赤ちゃんが、病院や助産院で休んだり、授乳や育児の相談ができる。自宅訪問は1日740円。",
+  "who": "金沢市民で、産後ケアが必要な産後1年未満のお母さんと赤ちゃん。",
+  "when": "出産後に登録を申請。決定まで1週間くらいかかる",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "福祉健康センター総務課",
+  "tel": "076-234-5106",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html",
+  "any": [
+   "preg",
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "施設へ直接の申し込みは不可。市民税非課税・生活保護の世帯は減免あり。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "医療機関 1日 3,000円 助産院 1日 4,190円／1泊2日 15,000円／〈訪問型〉 1日 740円",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html"
+   },
+   {
+    "quote": "デイサービス型・宿泊型・訪問型を通算して最大7日まで利用できます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html"
+   },
+   {
+    "quote": "金沢市民で、産後ケアを必要とする産後1年未満のお母さんと赤ちゃん",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html"
+   },
+   {
+    "quote": "利用決定までに1週間程度を要しますので、余裕をもってお申込みください。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html"
+   },
+   {
+    "quote": "福祉健康センター総務課（076-234-5106）までご連絡ください。直接、施設に申し込むことはできません。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html"
+   },
+   {
+    "quote": "医療機関 1日 3,000円 助産院 1日 4,190円／〈訪問型〉1日 740円／通算して最大7日まで／利用決定までに1週間程度",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/25824.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "jido_teate",
+  "name": "児童手当",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "月1万〜1万5千円、第3子から3万円",
+  "what": "子どもを育てている人に、高校生の年代までお金が出る制度。2か月に1回まとめて振り込まれる。",
+  "who": "市内に住み、18歳の年度末までの子を育てている人。収入の制限なし。公務員は勤務先に申請。",
+  "when": "生まれた日・転出予定日の翌日から15日以内に申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html",
+  "any": [
+   "preg",
+   "c0",
+   "c3",
+   "c6",
+   "c12",
+   "c15"
+  ],
+  "all": [],
+  "income": false,
+  "note": "15日を過ぎると、遅れた月の分はもらえないことがある。里帰り出産でも金沢市へ。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "0歳から3歳未満 第1子・第2子 15,000円 第3子以降 30,000円／3歳以上から高校生年代 第1子・第2子 10,000円 第3子以降 30,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html"
+   },
+   {
+    "quote": "金沢市内に住民票があり、高校生年代（18歳の年度末）までのお子さんを養育している方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html"
+   },
+   {
+    "quote": "所得制限は撤廃されました",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html"
+   },
+   {
+    "quote": "出生日等の翌日から15日以内であれば、出生日、転出予定日を申請日として算定します。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html"
+   },
+   {
+    "quote": "電話番号：076-220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html"
+   },
+   {
+    "quote": "0歳から3歳未満 第1子・第2子 15,000円 第3子以降 30,000円／3歳以上から高校生年代 10,000円 第3子以降 30,000円／出生日等の翌日から15日以内",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/2/1/9397.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kodomo_iryo",
+  "name": "子育て支援医療費助成（子ども医療費）",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "入院0円・通院は月1,000円まで",
+  "what": "子どもの医療費を市が助けてくれる。医療証を窓口で見せれば、通院は1つの病院で1日500円まで、薬と入院は無料。",
+  "who": "市内に住み健康保険に入る、18歳の年度末までの子。学校に行っていなくても対象。所得制限なし。",
+  "when": "出生届・転入届のときに医療証を申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/3/31057.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6",
+   "c12",
+   "c15"
+  ],
+  "all": [],
+  "income": false,
+  "note": "高校生年代の通院は2027年1月の診療分から。県外の病院などは後で請求（2年以内）。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "【入院】保険診療に係る医療費の自己負担分の全額 【通院】保険診療に係る医療費の自己負担分の1か月分の合計から1,000円を差し引いた額",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/3/31057.html"
+   },
+   {
+    "quote": "通院 1医療機関あたり 1日 500円／調剤薬局 無料（保険薬局における保険調剤）",
+    "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/1/17585.html"
+   },
+   {
+    "quote": "【入院・通院】お子さんの誕生日（又は転入日）～高校3年生等まで（満18歳になった日以後の最初の3月31日まで）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/3/31057.html"
+   },
+   {
+    "quote": "令和9年1月診療分より、通院の医療費について助成の対象が18歳まで拡大します。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/3/31057.html"
+   },
+   {
+    "quote": "所得制限はありません。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/17143.html"
+   },
+   {
+    "quote": "出生届や転入届の際に申請。後日送付します。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/11/1/5374.html"
+   },
+   {
+    "quote": "健康政策課 電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/3/31057.html"
+   },
+   {
+    "quote": "通院 1医療機関 1日 500円／調剤薬局 無料／→対象【令和9年 1月診療分から】出生日（転入日）から高校3年生まで／1か月の自己負担上限額は、1,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/3/24056.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "hoikuryo_dai2",
+  "name": "第2子以降の保育料無料（多子軽減）",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "2人目からの保育料が0円",
+  "what": "3歳未満の子の保育料が、2人目からは無料。親の収入や、上の子が保育園に通っているかは関係ない。",
+  "who": "保育所・認定こども園などに通う、2人目以降の3歳未満の子（2026年度は2023年4月2日以後の生まれ）。所得制限なし。",
+  "when": "18歳以上や別居のきょうだいがいる場合は申請が必要",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保育幼稚園課",
+  "tel": "076-220-2299",
+  "url": "https://www.kanazawa-kosodate.net/ho/fee.html",
+  "any": [
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "ひとり親や障害のある人がいる世帯は、所得が少なければ第1子も半額（上限9,000円）。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "保護者の所得及び保育施設等の同時利用の有無にかかわらず、第２子以降の保育料は無料になります。",
+    "url": "https://www.kanazawa-kosodate.net/ho/2026fee.pdf"
+   },
+   {
+    "quote": "令和８年度の保育料（月額） 保育認定の子ども（３歳未満児）",
+    "url": "https://www.kanazawa-kosodate.net/ho/2026fee.pdf"
+   },
+   {
+    "quote": "大学生など別居の兄弟姉妹や、18歳以上（平成20年４月１日以前の生まれ）の兄弟姉妹がいる場合は申請してください。",
+    "url": "https://www.kanazawa-kosodate.net/ho/2026fee.pdf"
+   },
+   {
+    "quote": "保育幼稚園課 TEL 076-220-2299",
+    "url": "https://www.kanazawa-kosodate.net/ho/fee.html"
+   },
+   {
+    "quote": "保護者の所得及び保育施設等の同時利用の有無にかかわらず、第２子以降については０円／大学生など別居の兄弟姉妹や、18歳以上（平成20年４月１日以前の生まれ）の兄弟姉妹がいる場合は申請／３歳未満児：令和５年４月２日以降に生まれた子ども",
+    "url": "https://www.kanazawa-kosodate.net/ho/2026fee.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "daredemo_tsuen",
+  "name": "こども誰でも通園制度",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "月10時間まで保育園などに預けられる",
+  "what": "親が働いていなくても、保育所や認定こども園に子どもを預けられる制度。週1回、決まった曜日に通う。",
+  "who": "0歳6か月から2歳で、保育所などに入っていない子。親が働いているかは問わない。",
+  "when": "市の電子申請から申し込む（満3歳になると終わり）",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "保育幼稚園課",
+  "tel": "076-220-2299",
+  "url": "https://www.kanazawa-kosodate.net/ho/anyone.html",
+  "any": [
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "料金は施設ごとに違う。利用の前に施設との面談が必要。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "こども１人につき、月10時間まで利用可能です。",
+    "url": "https://www.kanazawa-kosodate.net/ho/anyone.html"
+   },
+   {
+    "quote": "０歳６か月から２歳であること 現在、保育所・認定こども園や企業主導型保育施設に在籍していないこと ※保護者の就労状況は問いません。",
+    "url": "https://www.kanazawa-kosodate.net/ho/anyone.html"
+   },
+   {
+    "quote": "金沢市の電子申請で利用申込をしてください。／※満３歳になると利用できなくなります。",
+    "url": "https://www.kanazawa-kosodate.net/ho/anyone.html"
+   },
+   {
+    "quote": "保育幼稚園課 TEL 076-220-2299",
+    "url": "https://www.kanazawa-kosodate.net/ho/anyone.html"
+   },
+   {
+    "quote": "０歳６か月から２歳／こども１人につき、月10時間まで／週１回決まった曜日での定期的な利用／※満３歳になると利用できなくなります",
+    "url": "https://www.kanazawa-kosodate.net/ho/anyone.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shugaku_enjo",
+  "name": "就学援助制度",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "学用品費 年13,230円〜27,310円など",
+  "what": "小中学生の学用品、修学旅行、中学校の給食などのお金を市が助けてくれる制度。",
+  "who": "市内の小中学生の保護者で、所得が基準より少ない、児童扶養手当をもらっている、国保料が減免など。",
+  "when": "毎年4月に学校へ。途中の申請もでき、今年度は2027年2月まで",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "教育総務課",
+  "tel": "076-220-2477",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12427.html",
+  "any": [
+   "c6",
+   "c12"
+  ],
+  "all": [],
+  "income": true,
+  "note": "毎年申請が必要。医療費の援助は治療を始める前に学校へ。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "小学1年生 年額13,230円 小学2～6年生 15,500円）（中学1年生 年額25,040円 中学2～3年生 27,310円",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12427.html"
+   },
+   {
+    "quote": "前年中の世帯全員の所得額が、教育委員会の定める基準額を下回る。／国民健康保険料の減免を受けている。／児童扶養手当（母子・父子家庭等に支給される手当）を受給している。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12427.html"
+   },
+   {
+    "quote": "年度途中での申請も受け付けていますが、その場合は原則として、申請を受け付けた月の翌月分から支給対象となります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12427.html"
+   },
+   {
+    "quote": "申請書は毎年4月に学校より配布されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html"
+   },
+   {
+    "quote": "教育総務課 電話番号：076-220-2431",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12427.html"
+   },
+   {
+    "quote": "提出締切 令和８年５月７日（木）まで 上記期限後であっても、年度の途中で新たに申請の必要が生じた場合は、令和９年２月まで申請を受け付けています。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/83/R8syugakuenjo.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nyugaku_mae",
+  "name": "新入学学用品費（入学前支給）",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "新小1に64,300円・新中1に81,000円",
+  "what": "ランドセルや制服などの準備のお金が、入学前の3月にもらえる。就学援助の仲間。",
+  "who": "市内に住み、市内の小中学校に入る子の保護者で、所得が基準より少ない、児童扶養手当をもらっているなど。",
+  "when": "新小1は2027年1月29日まで（当日消印有効）",
+  "deadline": "2027-01-29",
+  "before": false,
+  "auto": false,
+  "place": "教育総務課",
+  "tel": "076-220-2477",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html",
+  "any": [
+   "c3",
+   "c6"
+  ],
+  "all": [],
+  "income": true,
+  "note": "新中1は小6で就学援助の認定を受けていれば別の申請はいらない。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "新小学1年生 64,300円 新中学1年生 81,000円／入学前の3月下旬",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html"
+   },
+   {
+    "quote": "金沢市内に住所を有し、金沢市内の小・中学校に入学予定の児童の保護者の方で、次のような理由により金沢市教育委員会が認定した方",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html"
+   },
+   {
+    "quote": "令和8年10月1日（木曜日）から令和9年1月29日（金曜日）まで (注意)郵送の場合は当日消印有効",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html"
+   },
+   {
+    "quote": "教育総務課 電話番号：076-220-2431",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html"
+   },
+   {
+    "quote": "新小学1年生 64,300円 新中学1年生 81,000円／令和8年10月1日（木曜日）から令和9年1月29日（金曜日）まで 郵送の場合は当日消印有効／※学校ではご提出できません",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_shochugakusei/support_shochugakusei/12428.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "koko_shuugaku",
+  "name": "高等学校等就学支援金",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "公立 年11万8,800円・私立 年45万7,200円まで",
+  "what": "高校の授業料を国と県が出してくれる制度。お金は学校が代わりに受け取る。2026年度から収入の制限がなくなった。",
+  "who": "高校や高専1〜3年などに通う、日本国籍や永住者などの生徒。所得制限なし。",
+  "when": "入学後、学校の案内にそって申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "通っている学校／県 教育政策課（公立）",
+  "tel": "076-225-1817",
+  "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/index.html",
+  "any": [
+   "c15"
+  ],
+  "all": [],
+  "income": false,
+  "note": "申請は必要。額は全日制の上限で、定時制・通信制は違う。私立は超えた授業料や入学金などが自己負担。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "支給上限額：11万8800円（公立）、 45万7200円（私立） ※ 私立高校等の通信制課程に通う生徒の支給上限額は 33万7200円。",
+    "url": "https://www.mext.go.jp/content/20260616-mxt_shuukyo03-100002595_7.pdf"
+   },
+   {
+    "quote": "【新制度】 所得制限 ：なし／①日本国籍を有する者、②特別永住者、③永住者",
+    "url": "https://www.mext.go.jp/content/20260616-mxt_shuukyo03-100002595_7.pdf"
+   },
+   {
+    "quote": "高等学校等就学支援金など授業料支援を受けるためには申請手続きが必要です。詳しくは、学校からの案内に従って手続きをお願いします。",
+    "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/index.html"
+   },
+   {
+    "quote": "石川県 教育政策課 076-225-1817",
+    "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/1292209.htm"
+   },
+   {
+    "quote": "支給上限額：11万8800円（公立）、45万7200円（私立）／所得制限：なし／私立の通信制 33万7200円／公立定時制 32,400 公立通信制 6,240 国立 115,200",
+    "url": "https://www.mext.go.jp/content/20260616-mxt_shuukyo03-100002595_7.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shogaku_kyufu",
+  "name": "高校生等奨学給付金（石川県教育費負担軽減奨学金）",
+  "by": "石川県",
+  "cat": "子ども",
+  "amount": "年3万2,300円〜15万2,000円",
+  "what": "教科書や教材など、授業料以外のお金を助けてくれる。返さなくていい。2026年度から対象の家庭が広がった。",
+  "who": "高校生がいて、年収の目安が490万円未満（所得割額18万2,500円未満）の世帯。生活保護世帯も対象。",
+  "when": "今年度の国公立は9月30日で終了、県内私立は学校の期限。次回は未発表",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "県 教育政策課（国公立）／総務課 076-225-1233（私立）",
+  "tel": "076-225-1816",
+  "url": "https://www.pref.ishikawa.lg.jp/kyoiku/seisaku/shugaku/futankeigen.html",
+  "any": [
+   "c15"
+  ],
+  "all": [],
+  "income": true,
+  "note": "収入が急に減った家庭は、国公立なら2027年2月28日まで申請できる。就学支援金とは別の申請。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "生活保護世帯 3万2,300円 5万2,600円／全日制等 14万3,700円 15万2,000円 4万7,900円 5万670円 3万5,930円 3万8,000円",
+    "url": "https://www.mext.go.jp/content/20260616-mxt_shuukyo03-100002595_18.pdf"
+   },
+   {
+    "quote": "所得割額が105,500円以上182,500円未満（年収380～490万円世帯）",
+    "url": "https://www.mext.go.jp/content/20260616-mxt_shuukyo03-100002595_18.pdf"
+   },
+   {
+    "quote": "【石川県外の私立高等学校等（専攻科以外）用（通常申請分）】申請期限：令和８年１０月３０日（金）必着",
+    "url": "https://www.pref.ishikawa.lg.jp/soumu/tethuzuki/documents/01_reflet_tuuzyou_senkoukaigai.pdf"
+   },
+   {
+    "quote": "石川県 国公立 教育政策課 076-225-1816／私立 総務課 076-225-1233",
+    "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/detail/1353842.htm"
+   },
+   {
+    "quote": "（国公立・県内／県外とも）【受付期間】令和8年7月1日～9月30日／【石川県内の私立】在籍する学校が指定する期限まで／【石川県外の私立】令和8年10月30日まで／（家計急変）令和8年7月2日以降に家計急変が生じた世帯 随時申請を受け付けます。(ただし令和9年2月28日まで)",
+    "url": "https://www.pref.ishikawa.lg.jp/kyoiku/seisaku/shugaku/futankeigen.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "ikueikai",
+  "name": "金沢市育英会奨学資金",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "月1万円",
+  "what": "お金の理由で高校に通うのが大変な生徒に、毎月1万円を出してくれる金沢の奨学金。",
+  "who": "保護者が市内に住む高校生・特別支援学校高等部の生徒。勉強や文化・スポーツに熱心な人。",
+  "when": "毎年4月中旬〜5月中旬に学校へ。次回の日程は未発表",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢市育英会事務局（子育て支援課内）",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf",
+  "any": [
+   "c15"
+  ],
+  "all": [],
+  "income": true,
+  "note": "ほかの奨学資金と一緒にはもらえない。ひとり親でない家庭も学校に確認を。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "支給額 月額10,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "保護者が市内に居住している高等学校及び特別支援学校の高等部の生徒",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "学業に優れ又は文化・スポーツ活動に熱心に取り組み、生活態度がよく、健康上就学に支障がないが、経済的理由で高等学校及び特別支援学校の高等部に就学困難な生徒に対し、奨学資金を支給します。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "出願期間 ４月中旬～５月中旬 ※各学校を通じて願書を提出してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "金沢市育英会事務局（子育て支援課内） TEL.220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "支給額 月額10,000円／出願期間 ４月中旬～５月中旬 ※各学校を通じて願書を提出／他の奨学資金との併給はできません。／保護者が市内に居住している高等学校及び特別支援学校の高等部の生徒",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "daigaku_shugaku",
+  "name": "高等教育の修学支援新制度（給付型奨学金・授業料減免）",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "奨学金 年最大91万円＋授業料減免",
+  "what": "大学や専門学校の授業料と入学金が安くなり、返さなくていい奨学金ももらえる制度。",
+  "who": "年収の目安が約380万円まで（子が3人以上の家庭や私立の理工農系は約600万円まで）。子が3人以上なら、授業料などの減免は年収の制限なし。",
+  "when": "高3は4月下旬〜7月末、在学生は春4月・秋9月から",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "通っている学校の奨学金窓口／JASSO",
+  "tel": "0570-666-301",
+  "url": "https://www.mext.go.jp/a_menu/koutou/hutankeigen/index.htm",
+  "any": [
+   "c15",
+   "c18"
+  ],
+  "all": [],
+  "income": true,
+  "note": "子3人以上の家庭も申請が必要。締切は学校ごと。成績や資産の条件もある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "私立 大学・短大・専門学校 46万円 91万円／大学 28万円 54万円 26万円 70万円",
+    "url": "https://www.mext.go.jp/content/20260918-mxt_gakushi_100001062_27.pdf"
+   },
+   {
+    "quote": "第Ⅳ区分 ～約６００万円／多子世帯 年収制限なし 上限額",
+    "url": "https://www.mext.go.jp/content/20260918-mxt_gakushi_100001062_27.pdf"
+   },
+   {
+    "quote": "授業料・入学金は収入制限なく下表の金額を上限に支援が受けられ、給付型奨学金は収入に応じた支援額（満額～１／４額）が支給されます。",
+    "url": "https://www.mext.go.jp/content/20261104-mxt_gakushi01-100001062-1-1koukou2.pdf"
+   },
+   {
+    "quote": "予約採用 高校3年時の４月下旬から 在学採用 春は４月から、秋は９月から",
+    "url": "https://www.mext.go.jp/content/20260918-mxt_gakushi_100001062_27.pdf"
+   },
+   {
+    "quote": "2026年４月下旬～7月末（2027年度進学予定者向け）",
+    "url": "https://www.mext.go.jp/content/20261104-mxt_gakushi01-100001062-1-1koukou2.pdf"
+   },
+   {
+    "quote": "奨学金相談センター 電話：0570-666-301（ナビダイヤル）",
+    "url": "https://www.jasso.go.jp/about/toiawase/index.html"
+   },
+   {
+    "quote": "第Ⅲ区分 ～約３８０万円／第Ⅳ区分 ～約６００万円 上限額の1/4等（私立理工農系） 上限額の1/4（多子世帯）／多子世帯 年収制限なし 上限額／私立 自宅外生 91万円／（予約）2026年４月下旬～7月末",
+    "url": "https://www.mext.go.jp/content/20260918-mxt_gakushi_100001062_27.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "jido_fuyo",
+  "name": "児童扶養手当",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "月 最大48,050円（子ども1人）",
+  "what": "ひとり親の家庭などで、子どもを育てている人に出るお金。2人目からは最大11,350円増える。",
+  "who": "ひとり親などで、18歳の年度末までの子を育てる人。所得制限あり。親に重い障害がある家庭も対象。",
+  "when": "申請した月の次の月の分から出る。早めに申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/4/1/9260.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6",
+   "c12",
+   "c15"
+  ],
+  "all": [
+   "single"
+  ],
+  "income": true,
+  "note": "さかのぼってはもらえないので早めに。毎年8月に現況届が必要。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "児童1人の場合 全部支給 48,050円 一部支給 48,040円～11,340円／児童2人目以降の加算額 全部支給 11,350円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/4/1/9260.html"
+   },
+   {
+    "quote": "18歳になって最初の年度末まで。ただし、中～重度の障害のある児童は20歳未満まで。／父（母）が重度の障害を有する児童",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/4/1/9260.html"
+   },
+   {
+    "quote": "『認定請求書』が受付された月の翌月分から支給されることになります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/4/1/9260.html"
+   },
+   {
+    "quote": "児童扶養手当担当 076-220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/4/1/9260.html"
+   },
+   {
+    "quote": "（令和8年4月分から）児童1人の場合 全部支給 48,050円／児童2人目以降の加算額 全部支給 11,350円／『認定請求書』が受付された月の翌月分から支給",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kosodateshienka/gyomuannai/4/1/9260.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "hitorioya_iryo",
+  "name": "ひとり親家庭等医療費助成",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "子は無料・親は月1,000円まで",
+  "what": "ひとり親の家庭で、病院や薬のお金を助けてくれる。子どもは窓口で無料、親は後で口座に戻る。",
+  "who": "18歳の年度末までの子を育てるひとり親とその子。児童扶養手当と同じような所得制限あり。",
+  "when": "申請して受給資格証をもらってから使う",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/12214.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6",
+   "c12",
+   "c15"
+  ],
+  "all": [
+   "single"
+  ],
+  "income": true,
+  "note": "生活保護の人は対象外。食事代や差額ベッド代は出ない。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "親：健康保険が適用された医療費の1ヶ月分の合計額から1,000円を差し引いた額 児童：健康保険が適用された医療費全額",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/12214.html"
+   },
+   {
+    "quote": "18才に達する日以後の最初の3月31日までの児童を扶養しているひとり親家庭の母・父およびその児童／児童扶養手当と同様の所得制限があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/12214.html"
+   },
+   {
+    "quote": "この制度を利用するには資格認定申請書を提出し、受給資格証の交付を受けることが必要です。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/12214.html"
+   },
+   {
+    "quote": "市役所健康政策課 電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/12214.html"
+   },
+   {
+    "quote": "親：1ヶ月分の合計額から1,000円を差し引いた額／児童：健康保険が適用された医療費全額／児童扶養手当と同様の所得制限／受給資格証の交付を受けることが必要",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/12214.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "hitorioya_shikaku",
+  "name": "ひとり親の資格取得支援（高等職業訓練促進給付金・自立支援教育訓練給付金）",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "月最大14万円／講座代の6割（上限20万円）",
+  "what": "看護師や保育士などの学校に通う間の生活費や、パソコンなどの講座代を助けてくれる制度。",
+  "who": "ひとり親の母・父。生活費の給付は6か月以上学ぶ人で所得制限あり。講座代は所得制限なし。",
+  "when": "講座代は受講開始の15日前まで。生活費は入学前に相談",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/15495.html",
+  "any": [
+   "single"
+  ],
+  "all": [
+   "single"
+  ],
+  "income": false,
+  "note": "月14万円は非課税世帯の最後の1年（課税世帯は11万500円）。ふだんは月10万円か7万500円。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "下期以外の期間 100,000円（月額） 70,500円（月額） 修業期間の最後の１年間 140,000円（月額） 110,500円（月額）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "雇用保険受給資格なし：費用の６割（上限20万円） 看護師等の専門資格の取得を目指す講座は上限160万円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "ひとり親家庭の母・父の経済的自立に効果的な資格を取得するために６か月以上養成機関等で修学する場合／児童扶養手当に準じた本人の所得制限があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "申請時期 受講開始日の15日前まで（事前にご相談ください。）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "入学前事前相談必要。所得制限あり。",
+    "url": "https://www.kanazawa-kosodate.net/single/indi.html"
+   },
+   {
+    "quote": "問い合わせ・申込み－子育て支援課 TEL.220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf"
+   },
+   {
+    "quote": "下期以外の期間 非課税100,000円 課税70,500円／修業期間の最後の１年間 非課税140,000円 課税110,500円／費用の６割（上限20万円）／申請時期 受講開始日の15日前まで／（高等職業訓練）申請時期 修学を開始した日以後（申請前にご相談ください。）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/60/lifepage2026.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "juken_ryo",
+  "name": "ひとり親家庭等大学受験料助成事業",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "受験料を最大53,000円",
+  "what": "大学・短大・専門学校の受験料を市が出してくれる。何校か受けても上限までもらえる。",
+  "who": "高校3年生などがいて、児童扶養手当をもらっているか、住民税が非課税の世帯。浪人生は対象外。",
+  "when": "受験料を払ったあとの最初の3月31日まで",
+  "deadline": "2027-03-31",
+  "before": false,
+  "auto": false,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28892.html",
+  "any": [
+   "single",
+   "low"
+  ],
+  "all": [
+   "c15"
+  ],
+  "income": true,
+  "note": "領収書を残しておく。児童扶養手当が全部停止の人は対象外。対象は国の修学支援新制度の対象校。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "【児童1人あたり】 上限 53,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28892.html"
+   },
+   {
+    "quote": "・児童扶養手当受給世帯 ・住民税非課税世帯／・高校3年生／※学校を卒業し、予備校等に通われている方は対象外となります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28892.html"
+   },
+   {
+    "quote": "受験料支払後の最初の３月31日まで",
+    "url": "https://www.kanazawa-kosodate.net/single/welfare.html"
+   },
+   {
+    "quote": "電話番号：076-220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28892.html"
+   },
+   {
+    "quote": "上限 53,000円 ※対象児童につき1年度限り交付／※児童扶養手当が全部停止となっている方は対象となりません／※領収日時点で20歳未満／【申請期間】受験料支払後の最初の３月31日まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28892.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "funin",
+  "name": "不妊治療費助成事業",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "1回最大15万円など",
+  "what": "体外受精などの不妊治療のお金を市が助けてくれる。2026年10月の診療分から助成が手厚くなった。",
+  "who": "夫婦のどちらかが金沢市民で、2人とも健康保険に入っている人（事実婚もOK）。",
+  "when": "治療が終わった月の翌月1日から2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/12227.html",
+  "any": [
+   "preg"
+  ],
+  "all": [],
+  "income": false,
+  "note": "保険がきく体外受精は半額・1回5万円まで。市外へ引っ越す前に申請を。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "先進医療費のうち7 割について、15 万円を上限に助成します。／5 万円を上限に助成します。40歳未満6回まで、40～42歳3回まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/12227.html"
+   },
+   {
+    "quote": "両者またはどちらか一方が、金沢市に住民登録がある夫婦（事実婚含む） 夫婦ともに医療保険に加入していること",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/12227.html"
+   },
+   {
+    "quote": "治療終了日の翌月1日から2年以内に申請してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/12227.html"
+   },
+   {
+    "quote": "健康政策課 電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ninshin_shussan/12227.html"
+   },
+   {
+    "quote": "生殖補助医療助成 保険適用となる治療…２分の１、50,000円を超えない／保険適用とならない治療…10分の７、150,000円を超えない（１回）／先進不妊治療…10分の７、150,000円／40歳未満６回・40歳以上43歳未満３回／治療が終了した日の属する月の翌月の初日から起算して２年以内",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/46/R8youkou.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "smile_coupon",
+  "name": "かなざわ子育てすまいるクーポン",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "無料券73枚・割引券35枚など",
+  "what": "小学校に入る前の子がいる家庭が、美術館やプールの無料券、一時預かりなどの割引券をスマホのアプリで使える。",
+  "who": "市内に住む、小学校入学前の子の保護者。子ども1人ずつ申請。",
+  "when": "いしかわ中央子育てアプリから申請。使えるのは入学前まで",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/24051.html",
+  "any": [
+   "c0",
+   "c3"
+  ],
+  "all": [],
+  "income": false,
+  "note": "木のおもちゃ券は2026年4月1日以後に生まれた子で、1歳の前日まで。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "おでかけクーポン 73枚／おためしクーポン 35枚／絵本交換クーポン 1枚／木のおもちゃ贈呈クーポン 1枚",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/24051.html"
+   },
+   {
+    "quote": "市内在住の未就学児の保護者の方",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/24051.html"
+   },
+   {
+    "quote": "お子さんが小学校に入学する前の年度末（3月31日）まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/24051.html"
+   },
+   {
+    "quote": "電話番号：076-220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/24051.html"
+   },
+   {
+    "quote": "（1）おでかけクーポン 73枚（2）おためしクーポン 35枚／市内在住の未就学児の保護者／小学校に入学する前の年度末（3月31日）まで／令和8年4月1日以降に生まれたお子さんが対象／1歳の誕生日の前日まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/24051.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "byoji",
+  "name": "病児保育・病児一時保育",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "1日2,000円（クーポンで1,500円）",
+  "what": "子どもが病気で保育園や学校に行けず、親が仕事を休めないとき、預かってくれる。",
+  "who": "おもに生後6か月〜小学6年生。年齢は施設ごとに違う。市内に9か所。",
+  "when": "使う前日か当日に施設へ予約",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "保育幼稚園課",
+  "tel": "076-220-2299",
+  "url": "https://www.kanazawa-kosodate.net/daycare/sick.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6"
+  ],
+  "all": [],
+  "income": false,
+  "note": "かかりつけ医の連絡票が必要な施設が多い。500円引きはすまいるクーポン（小学校入学前の子）。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "利用料1日2,000円が1,500円となります",
+    "url": "https://www.kanazawa-kosodate.net/daycare/sick.html"
+   },
+   {
+    "quote": "【対象】生後6か月～小学校6年生",
+    "url": "https://www.kanazawa-kosodate.net/daycare/sick.html"
+   },
+   {
+    "quote": "前日…電話予約（8:00～18:00） 当日…電話予約（8:00～12:00）",
+    "url": "https://www.kanazawa-kosodate.net/daycare/sick.html"
+   },
+   {
+    "quote": "保育幼稚園課 TEL 076-220-2299",
+    "url": "https://www.kanazawa-kosodate.net/daycare/sick.html"
+   },
+   {
+    "quote": "【料金】2,000円/日（全9施設）／利用料が500円助成されます／【対象】生後6か月～小学校6年生 ほか",
+    "url": "https://www.kanazawa-kosodate.net/daycare/sick.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "famisapo",
+  "name": "ファミリーサポートセンター",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "1時間700円で子どもを預けられる",
+  "what": "地域の人が、保育園の送り迎えや放課後の預かりを手伝ってくれるしくみ。先に会員になる。",
+  "who": "市内に住み、生後1か月〜小学生の子がいる人。",
+  "when": "使う前に会員登録が必要",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "金沢市ファミリーサポートセンター",
+  "tel": "076-243-3410",
+  "url": "https://www.kanazawa-kosodate.net/daycare/famisup.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6"
+  ],
+  "all": [],
+  "income": false,
+  "note": "小学校入学前なら、すまいるクーポンで最初の1時間が無料。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "1時間あたり 700円",
+    "url": "https://www.kanazawa-kosodate.net/daycare/famisup.html"
+   },
+   {
+    "quote": "生後1か月～小学生／金沢市に居住する方で乳幼児又は小学生の子どもをお持ちの方",
+    "url": "https://www.kanazawa-kosodate.net/daycare/famisup.html"
+   },
+   {
+    "quote": "【利用のしかた（あらかじめ、会員登録が必要）】",
+    "url": "https://www.kanazawa-kosodate.net/daycare/famisup.html"
+   },
+   {
+    "quote": "金沢市ファミリーサポートセンター 電話番号：076-243-3410",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/ikuji_mishugakuji/support_mishugakuji/29175.html"
+   },
+   {
+    "quote": "1時間あたり 700円／生後1か月～小学生／あらかじめ、会員登録が必要／最初の1時間の利用料金が無料",
+    "url": "https://www.kanazawa-kosodate.net/daycare/famisup.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kyushoku",
+  "name": "小学校の給食費無償化",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "市立小学校の給食費が0円",
+  "what": "金沢市立の小学校に通う子の給食費を、すべて公のお金で払ってくれる。",
+  "who": "金沢市立の小学校の児童。中学校は1食293円の負担がある。",
+  "when": "2026年度1学期から。入学時に給食の申込書を学校へ",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "教育総務課 学校給食係",
+  "tel": "076-220-2444",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/kyoikuiinkai/kenkokyoiku/18550.html",
+  "any": [
+   "c6"
+  ],
+  "all": [],
+  "income": false,
+  "note": "国立・私立の小学校はこの制度の対象外。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "令和8年度1学期以降、金沢市立小学校に在籍している児童分の給食費をすべて公費でまかないます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/kyoikuiinkai/kenkokyoiku/18550.html"
+   },
+   {
+    "quote": "中学校 平成２６年４月～ ２９３円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/83/R8kyusyoku.pdf"
+   },
+   {
+    "quote": "学校給食申込書 → 学校へ提出してください",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/6/R8kyuusyokuhinituitenoosirasejES.pdf"
+   },
+   {
+    "quote": "教育総務課 学校給食係 電話 ０７６－２２０－２４４４",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/6/R8kyuusyokuhinituitenoosirasejES.pdf"
+   },
+   {
+    "quote": "令和8年度1学期以降…すべて公費でまかないます／口座振替の手続きは不要ですが、給食の提供を受けることの申込は必要です。／中学校 ２９３円／学校給食係 ０７６－２２０－２４４４",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/kyoikuiinkai/kenkokyoiku/18550.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "taiken_coupon",
+  "name": "こども体験活動支援クーポン",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "子ども1人に5,000円分",
+  "what": "プロスポーツ観戦や工芸体験、科学教室などに使える5,000円分の券が家に届く。",
+  "who": "市内の小学生がいて、児童扶養手当か生活保護を受けている家庭。",
+  "when": "申請なしで郵送される",
+  "deadline": null,
+  "before": false,
+  "auto": true,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28784.html",
+  "any": [
+   "single",
+   "low"
+  ],
+  "all": [
+   "c6"
+  ],
+  "income": true,
+  "note": "届いていないか確認を。なくしても再発行なし。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "対象の体験でお使いいただける5000円分のクーポンです。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28784.html"
+   },
+   {
+    "quote": "金沢市内の小学生の保護者のうち、児童扶養手当受給者又は生活保護法による被保護者",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28784.html"
+   },
+   {
+    "quote": "対象世帯に、金沢市子育て支援課より郵送で交付します。（申請不要）",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28784.html"
+   },
+   {
+    "quote": "電話番号：076-220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28784.html"
+   },
+   {
+    "quote": "5000円分のクーポン／金沢市内の小学生の保護者のうち、児童扶養手当受給者又は生活保護法による被保護者／郵送で交付します。（申請不要）／再発行はできません",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/28784.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "yoikuhi",
+  "name": "養育費確保サポート事業",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "弁護士費用など最大各10万円",
+  "what": "別れた相手から養育費を受け取るための、弁護士への相談や書類づくりのお金を助けてくれる。",
+  "who": "市内に住み、18歳の年度末までの子を育てるひとり親。離婚を考えている親も対象。所得制限なし。",
+  "when": "弁護士などと契約する前に、子育て支援課へ相談と申請を",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "子育て支援課",
+  "tel": "076-220-2285",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/26736.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6",
+   "c12",
+   "c15"
+  ],
+  "all": [
+   "single"
+  ],
+  "income": false,
+  "note": "先に弁護士と契約すると対象外。予算の範囲内なので、受けられないことがある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "助成上限額：着手金・報酬金：各100,000円／公正証書の作成、家事調停等に要する実費 助成上限額：35,000円／ADR利用料 助成上限額：100,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/15495.html"
+   },
+   {
+    "quote": "現に扶養し、または扶養しようとしている母または父（離婚を検討している親も可）。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/26736.html"
+   },
+   {
+    "quote": "（所得制限なし）",
+    "url": "https://www.kanazawa-kosodate.net/single/welfare.html"
+   },
+   {
+    "quote": "養育費の確保の仕方がわからない場合、まずはこの養育費相談を受けるようにしてください。",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/26736.html"
+   },
+   {
+    "quote": "子育て支援課 076-220-2285",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/15495.html"
+   },
+   {
+    "quote": "助成上限額：着手金・報酬金 各100,000円／計画認定申請前に既に委任契約を締結していた場合の弁護士費用については対象外です。弁護士との委任契約前に市へご相談願います。／各制度の利用に際して、市への事前申請も必要です",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/26736.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "ninni_vax",
+  "name": "乳幼児期任意予防接種費助成制度",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "1回2,000円まで・年度に2回",
+  "what": "おたふくかぜやインフルエンザの予防接種のお金を、一部返してくれる制度。",
+  "who": "接種した日に金沢市民の、0歳〜6歳の子。7歳の誕生日の前日まで。",
+  "when": "接種した日の1年後の月末まで",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課（予防接種専用）",
+  "tel": "076-220-2701",
+  "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/23080.html",
+  "any": [
+   "c0",
+   "c3"
+  ],
+  "all": [],
+  "income": false,
+  "note": "いったん全額払い、領収書をつけて申請。生活保護やひとり親医療費助成の世帯は全額助成もある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "1年度（4月1日から3月31日まで）2回／1回あたり上限2,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/23080.html"
+   },
+   {
+    "quote": "0歳～6歳のこども 接種日に金沢市民である方、接種期限は7歳の誕生日の前日まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/23080.html"
+   },
+   {
+    "quote": "接種日の1年後の月末まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/23080.html"
+   },
+   {
+    "quote": "健康政策課 電話番号 076-220-2701（予防接種専用電話）",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/23080.html"
+   },
+   {
+    "quote": "おたふくかぜ、インフルエンザ／1年度2回／1回あたり上限2,000円／接種期限は7歳の誕生日の前日まで／接種日の1年後の月末まで／076-220-2701",
+    "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/boshinokenko/kenko_iryonikansurusupport/23080.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "ikuji_kyufu",
+  "name": "育児休業給付金など（出生後休業支援・育児時短就業給付金）",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "休む前の賃金の67%（最初の28日は最大80%）",
+  "what": "育休で給料が出ない間のお金。夫婦で14日以上休むなどの条件で最大28日間は80%に。2歳未満の子のため時短で働く人にも、賃金の10%が出る。",
+  "who": "雇用保険に入っていて、休む前2年間に11日以上働いた月が12か月以上ある人など。原則1歳未満の子の育休が対象。自営業の人は対象外。",
+  "when": "育休開始から4か月たつ日の月末まで（ふつうは会社が申請）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "勤務先・ハローワーク金沢 雇用保険適用課",
+  "tel": "076-253-3030",
+  "url": "https://www.mhlw.go.jp/content/11600000/001461102.pdf",
+  "any": [
+   "leave",
+   "preg",
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "181日目から50%。上限は67%で月332,454円（令和9年7月まで）。自営業の人は国民年金の育児免除へ。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "給付率67％（（出生時）育児休業給付金）28日28日13％13％合わせて給付率 80％（手取り10割相当（※２））…（給付率67％）支給上限額 332,454円…（給付率50％）支給上限額 248,100円",
+    "url": "https://www.mhlw.go.jp/content/11600000/001461102.pdf"
+   },
+   {
+    "quote": "育児時短就業中の各月に支払われた賃金額 × 10％",
+    "url": "https://www.mhlw.go.jp/content/11600000/001395102.pdf"
+   },
+   {
+    "quote": "休業開始日前２年間に、賃金支払基礎日数が11日以上ある（ない場合は賃金の支払いの基礎となった時間数が80時間以上の）完全月が12か月以上あること。…被保険者の配偶者も産後パパ育休の期間（例１、２の期間）に通算して14日以上の育児休業を取得したこと。",
+    "url": "https://www.mhlw.go.jp/content/11600000/001461102.pdf"
+   },
+   {
+    "quote": "初回の支給申請も同時に行う場合被保険者の育児休業開始日から起算して４か月を経過する日の属する月の末日まで",
+    "url": "https://www.mhlw.go.jp/content/11600000/001461102.pdf"
+   },
+   {
+    "quote": "2階…雇用保険適用課 雇用保険に関する届出、高年齢雇用継続給付、育児休業・介護休業給付",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "電話076-253-3030 （コールセンター自動音声案内） 「1#」でオペレーターが対応します",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "支給額＝休業開始時賃金日額×支給日数×67％（育児休業開始から181日目以降は50％）／13％…合計80％／（給付率67％）支給上限額 332,454円（給付率50％）248,100円（令和９年７月31日までの額）／各月に支払われた賃金額 × 10％",
+    "url": "https://www.mhlw.go.jp/content/11600000/001461102.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nenkin_ikuji",
+  "name": "国民年金保険料の育児免除（2026年10月開始）",
+  "by": "国",
+  "cat": "子ども",
+  "amount": "1歳まで月17,920円の保険料が0円",
+  "what": "自営業や無職などの父母が、子が1歳になるまで国民年金の保険料を免除される新しい制度。免除中も「払った」扱いで年金は減らない。",
+  "who": "1歳未満の子と同じ住所で育てる国民年金第1号の父母（養父母も）。所得制限なし、夫婦ともに使える。会社員・公務員と、扶養されている配偶者、任意加入の人は対象外。",
+  "when": "子を育て始めたら早めに届け出る",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "市役所 保険年金課・市民センター・年金事務所",
+  "tel": "0570-003-004",
+  "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html",
+  "any": [
+   "preg",
+   "c0"
+  ],
+  "all": [],
+  "income": false,
+  "note": "母は産前産後免除に続く9か月、父は最大12か月。産前産後免除を届けた母は届出不要の場合あり。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "届出することで、所得に関係なく国民年金保険料の納付が免除されます。また、納付が免除された期間は、保険料を納付したものとして老齢基礎年金の受給額に反映されます。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html"
+   },
+   {
+    "quote": "国民年金の保険料は月額17,920円（令和8年度）です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/gyomuannai/3/3404.html"
+   },
+   {
+    "quote": "令和8年10月1日以降、1歳になるまでの子（※）を養育する国民年金第1号被保険者の実父母・養父母が対象です。…（所得要件はありません）",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html"
+   },
+   {
+    "quote": "届出時期育児免除の要件を満たした日以降、速やかに届出してください。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html"
+   },
+   {
+    "quote": "育児免除の届出は、金沢市保険年金課、各市民センターまたはお近くの年金事務所の窓口で受付しています。",
+    "url": "https://www4.city.kanazawa.lg.jp/news/31024.html"
+   },
+   {
+    "quote": "国民年金保険料の免除、学生納付特例…ねんきん加入者ダイヤル（国民年金）0570-003-004",
+    "url": "https://www.nenkin.go.jp/section/soudan/ishikawa/kanazawakita.html"
+   },
+   {
+    "quote": "令和8年10月1日以降、1歳になるまでの子を養育する国民年金第1号被保険者の実父母・養父母が対象…（所得要件はありません）（1）子と親子関係があること（2）子と同一住所であること／実母…9カ月間／最大12カ月間／国民年金の保険料は月額17,920円（令和8年度）",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "taishin",
+  "name": "木造住宅の耐震診断・耐震改修の補助（既存建築物耐震改修工事費等補助）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "改修 最大280万円・診断 最大15万円（高齢者等の世帯は16万円）",
+  "what": "古い木造の家が地震に強いかを調べる費用と、強くする工事の費用を市が出してくれる制度。",
+  "who": "昭和56年5月31日以前に建てた（着工した）3階建て以下の木造の家の持ち主。市税を完納していること。",
+  "when": "工事の契約より前。年度の締切日は資料に記載なし",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "建築指導課 建物安全推進室",
+  "tel": "076-220-2059",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8500.html",
+  "any": [
+   "fix"
+  ],
+  "all": [],
+  "income": false,
+  "note": "契約してからでは手おくれ。無料の耐震アドバイザーに先に相談できる。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "一般の一戸建て住宅 3/4 15万円…耐震改修工事 補助率10/10 限度額280万円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/mokuzouhenn_kizonn_202607.pdf"
+   },
+   {
+    "quote": "昭和56年(1981年)５月31日以前に建築され又は工事に着手された住宅等…補助対象となる建築物の所有者で、市税を完納している者",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/mokuzouhenn_kizonn_202607.pdf"
+   },
+   {
+    "quote": "市へ計画認定申請→市が計画認定通知→事業着手（事業者と契約）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/mokuzouhenn_kizonn_202607.pdf"
+   },
+   {
+    "quote": "建築指導課 建物安全推進室 TEL：076-220-2059",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/mokuzouhenn_kizonn_202607.pdf"
+   },
+   {
+    "quote": "一般の一戸建て住宅 3/4 15万円…10/10 280万円／高齢者等住宅に係るもの(※7) 4/5 16万円／耐震改修工事に着手する前（契約前）に計画認定申請を行ってください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/mokuzouhenn_kizonn_202607.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "taishin_adviser",
+  "name": "耐震アドバイザーの無料派遣（既存建築物耐震アドバイザー派遣制度）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "無料（建築士が家まで来る）",
+  "what": "耐震にくわしい建築士が家に来て、家の傷みぐあいや工事の注意点、家具の固定方法まで教えてくれる。",
+  "who": "平成12年5月31日以前に建てた（着工した）木造住宅など。木造以外は昭和56年5月31日以前。",
+  "when": "いつでも。希望日は申請日から3週間以上先を書く",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "建築指導課 建物安全推進室",
+  "tel": "076-220-2059",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8488.html",
+  "any": [
+   "fix",
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "耐震診断そのものではない。令和8年7月に木造の対象が広がった。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "派遣費用は？ 無料です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8488.html"
+   },
+   {
+    "quote": "平成12年5月31日以前に建築又は工事に着手した木造住宅(共同住宅、寄宿舎等も含む)。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8488.html"
+   },
+   {
+    "quote": "派遣希望日は日程調整のため、申請日より起算して3週間以上先の日程をご記入ください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8488.html"
+   },
+   {
+    "quote": "建築指導課 建物安全推進室 電話番号 076-220-2059",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8488.html"
+   },
+   {
+    "quote": "平成12年5月31日以前に建築又は工事に着手した木造住宅…昭和56年5月31日以前に建築又は工事に着手した非木造既存建築物…3週間以上先の日程…無料です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8488.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "hisai_taishin",
+  "name": "能登半島地震で傷んだ木造住宅の耐震改修・建て替え補助（被災木造住宅耐震改修工事費等補助）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "改修・建て替え 最大280万円",
+  "what": "能登半島地震で弱くなった木造の家を、強くする工事や建て替えの費用を市が出してくれる制度。",
+  "who": "能登半島地震のり災証明書がある3階建て以下の木造一戸建て。公費解体を使わず、市税を完納している持ち主等。",
+  "when": "工事の契約より前。締切日は資料に記載なし",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "建築指導課 建物安全推進室",
+  "tel": "076-220-2059",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8500.html",
+  "any": [
+   "quake"
+  ],
+  "all": [],
+  "income": false,
+  "note": "家を建てた年の条件はない。建て替えは、今の家を解体する前に申請。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "被災木造住宅(一戸建て住宅) 3/4 15万円…耐震改修・建替工事 10/10 280万円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/hisaimokuzou_202607.pdf"
+   },
+   {
+    "quote": "令和６年能登半島地震により被災し、耐震性が低下…した木造住宅…り災証明書が発行されており、公費解体を利用しないもの",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/hisaimokuzou_202607.pdf"
+   },
+   {
+    "quote": "市へ計画認定申請→市が計画認定通知→事業着手(事業者と契約)",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/hisaimokuzou_202607.pdf"
+   },
+   {
+    "quote": "建築指導課 建物安全推進室 TEL：076-220-2059",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/hisaimokuzou_202607.pdf"
+   },
+   {
+    "quote": "り災証明書(※３)が発行されており、公費解体を利用しないもの…3/4 15万円…10/10 280万円／既存住宅の解体前かつ建替えに着手する前（契約前）に計画認定申請を行ってください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/hisaimokuzou_202607.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shinchiku",
+  "name": "新築の家の奨励金（まちなか・居住誘導区域住宅取得奨励金）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "まちなか最大200万円・ほか最大100万円",
+  "what": "まちの中心や、バス・電車の便利な区域に家を建てる・新築を買う人に、市がお金を出す制度。",
+  "who": "10年以上の住宅ローンで対象区域に自分が住む一戸建てを新築・購入。区域の外からの転居・子育て・同居近居・移住など。町会加入が必要。",
+  "when": "建築確認の申請より前に認定申請。交付申請は認定から1年以内かつ入居後6か月以内",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "住宅政策課",
+  "tel": "076-220-2333",
+  "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/sumai/27660.html",
+  "any": [
+   "buy"
+  ],
+  "all": [],
+  "income": false,
+  "note": "建売は、売主の業者が先に市の認定を受けた家だけが対象。屋根・緑の広さ・住宅性能などの条件あり。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "５パーセント…1,000,000円を超えない（まちなか基本額）／加算の合計額…1,000,000円を超えない／まちなか以外の居住誘導区域…500,000円を超えない（基本額・加算の合計額それぞれ）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/youkou_syoureikin.pdf"
+   },
+   {
+    "quote": "直近の住所…が居住誘導区域外の区域にある者…子育て世帯…同居又は近居…移住者…町会に加入する者",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/youkou_syoureikin.pdf"
+   },
+   {
+    "quote": "確認の申請書の提出前…認定を受けるものとする／居住した日から起算して６か月を経過する日までに、市長に申請",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/youkou_syoureikin.pdf"
+   },
+   {
+    "quote": "住宅政策課 電話番号：076-220-2333",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/jyuutakushienn/27621.html"
+   },
+   {
+    "quote": "必ず建築確認申請前に、計画認定を受けてください。／交付申請期限：認定から1年以内 ただし、認定から1年以内であっても、入居（住民票異動）から6か月を越える場合は対象外",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "chuko",
+  "name": "中古の家を買う・直す奨励金（中古住宅取得・リフォーム奨励金）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "最大100万円（まちなか）",
+  "what": "中古の一戸建てを買う人、買ってリフォームする人に市がお金を出す、2026年7月に始まった新しい制度。",
+  "who": "10年以上のローンで中古の家を買い自分が住む人。移住者か、より中心の区域への転居・子育て・同居近居など。町会加入が必要。",
+  "when": "売買契約から3か月以内で、融資・登記の前",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "住宅政策課",
+  "tel": "076-220-2333",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/jyuutakushienn/27621.html",
+  "any": [
+   "buy",
+   "akiya",
+   "move"
+  ],
+  "all": [],
+  "income": false,
+  "note": "上限は区域で100・50・25・20万円。瑕疵保険・安心R住宅・フラット35等のどれかが必要。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "上限額 まちなか100万円 居住誘導区域50万円 地区計画区域等25万円 一般居住区域(移住者のみ対象)20万円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "対象区域に自ら中古住宅を購入又は購入しリフォームする移住者／より人口を維持すべきエリアに…市内在住者／返済期間10年以上の借入金があること／入居後、町会に加入すること",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "必ず売買契約から３か月以内かつ融資実行前に、計画認定を提出してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/cyukojyutakusyutokurifoumushoureikinkakusyuyousiki.pdf"
+   },
+   {
+    "quote": "2026年7月1日 金沢市中古住宅取得・リフォーム奨励金が始まりました。",
+    "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/sumai/14063.html"
+   },
+   {
+    "quote": "住宅政策課 電話番号：076-220-2333",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/jyuutakushienn/27621.html"
+   },
+   {
+    "quote": "必ず売買契約から３か月以内かつ融資実行前に、計画認定を提出してください。／上限額 100万円 50万円 25万円 20万円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/cyukojyutakusyutokurifoumushoureikinkakusyuyousiki.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "akiya",
+  "name": "空き家の解体と管理の補助（危険空き家等除却費補助金・空き家等適正管理費補助金）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "解体 最大50万円・管理 最大5万円",
+  "what": "こわれそうな空き家を取りこわす費用や、草刈り・見回りなど空き家の世話の費用を半分出してくれる。",
+  "who": "個人が持つ空き家。解体は市の調査で「危険老朽空き家」と判定されたもの。管理は一戸建てで最大3年度。",
+  "when": "解体は工事契約の前、管理は作業を始める前",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "建築指導課 空き家活用室",
+  "tel": "076-220-2136",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html",
+  "any": [
+   "akiya"
+  ],
+  "all": [],
+  "income": false,
+  "note": "防災まちづくり協定区域・狭い土地・無接道地の解体は最大70万円。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "補助率：1/2（補助限度額：50万円）…70万円／補助率：委託料の1/2（補助限度額：5万円）※最大3カ年度",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html"
+   },
+   {
+    "quote": "市の現地調査により危険老朽空き家と判定された個人所有の空き家／個人所有の空き家（一戸建て住宅に限る）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html"
+   },
+   {
+    "quote": "工事契約前に補助申請していただく必要があります。／管理事業の開始前に申請していただく必要があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html"
+   },
+   {
+    "quote": "空き家活用室 電話番号：076-220-2136",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html"
+   },
+   {
+    "quote": "補助率：1/2（補助限度額：50万円）…70万円…工事契約前に補助申請／委託料の1/2（補助限度額：5万円）※最大3カ年度…管理事業の開始前に申請",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shiei",
+  "name": "市営住宅",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "所得の少ない人向けの市の住宅",
+  "what": "住まいに困っていて収入の少ない人のための、市のアパート。市内に約3,400戸ある。",
+  "who": "所得月額158,000円以下（障害・60歳以上・高校生年代までの子がいる世帯等は214,000円以下）。市内に住むか勤め、市町村税の滞納なし。",
+  "when": "随時募集は先着順。定期は令和9年1月後半の予定",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "住宅政策課",
+  "tel": "076-220-2333",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/8622.html",
+  "any": [
+   "rent",
+   "low",
+   "down"
+  ],
+  "all": [],
+  "income": true,
+  "note": "原則は親族と住む人。60歳以上・障害のある人などは1人でも申し込める。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "市営住宅は、住宅に困窮する所得の少ない方向けに整備された住宅で、金沢市内に約3,400戸あります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/8622.html"
+   },
+   {
+    "quote": "一般の世帯 158,000円以下…18歳に達する日以後の最初の3月31日までにある子どものいる世帯 214,000円以下",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/8621.html"
+   },
+   {
+    "quote": "現在住宅に困窮していることが明らかであること。…金沢市に住所又は勤務場所を有していること。…市町村税を滞納していないこと。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/4630.html"
+   },
+   {
+    "quote": "随時募集 実施中です。…先着順…令和9年1月中頃（公表） 令和9年1月後半（募集時期（予定））",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/8622.html"
+   },
+   {
+    "quote": "住宅政策課 電話番号：076-220-2333",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/8622.html"
+   },
+   {
+    "quote": "一般の世帯 158,000円以下…214,000円以下／随時募集 実施中です。…令和9年1月中頃 令和9年1月後半",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/1_1/8622.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "jukyokakuho",
+  "name": "家賃を代わりに払ってくれる制度（住居確保給付金）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "家賃 月3.3万〜5.1万円を原則3か月",
+  "what": "仕事を失ったり収入が大きく減ったりして家賃が払えないとき、市が大家さんに家賃を払ってくれる。",
+  "who": "離職・廃業から2年以内か、同じくらい収入が減った人。月収の上限は1人12.3万円・4人24万円など。貯金の上限もあり、就職活動が必要。",
+  "when": "困ったらすぐ電話で相談（面談で申請）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢自立生活サポートセンター（市社会福祉協議会）",
+  "tel": "076-231-3720",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/1/7307.html",
+  "any": [
+   "lost",
+   "down",
+   "rent"
+  ],
+  "all": [],
+  "income": true,
+  "note": "最長9か月。敷金・共益費・駐車場代は対象外。市の担当は生活支援課 076-220-2292。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "単身世帯：月3.3万円…７人世帯：月5.1万円 ※支給期間：原則３ヶ月（最長９ヶ月）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/50/20260701_jukyokakuho-goannai.pdf"
+   },
+   {
+    "quote": "主たる生計維持者が離職・廃業後2年以内…③収入基準上限額 123,000 172,000 202,000 240,000…④金融資産額 540,000 792,000 954,000 1,000,000",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/50/20260701_jukyokakuho-goannai.pdf"
+   },
+   {
+    "quote": "申請は面談での受付となります。…まずは、下記の連絡先にお電話でご相談ください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/50/20260701_jukyokakuho-goannai.pdf"
+   },
+   {
+    "quote": "金沢自立生活サポートセンター…電話番号 076-231-3720",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/1/7307.html"
+   },
+   {
+    "quote": "単身世帯：月３.３万円…７人世帯：月５.１万円…原則３ヶ月（最長９ヶ月）…123,000 172,000 202,000 240,000…電話０７６－２３１－３720",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/50/20260701_jukyokakuho-goannai.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "loan_genzei",
+  "name": "住宅ローン減税（住宅借入金等特別控除）",
+  "by": "国",
+  "cat": "住まい",
+  "amount": "年末残高の0.7%を最長13年",
+  "what": "ローンで家を買う・建てる・増改築すると、ローン残高の0.7%分の税金が毎年安くなる。",
+  "who": "返済10年以上のローンがあり、合計所得2,000万円以下。床面積は原則40㎡以上（所得1,000万円超などは50㎡以上）。",
+  "when": "入居した年の分を確定申告。会社員は2年目から年末調整も可",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000017.html",
+  "any": [
+   "buy",
+   "fix"
+  ],
+  "all": [],
+  "income": false,
+  "note": "借入の上限は家の性能と子育て世帯かで変わる。増改築やその他の中古は10年。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "年末残高等× 0.7％／13 年／10 年 14 万円",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/pdf/030.pdf"
+   },
+   {
+    "quote": "本年分の合計所得金額…が 2,000 万円以下である。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/pdf/030.pdf"
+   },
+   {
+    "quote": "適用期限を５年間延長（入居日が令和８年１月１日から令和12年12月31日まで）",
+    "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000017.html"
+   },
+   {
+    "quote": "076-261-3221（代表電話番号）",
+    "url": "https://www.nta.go.jp/about/organization/kanazawa/location/ishikawa/kanazawa/index.htm"
+   },
+   {
+    "quote": "認定住宅 13年 年末残高等×0.7％…その他の住宅 10年 14万円／床面積要件を新築住宅・既存住宅ともに40㎡以上に緩和（合計所得金額1,000万円超の者、子育て世帯等への上乗せ措置利用者は50㎡以上）",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/pdf/030.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "block",
+  "name": "危険なブロック塀をこわす補助（危険ブロック塀除却補助）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "最大20万円（通学路等以外は10万円）",
+  "what": "道路ぞいの、地震でたおれると危ないブロック塀をこわす費用の一部を市が出してくれる。",
+  "who": "人が通る道路ぞいのブロック塀や門柱。通学路・緊急輸送道路ぞいは1㎡7,000円、ほかは3,500円。",
+  "when": "工事の前。交付決定の通知が届いてから着手",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "建築指導課 建物安全推進室",
+  "tel": "076-220-2059",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/8489.html",
+  "any": [
+   "fix",
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "新しいブロック塀に替える時や、家の解体と一緒にこわす時は対象外。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "３，５００円/㎡…（限度額 １０万円）／７，０００円/㎡…（限度額 ２０万円）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/block_jyokyaku.pdf"
+   },
+   {
+    "quote": "通学路・避難路：1㎡につき7,000円【限度額：20万円】 その他：1㎡につき3,500円【限度額：10万円】",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "生徒、児童、幼児、一般の方が通行する道路沿いに設置されたブロック塀等",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/block_jyokyaku.pdf"
+   },
+   {
+    "quote": "交付決定通知書がお手元に届いてから工事に着手してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/block_jyokyaku.pdf"
+   },
+   {
+    "quote": "建築指導課 建物安全推進室 ℡ (076)220-2059",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/block_jyokyaku.pdf"
+   },
+   {
+    "quote": "３，５００円/㎡（限度額 １０万円）…７，０００円/㎡（限度額 ２０万円）…交付決定通知書がお手元に届いてから工事に着手してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/block_jyokyaku.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "saiken",
+  "name": "被災者生活再建支援金（能登半島地震・加算支援金）",
+  "by": "国",
+  "cat": "住まい",
+  "amount": "最大200万円（借りる場合は最大50万円）",
+  "what": "能登半島地震で家に大きな被害を受けた世帯が、家を建てる・直す・借りるときにもらえるお金。",
+  "who": "全壊・大規模半壊・中規模半壊・半壊で解体した世帯。所得や年齢の制限はない。1人世帯は4分の3の額。",
+  "when": "加算支援金は令和9年1月31日まで",
+  "deadline": "2027-01-31",
+  "before": false,
+  "auto": false,
+  "place": "生活支援課",
+  "tel": "076-220-2292",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25742.html",
+  "any": [
+   "quake"
+  ],
+  "all": [],
+  "income": false,
+  "note": "基礎支援金の受付は終了。「半壊」世帯向けの市の支援金は3月31日まで。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "全壊…建設・購入 200万円…補修 100万円…賃借 50万円／中規模半壊…建設・購入 100万円 補修 50万円 賃借 25万円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25742.html"
+   },
+   {
+    "quote": "全壊世帯 大規模半壊世帯 中規模半壊世帯 半壊解体世帯…世帯主の年齢や所得による制限はなく",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25742.html"
+   },
+   {
+    "quote": "加算支援金：令和9年1月31日まで（発災から37カ月）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25742.html"
+   },
+   {
+    "quote": "（市の半壊世帯向け支援金）申請期限が令和9年3月31日まで延長になりました。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25864.html"
+   },
+   {
+    "quote": "生活支援課 電話番号：076-220-2292",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25742.html"
+   },
+   {
+    "quote": "・基礎支援金：令和8年7月31日まで…・加算支援金：令和9年1月31日まで（発災から37カ月）…世帯人員が1人の場合は、各該当欄の金額の3/4の額",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/oshirase/25742.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "takuchi",
+  "name": "地震で傷んだ宅地・傾いた家の補助（被災宅地等復旧費補助金）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "最大958.3万円",
+  "what": "能登半島地震でくずれた土地やよう壁を直す、傾いた家を起こす、液状化を防ぐ工事のお金を市が出す。",
+  "who": "市内の被災した宅地（住宅用）の持ち主・管理者・借りている人。り災証明の区分は問わない。",
+  "when": "工事を始める前に申請・認定。締切日はページに記載なし",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "危機管理課 被災地区復旧推進室",
+  "tel": "076-208-3085",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kikikanrika/gyomuannai/1/2/05/27085.html",
+  "any": [
+   "quake"
+  ],
+  "all": [],
+  "income": false,
+  "note": "かかった費用から50万円を引いた額の6分の5。50万円以下の工事は対象にならない。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "50万円を控除した額に6分の5を乗じて得た額（千円未満切り捨て） 限度額 9,583,000円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kikikanrika/gyomuannai/1/2/05/27085.html"
+   },
+   {
+    "quote": "市内にある被災した宅地の所有者、管理者又は占有者…り災証明の区分による制限はありません。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kikikanrika/gyomuannai/1/2/05/27085.html"
+   },
+   {
+    "quote": "令和6年7月1日以降に工事着手される方は工事着手前に申請・認定が必要です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kikikanrika/gyomuannai/1/2/05/27085.html"
+   },
+   {
+    "quote": "被災地区復旧推進室 電話番号：076-208-3085（代表）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kikikanrika/gyomuannai/1/2/05/27085.html"
+   },
+   {
+    "quote": "50万円を控除した額に6分の5を乗じて得た額…限度額 9,583,000円…工事着手前に申請・認定が必要です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kikikanrika/gyomuannai/1/2/05/27085.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "rishi",
+  "name": "家を建て直すローンの利子を助ける給付金（自宅再建利子助成事業給付金）",
+  "by": "石川県",
+  "cat": "住まい",
+  "amount": "利子分を最大300万円",
+  "what": "能登半島地震で被災し、お金を借りて家を建て直す・買う・直す世帯に、県が利子分をまとめて出す。",
+  "who": "半壊以上などの世帯。給与だけなら世帯年収600万円以内、ほかの収入もあれば所得440万円以内。23歳未満の扶養の子がいれば制限なし。",
+  "when": "令和10年1月31日まで（1年延長された）",
+  "deadline": "2028-01-31",
+  "before": false,
+  "auto": false,
+  "place": "石川県 生活再建支援課（給付金専用ダイヤル）",
+  "tel": "076-225-1968",
+  "url": "https://www.pref.ishikawa.lg.jp/fukkyuufukkou/seikatusaikensien/r6rishijosei.html",
+  "any": [
+   "quake"
+  ],
+  "all": [],
+  "income": true,
+  "note": "1世帯1回だけ。古いチラシには令和9年1月31日とあるが延長された。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "上限300万円",
+    "url": "https://www.pref.ishikawa.lg.jp/kenju/saigai/r6rishijosei.html"
+   },
+   {
+    "quote": "世帯全員の収入の合計額が600万円以内／世帯全員の所得の合計額が440万円以内",
+    "url": "https://www.pref.ishikawa.lg.jp/kenju/saigai/r6rishijosei.html"
+   },
+   {
+    "quote": "延長後 令和10年1月31日（令和8年12月25日発表）",
+    "url": "https://www.pref.ishikawa.lg.jp/kenju/saigai/r6rishijosei.html"
+   },
+   {
+    "quote": "給付金専用ダイヤル: 076-225-1968",
+    "url": "https://www.pref.ishikawa.lg.jp/kenju/saigai/r6rishijosei.html"
+   },
+   {
+    "quote": "申請期限を１年間延長します。（令和8年12月25日） 現行：令和9年1月31日 ➡ 延長後：令和10年1月31日…上限300万円…600万円以内…440万円以内…23歳未満の被扶養者がいる場合は…制限はありません",
+    "url": "https://www.pref.ishikawa.lg.jp/fukkyuufukkou/seikatusaikensien/r6rishijosei.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "jokyaku",
+  "name": "古い木造の自宅の解体補助（木造住宅除却工事費補助）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "工事費の23%・最大50万円",
+  "what": "建て替えや施設に入るなどで使わなくなる古い木造の自宅をこわす費用の一部を市が出す。",
+  "who": "市内の木造密集地にある昭和56年5月31日以前の木造住宅。全員が65歳以上・障害者手帳等・生活保護等の世帯で、全員が市民税非課税。",
+  "when": "工事の前に相談。時期の決まりは資料に記載なし",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "建築指導課 建物安全推進室",
+  "tel": "076-220-2059",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/1/8500.html",
+  "any": [
+   "fix"
+  ],
+  "all": [
+   "low"
+  ],
+  "income": true,
+  "note": "先に耐震診断で「倒れる危険あり」とされることが必要。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "除却工事費の２３％以内（補助限度額５０万円）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/jyokyakupanfu.pdf"
+   },
+   {
+    "quote": "①市内の木造密集地にあること…世帯全員の市民税が非課税である",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/jyokyakupanfu.pdf"
+   },
+   {
+    "quote": "（申請時期の記載なし）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/jyokyakupanfu.pdf"
+   },
+   {
+    "quote": "建築指導課 建物安全推進室 ℡：076-220-2059",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/jyokyakupanfu.pdf"
+   },
+   {
+    "quote": "世帯全員が65歳以上、または障害者手帳等の所持者、あるいは、生活保護等を受けている者が居住する住宅で世帯全員の市民税が非課税…２３％以内（補助限度額５０万円）…過去に市の補助制度による補助金を受けていないもの",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/jyokyakupanfu.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "sanzai",
+  "name": "金沢の木で家を建てる奨励金（木のある暮らしづくり奨励事業）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "柱1本3,800円・最大34万円",
+  "what": "金沢でとれたスギの柱を使って家を建てる・買う・増築する人に市がお金を出す。",
+  "who": "自分が住む木造住宅で、金沢産スギ柱を50本以上（10.5cm角・長さ3m以上）使い、産材の証明書があること。",
+  "when": "工事の着工前に計画の認定申請",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "森林再生課",
+  "tel": "076-220-2217",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shinrinsaiseika/shinseishodownload/8075.html",
+  "any": [
+   "buy"
+  ],
+  "all": [],
+  "income": false,
+  "note": "内装・外装材の上乗せ最大5万円。木の塀は1㎡5,000円・最大15万円。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "計画の認定申請日が令和8年4月1日以後 1本あたり3,800円（限度額34万円）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "使用本数が50本以上 幅及び厚さが各々10.5センチメートル以上かつ長さ3.0メートル以上 金沢産材の証明書があるもの",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shinrinsaiseika/shinseishodownload/8075.html"
+   },
+   {
+    "quote": "工事着工前に提出してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shinrinsaiseika/shinseishodownload/8075.html"
+   },
+   {
+    "quote": "森林再生課 電話番号：076-220-2217",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shinrinsaiseika/shinseishodownload/8075.html"
+   },
+   {
+    "quote": "計画の認定申請日が令和8年4月1日以後 1本あたり3,800円（限度額34万円）…内外装材 1㎡あたり1,000円（限度額5万円）…木塀 1㎡あたり5,000円（限度額15万円）／工事着工前に提出してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "machiya",
+  "name": "金澤町家を直す補助（金澤町家再生活用事業）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "最大150万円（うち内装は50万円まで）",
+  "what": "昭和25年以前に建った金澤町家の、外側や中の修理、補強の費用を半分出してくれる。",
+  "who": "昭和25年以前に建てられた金澤町家で、保全活用推進区域にあるか特定金澤町家であるもの。",
+  "when": "工事の前に、建物の認定→補助金の交付決定の順で受ける",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "金澤町家情報館",
+  "tel": "076-208-3231",
+  "url": "https://kanazawa-machiyajouho.jp/utilize/",
+  "any": [
+   "fix",
+   "akiya"
+  ],
+  "all": [],
+  "income": false,
+  "note": "構造の補強は最大250万円、耐震診断は最大30万円。茶屋街・こまちなみ保存区域などは対象外。移住者などの加算あり。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "外観の修復、内部・内装改修…対象工事費の1/2（限度額：住宅150万円…）／構造の修復、補強…1/2（限度額250万円）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "昭和25年以前に建築された金澤町家…金澤町家保全活用推進区域又は特定金澤町家",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "（申請時期の記載なし）対象工事、限度額、加算等についてはお問合せください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "金澤町家情報館 TEL.076-208-3231",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "150万円(但し、屋根の改修工事及び内部・内装改修工事はそれぞれ50万円)／事前に対象建築物の認定を受けることが必要です。／②対象建築物認定申請書類の提出 ④認定の通知 ⑤補助金交付申請 ⑥補助金交付決定 工事の実施",
+    "url": "https://kanazawa-machiyajouho.jp/utilize/",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "gake",
+  "name": "がけ地の防災工事の補助（がけ地防災工事費等補助）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "工事費の半分・最大600万円",
+  "what": "家のとなりのがけがくずれないようにする工事や、地盤の調査の費用を市が助ける。",
+  "who": "かたむき30度超・高さ3m超のがけ地等。人が住む建物に接するものは2分の1、市の公共施設に接するものは4分の3。",
+  "when": "時期は資料に記載なし。工事の前にがけ地対策室へ相談",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "道路建設課 がけ地対策室",
+  "tel": "076-220-2612",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/dorokensetsuka/gyomuannai/1/9366.html",
+  "any": [
+   "fix",
+   "quake"
+  ],
+  "all": [],
+  "income": false,
+  "note": "応急工事は最大60万円、地盤調査は最大100万円。工事のあと10年間は土地を売る・貸すことが制限される。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "防災工事 居室のある建築物に隣接するがけ地…補助率1/2【限度額600万円】",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "こう配が30度を超える傾斜地で高さ3mを超えるがけ地等の防災工事費等に補助",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "（申請時期の記載なし）詳細については、がけ地対策室までお問い合わせください。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "がけ地対策室 TEL.076-220-2612",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "防災工事費 補助率１／２ (補助限度額 ６００万円)…防災工事の完了後１０年間は、土地の譲渡、貸し付け等の行為が制限されます。…お気軽にご相談ください",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/77/R8_gakehojo.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "tenkyo",
+  "name": "能登半島地震の引っ越し・入居の助成（転居費用助成・民間賃貸住宅入居助成）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "引っ越し10万円・賃貸の入居20万円",
+  "what": "みなし仮設や親せきの家などから、これからずっと住む家へ移る世帯に、市がお金を出す。",
+  "who": "令和6年1月1日に金沢市に住み、半壊以上などの被害を受けた世帯。移り先は石川県内。1世帯1回。",
+  "when": "新しい家に移った日から6か月以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "住宅政策課（災害用窓口）",
+  "tel": "076-220-2553",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/28402.html",
+  "any": [
+   "quake"
+  ],
+  "all": [],
+  "income": false,
+  "note": "公営住宅に入る世帯は一律10万円の助成がある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "転居費用助成（一律10万円） 民間賃貸住宅入居助成（一律20万円） 公営住宅入居助成（一律10万円）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/28402.html"
+   },
+   {
+    "quote": "1：半壊以上の被災をした世帯 2：敷地被害解体、長期避難世帯 3：応急仮設住宅等から供与期間内に退去した世帯",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/28386.html"
+   },
+   {
+    "quote": "「応急的な住まい」から「恒久的な住まい」への転居日（入居日）から6か月以内",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/28395.html"
+   },
+   {
+    "quote": "災害用窓口（住宅政策課） 電話番号：076-220-2553",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/28386.html"
+   },
+   {
+    "quote": "転居費用助成（一律10万円）民間賃貸住宅入居助成（一律20万円）…転居日（入居日）から6か月以内",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/28402.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kaishu_genzei",
+  "name": "家を直したときの固定資産税の減額（耐震・バリアフリー・省エネ改修）",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "翌年度の固定資産税が3分の1〜2分の1減",
+  "what": "地震に強くする・段差をなくす・窓を断熱にする工事をすると、次の年度の固定資産税が安くなる。",
+  "who": "耐震は昭和57年1月1日以前の家で50万円超。バリアフリーは築10年以上で、65歳以上・要介護認定・障害のある人が住む家。省エネは平成26年4月1日以前の家で窓の断熱を含む60万円超など。",
+  "when": "工事が終わってから3か月以内に申告",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "資産税課 家屋係",
+  "tel": "076-220-2156",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9222.html",
+  "any": [
+   "fix"
+  ],
+  "all": [],
+  "income": false,
+  "note": "耐震は2分の1、バリアフリーと省エネは3分の1。床面積の条件あり。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "翌年度分の固定資産税の税額について2分の1を減額",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9222.html"
+   },
+   {
+    "quote": "120平方メートル相当分までを限度として、3分の1を減額します。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9220.html"
+   },
+   {
+    "quote": "昭和57年1月1日以前から存在している家屋…50万円を超えていること",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9222.html"
+   },
+   {
+    "quote": "新築された日から10年以上を経過した住宅…65歳以上の方、要介護認定または要支援認定を受けた方、障害のある方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9205.html"
+   },
+   {
+    "quote": "改修工事完了後、3か月以内に資産税課まで申告してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9222.html"
+   },
+   {
+    "quote": "担当 資産税課 家屋係 電話番号：076-220-2156",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9222.html"
+   },
+   {
+    "quote": "居住者の中に…いずれかに該当する方がいること 65歳以上の方 介護保険制度の要介護認定または要支援認定を受けた方 障害のある方／平成26年4月1日以前から存在している住宅／改修工事完了後、3か月以内",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shisanzeika/gyomuannai/1/1/tetuduki/genngaku/9205.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "rousui",
+  "name": "水道の漏水減額",
+  "by": "金沢市",
+  "cat": "住まい",
+  "amount": "漏水が最も多い検針月の漏水量の半分を差し引き",
+  "what": "床下や地中など見つけにくい所で水道管から水がもれたとき、直したあとに申請すると料金を減らせる場合がある。",
+  "who": "漏水が地下・壁の中・床下などで、わざと・不注意でなく、修理が終わっていて、給水設備の新設・改修から1年たっていること。もれた量が少ないと対象外。",
+  "when": "修理が終わってから申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢市企業局コールセンター",
+  "tel": "076-220-2555",
+  "url": "https://www2.city.kanazawa.ishikawa.jp/water/charge/gengaku01/",
+  "any": [
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "対象は最も多い検針月だけなので修理は早めに。市の指定工事店で直し、施工証明と写真をそろえる。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "最も漏水量の多かった検針月について、漏水量の２分の１の水量を差し引きます。",
+    "url": "https://www2.city.kanazawa.ishikawa.jp/water/charge/gengaku01/"
+   },
+   {
+    "quote": "漏水が地下埋設部分、壁の中、床下など発見が困難な箇所から発生していること…漏水箇所の修理が完了していること ４．漏水の発生が給水装置の新設又は改修工事から１年以内でないこと…漏水量が少ない場合は対象となりません。",
+    "url": "https://www2.city.kanazawa.ishikawa.jp/water/charge/gengaku01/"
+   },
+   {
+    "quote": "申請を行う前に漏水箇所の修理を完了してください。",
+    "url": "https://www2.city.kanazawa.ishikawa.jp/water/charge/gengaku01/"
+   },
+   {
+    "quote": "コールセンター TEL 076-220-2555 受付時間 9:00～18:00（1月1日～3日は除く）",
+    "url": "https://www2.city.kanazawa.ishikawa.jp/water/charge/gengaku01/"
+   },
+   {
+    "quote": "最も漏水量の多かった検針月について、漏水量の２分の１の水量を差し引きます。／修理までに時間がかかった場合につきましても…最も漏水量の多かった検針月のみが対象",
+    "url": "https://www2.city.kanazawa.ishikawa.jp/water/charge/gengaku01/",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kogaku_ryoyohi",
+  "name": "高額療養費",
+  "by": "国",
+  "cat": "医療",
+  "amount": "月の上限をこえた医療費が戻る",
+  "what": "病院や薬局で払ったお金が1か月の上限をこえたら、こえた分が戻る制度。2026年8月から年間の上限もできた。",
+  "who": "健康保険に入っている人。上限は年齢と収入で変わる。70歳未満で年収約370万〜770万円なら月85,800円＋α、年53万円。",
+  "when": "診療した月の翌月から2年以内（国保の場合）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html",
+  "any": [
+   "med",
+   "sick"
+  ],
+  "all": [],
+  "income": false,
+  "note": "食事代・差額ベッド代は対象外。2027年8月に上限がまた変わる。会社の健康保険の人は加入先へ",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "医療機関に支払った1か月の一部負担金が下の表の自己負担限度額を超えた場合、申請により高額療養費が支給されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "約 370 万円 ～ 約 770 万円 28 万円 ～ 50 万円 210 万円～ 600 万円 85,800 ＋（医療費－ 286,000 ） × 1 ％ 530,000（令和８年８月～令和９年７月の表・70歳未満）",
+    "url": "https://www.mhlw.go.jp/content/001726232.pdf"
+   },
+   {
+    "quote": "申請期間は原則として診療日の翌月から2年間となります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "令和８年８月からは新たに年単位の上限額を設ける「年間上限」が設けられ",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "厚労省PDF p4（令和8年8月〜令和9年7月・70歳未満）「約370万円～約770万円 … 85,800＋（医療費－286,000）×1％ ＜44,400＞ 530,000」／金沢市の画像表 区分ウ「85,800円+(総医療費－286,000円)×1% 多数回44,400円 年間上限530,000円」／金沢市「申請期間は原則として診療日の翌月から2年間」「年間上限は8月～翌年7月の期間が対象」／電話番号050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html ; https://www4.city.kanazawa.lg.jp/material/images/group/54/gendogaku_r907.jpg ; https://www.mhlw.go.jp/content/001726232.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "gendogaku_tekiyo",
+  "name": "限度額適用（マイナ保険証・限度額適用認定証）",
+  "by": "国",
+  "cat": "医療",
+  "amount": "窓口の支払いが上限額までで済む",
+  "what": "入院などで高い医療費がかかるとき、窓口で払うお金をはじめから月の上限までにできるしくみ。",
+  "who": "健康保険に入っている人。マイナ保険証なら手続きなし。ない人は「限度額適用認定証」を先に申請する。",
+  "when": "入院や高い治療の前。証は申請した月の1日から有効",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html",
+  "any": [
+   "med",
+   "sick"
+  ],
+  "all": [],
+  "income": false,
+  "note": "国保料の滞納があると使えないことがある。会社の健康保険の人は加入先へ",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "「マイナ保険証」又は「限度額適用認定証」を提示することで、支払いが自己負担限度額までで済むようになります",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "適用区分が確認できれば、事前の「限度額適用認定証」の交付申請が不要になります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "申請のあった月の1日から有効となる「限度額適用認定証」が交付されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "「事前の『限度額適用認定証』の交付申請が不要になります」「申請のあった月の1日から有効」「国民健康保険料に滞納がある場合は医療機関等で適用区分が確認できません」",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "gassan_iryo_kaigo",
+  "name": "高額医療・高額介護合算療養費",
+  "by": "国",
+  "cat": "医療",
+  "amount": "年の上限をこえた分が戻る",
+  "what": "1年間の医療費と介護サービス費の自己負担を足して、上限をこえた分が戻る制度。",
+  "who": "同じ医療保険の世帯で、医療と介護の両方に自己負担がある世帯。年の上限は所得で19万〜212万円。",
+  "when": "毎年8月〜翌7月分をまとめて計算。対象世帯に市から申請書が届く",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html",
+  "any": [
+   "med",
+   "kaigo"
+  ],
+  "all": [
+   "med",
+   "kaigo"
+  ],
+  "income": false,
+  "note": "こえた分が500円以下だと対象外。期間中に保険が変わった人は証明書が必要",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "自己負担限度額（年額）を超えた場合に、申請により超えた分が支給されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "医療保険と介護保険の両方で負担がある世帯が対象となり、どちらか一方の負担のみの世帯は対象になりません。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "（ア）計算期間中変更なく金沢市国民健康保険と金沢市介護保険に加入している世帯 →支給対象者にお知らせと申請書を送付します。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html"
+   },
+   {
+    "quote": "「どちらか一方の負担のみの世帯は対象になりません」70歳未満 212万〜34万円、70歳以上 212万〜19万円「500円以下の場合は、支給の対象となりません」「（ア）計算期間中変更なく…支給対象者にお知らせと申請書を送付します」",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12377.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shobyo_teate",
+  "name": "傷病手当金",
+  "by": "国",
+  "cat": "医療",
+  "amount": "休んだ日の給料の約3分の2",
+  "what": "会社の健康保険に入る人が、仕事と関係ない病気やけがで休み、給料が出ないときに生活を支えるお金。",
+  "who": "会社の健康保険の本人。連続3日休んだあと、4日目以降の休みが対象。仕事が原因の場合は労災保険。",
+  "when": "休んだ日ごとに、翌日から2年以内。通算1年6か月まで",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "協会けんぽ石川支部（ほかの保険の人は加入先）",
+  "tel": "076-264-7200",
+  "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html",
+  "any": [
+   "sick"
+  ],
+  "all": [],
+  "income": false,
+  "note": "1年以上入っていた人は、退職後も続けてもらえる場合がある",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "１日あたり支給額 5,670円×2/3＝3,780円（１円未満四捨五入）",
+    "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html"
+   },
+   {
+    "quote": "業務外の事由による病気やケガの療養のため仕事を休んだ日から連続して3日間(待期)の後、4日目以降の仕事に就けなかった日に対して支給されます。",
+    "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html"
+   },
+   {
+    "quote": "健康保険給付を受ける権利は、受けることができるようになった日の翌日（消滅時効の起算日）から2年で時効になります。",
+    "url": "https://www.kyoukaikenpo.or.jp/application_form/benefit/001/index.html"
+   },
+   {
+    "quote": "傷病手当金の支給期間は、支給を開始した日から通算して1年6か月です。",
+    "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html"
+   },
+   {
+    "quote": "電話番号：076-264-7200（代表）",
+    "url": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/about/location/index.html"
+   },
+   {
+    "quote": "「支給を開始した日から通算して1年6か月」「連続して3日間(待期)の後、4日目以降」「5,670円×2/3＝3,780円」「消滅時効の起算日は、労務不能であった日ごとにその翌日」石川支部「076-264-7200（代表）」",
+    "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "iryohi_kojo",
+  "name": "医療費控除",
+  "by": "国",
+  "cat": "医療",
+  "amount": "払いすぎた所得税が戻る",
+  "what": "家族の分も合わせた1年の医療費が10万円などをこえると、税金が安くなる制度。",
+  "who": "1年の医療費が、保険金などを引いて10万円をこえた人。総所得200万円未満なら、その5％をこえた人。",
+  "when": "翌年1月1日から5年間（還付の申告）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+  "any": [
+   "med"
+  ],
+  "all": [],
+  "income": false,
+  "note": "200万円は税金から引く額ではなく所得から引く額。市販薬には別の特例もある",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "医療費控除の金額は、次の式で計算した金額（最高で200万円）です。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm"
+   },
+   {
+    "quote": "（2）10万円 （注）その年の総所得金額等が200万円未満の人は、総所得金額等の5パーセントの金額",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm"
+   },
+   {
+    "quote": "還付申告書は、確定申告期間とは関係なく、その年の翌年1月1日から5年間提出することができます。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm"
+   },
+   {
+    "quote": "076-261-3221",
+    "url": "https://www.nta.go.jp/about/organization/kanazawa/location/ishikawa/kanazawa/index.htm"
+   },
+   {
+    "quote": "「最高で200万円」「（2）10万円（注）総所得金額等が200万円未満の人は、総所得金額等の5パーセント」「その年の翌年1月1日から5年間提出することができます」金沢税務署「076-261-3221（代表電話番号）」",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "ganka_wig",
+  "name": "がん患者アピアランスケア支援事業（ウィッグなど）",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "費用の半分（各最大2万円）",
+  "what": "がんの治療で髪が抜けたり胸を手術したりした人の、ウィッグや下着などの費用を助ける制度。",
+  "who": "金沢市に住民登録があり、がん治療による脱毛や乳房の手術で補整具を買った人。過去に同じ種類の助成を受けていない人。",
+  "when": "買った日から1年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/shinseishodownload/23806.html",
+  "any": [
+   "med",
+   "sick"
+  ],
+  "all": [],
+  "income": false,
+  "note": "領収書の原本が必要。ウィッグと、左右の乳房補整具はそれぞれ1回まで",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "対象ごとに、購入費の2分の1の額（上限額有り）まで助成します。／ウィッグ本体（頭皮保護用ネット及びウィッグ付き帽子を含む） 2万円 1回まで",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/shinseishodownload/23806.html"
+   },
+   {
+    "quote": "がん治療に伴う脱毛又は乳房切除により補整具を購入した方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/shinseishodownload/23806.html"
+   },
+   {
+    "quote": "補整具購入日から1年以内",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/shinseishodownload/23806.html"
+   },
+   {
+    "quote": "電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/shinseishodownload/23806.html"
+   },
+   {
+    "quote": "「購入費の2分の1の額（上限額有り）」ウィッグ2万円・乳房補整具 左右各2万円「補整具購入日から1年以内」「過去に石川県内市町から同種の補整具購入に対する助成を受けてない方」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/shinseishodownload/23806.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "donor_josei",
+  "name": "骨髄等ドナー助成金",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "1日2万円（最大14万円）",
+  "what": "骨髄バンクを通して骨髄などを提供した人に、通院や入院で休んだ日の分のお金を出す制度。",
+  "who": "提供した日に金沢市に住んでいる人。勤め先にドナー休暇がなく、市税の滞納もないこと。",
+  "when": "提供が終わった日から90日以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "地域保健課（金沢市保健所）",
+  "tel": "076-234-5102",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/1_1/1_2/1_2_4/1_2_4_9/24630.html",
+  "any": [
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "通院又は入院の日数に2万円を乗じて得た額とし、1回の骨髄等の提供につき、14万円を上限とします。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/1_1/1_2/1_2_4/1_2_4_9/24630.html"
+   },
+   {
+    "quote": "ドナー休暇制度を設けている企業、団体等に属していないこと。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/1_1/1_2/1_2_4/1_2_4_9/24630.html"
+   },
+   {
+    "quote": "骨髄等の提供が完了した日から90日以内に保健所地域保健課まで提出してください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/1_1/1_2/1_2_4/1_2_4_9/24630.html"
+   },
+   {
+    "quote": "電話番号：076-234-5102",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/1_1/1_2/1_2_4/1_2_4_9/24630.html"
+   },
+   {
+    "quote": "「日数に2万円を乗じて得た額とし…14万円を上限」「提供が完了した日から90日以内」「ドナー休暇制度を設けている企業、団体等に属していないこと」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/1_1/1_2/1_2_4/1_2_4_9/24630.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kenshin",
+  "name": "がん検診・すこやか検診・特定健診",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "がん検診が無料〜1,500円",
+  "what": "がんや生活習慣病を早く見つける検査を、安い料金で受けられる制度。",
+  "who": "特定健診は市の国保・後期高齢者医療の人など。がん検診は職場で受けられない市民も対象。検査ごとに年齢が決まっている。",
+  "when": "令和8年度は終了（病院は10月31日、集団検診は12月19日まで）。次回は未発表",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課（健康診査専用電話）",
+  "tel": "076-220-2730",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kenshin_kenshin/12220.html",
+  "any": [
+   "vax",
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "70歳以上や市民税非課税世帯の人などは無料。対象者には4月末に受診券が届く",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "500円 800円 無料 1,500円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/46/R08kenshin-shiori.pdf"
+   },
+   {
+    "quote": "金沢市に住民票があり、がん検診の対象年齢であればどなたでも受診できます。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/46/R08kenshin-shiori.pdf"
+   },
+   {
+    "quote": "すこやか検診 実施期間は5/1（金）～10/31（土）／集団検診 実施期間は5/16（土）～12/19（土）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/46/R08kenshin-shiori.pdf"
+   },
+   {
+    "quote": "電話番号：076-220-2730（健康診査専用電話）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kenshin_kenshin/12220.html"
+   },
+   {
+    "quote": "実施期間は5/1（金）～10/31（土）／実施期間は5/16（土）～12/19（土）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/46/R08kenshin-shiori.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "vax_taijohoshin",
+  "name": "高齢者の帯状疱疹予防接種",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "生ワクチン2,600円で受けられる",
+  "what": "痛みが長く続くこともある「帯状疱疹」を防ぐワクチンを、決まった年齢で安く受けられる制度。",
+  "who": "令和8年度に65・70・75・80・85・90・95・100歳になる人。60〜64歳はHIVで重い免疫の障害がある人。接種を終えた人は対象外。",
+  "when": "2027年3月31日まで",
+  "deadline": "2027-03-31",
+  "before": false,
+  "auto": false,
+  "place": "健康政策課（予防接種専用電話）",
+  "tel": "076-220-2701",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/30302.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "2種類あり、もう一方は2回で14,000円。非課税世帯で収入が少ない人は無料",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "乾燥弱毒生水痘ワクチン「ビケン」：2,600円／乾燥組換え帯状疱疹ワクチン「シングリックス」：7,000円/回（合計 14,000円）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/30302.html"
+   },
+   {
+    "quote": "令和8年度に65歳、70歳、75歳、80歳、85歳、90歳、95歳、および100歳になる方",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/30302.html"
+   },
+   {
+    "quote": "令和8年8月1日（土曜日）～令和9年3月31日（水曜日）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/30302.html"
+   },
+   {
+    "quote": "予防接種専用電話 ： 076-220-2701",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/30302.html"
+   },
+   {
+    "quote": "乾燥弱毒生水痘ワクチン「ビケン」：2,600円／「シングリックス」：7,000円/回（合計 14,000円）／令和8年8月1日（土曜日）～令和9年3月31日（水曜日）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/30302.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "vax_flu",
+  "name": "高齢者のインフルエンザ予防接種",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "1,500円で受けられる",
+  "what": "インフルエンザのワクチンを安く受けられる制度。重い病気になるのを防ぐ。",
+  "who": "65歳以上の人。60〜64歳は心臓・じん臓・呼吸器などに重い障害がある人（身体手帳1級程度）。",
+  "when": "2027年1月31日まで",
+  "deadline": "2027-01-31",
+  "before": false,
+  "auto": false,
+  "place": "健康政策課（予防接種専用電話）",
+  "tel": "076-220-2701",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12249.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "予防接種券が必要。生活保護や、非課税世帯で収入が少ない人は無料",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "1,500円 （医療機関の窓口でお支払いください。）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12249.html"
+   },
+   {
+    "quote": "65歳以上の方（昭和36年12月31日以前に生まれた方）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12249.html"
+   },
+   {
+    "quote": "令和8年10月1日（木曜日）～令和9年1月31日（日曜日）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12249.html"
+   },
+   {
+    "quote": "予防接種専用電話 ： 076-220-2701",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12249.html"
+   },
+   {
+    "quote": "令和8年10月1日（木曜日）～令和9年1月31日（日曜日）／1,500円",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12249.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "vax_haien",
+  "name": "高齢者の肺炎球菌予防接種",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "3,600円で受けられる",
+  "what": "肺炎の原因になる菌から体を守るワクチンを安く受けられる制度。",
+  "who": "65歳の人（66歳の誕生日の前日まで）。過去に受けた人は対象外。60〜64歳は重い障害がある人だけ。",
+  "when": "66歳の誕生日の前日まで（60〜64歳の人は2027年3月31日まで）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課（予防接種専用電話）",
+  "tel": "076-220-2701",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12250.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "66歳になると安く受けられない。生活保護の人などは無料",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "（令和8年度：3,600円または無料*）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12250.html"
+   },
+   {
+    "quote": "原則、予防接種券が届いた方であっても、過去に肺炎球菌感染症予防接種を受けたことのある方は、定期予防接種の対象とはなりません。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12250.html"
+   },
+   {
+    "quote": "令和8年8月1日（土曜日）～ 66歳の誕生日の前日まで",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12250.html"
+   },
+   {
+    "quote": "予防接種専用電話 ： 076-220-2701",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12250.html"
+   },
+   {
+    "quote": "実施期間：令和8年8月1日（土曜日）～ 66歳の誕生日の前日まで／3．60歳以上65歳未満の方で…重度障害を有する方 実施期間：令和8年8月1日（土曜日） ～ 令和9年3月31日（水曜日）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/12250.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "vax_corona",
+  "name": "高齢者の新型コロナ予防接種",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "5,200円で受けられる",
+  "what": "新型コロナのワクチンを、市の助けで受けられる制度。重い病気になるのを防ぐ。",
+  "who": "65歳以上の人。60〜64歳は心臓・じん臓・呼吸器などに重い障害がある人（身体手帳1級程度）。",
+  "when": "2027年3月31日まで",
+  "deadline": "2027-03-31",
+  "before": false,
+  "auto": false,
+  "place": "健康政策課（予防接種専用電話）",
+  "tel": "076-220-2701",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/27521.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "生活保護や、非課税世帯で収入が少ない人は無料",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "5,200円（医療機関の窓口でお支払いください。）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/27521.html"
+   },
+   {
+    "quote": "65歳以上の方（昭和37年4月1日以前に生まれた方）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/27521.html"
+   },
+   {
+    "quote": "令和8年10月1日（木曜日）～令和9年3月31日（水曜日）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/27521.html"
+   },
+   {
+    "quote": "予防接種専用電話 ： 076-220-2701",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/27521.html"
+   },
+   {
+    "quote": "65歳以上の方（昭和37年4月1日以前に生まれた方）／令和8年10月1日（木曜日）～令和9年3月31日（水曜日）／5,200円（医療機関の窓口でお支払いください。）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/yobosesshu/2/27521.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "muryo_shinryo",
+  "name": "無料低額診療事業",
+  "by": "金沢市",
+  "cat": "医療",
+  "amount": "診療費の10%以上を減額（全額の場合も）",
+  "what": "お金がなくて病院に行けない人が、決まった医療機関で無料か安い料金で診てもらえる。",
+  "who": "収入が少ないなどで生活が苦しい人。基準は医療機関ごとにちがう。",
+  "when": "受診の前に、病院の相談員へ",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "実施医療機関（城北病院・済生会金沢病院など）",
+  "tel": "076-220-2292",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html",
+  "any": [
+   "down",
+   "low",
+   "med"
+  ],
+  "all": [],
+  "income": true,
+  "note": "市内7か所で実施。病院の電話は市のページに一覧がある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "減免金額 診療費の10％以上 (注意)減免額は、各医療機関により異なります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html"
+   },
+   {
+    "quote": "無料又は低額な料金で診療を行う事業です。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html"
+   },
+   {
+    "quote": "低所得者等の生計困難な方 (注意)減免基準は、各医療機関により異なります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html"
+   },
+   {
+    "quote": "事業内容の詳細や利用方法については、下記の医療機関にお問い合わせください。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html"
+   },
+   {
+    "quote": "生活支援課…電話番号：076-220-2292",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html"
+   },
+   {
+    "quote": "減免金額 診療費の10％以上／低所得者等の生計困難な方／実施医療機関一覧表（7か所）／生活支援課 076-220-2292",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/seikatsufukushi/shienseido_choikin/15668.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kaigo_jutaku",
+  "name": "介護保険の住宅改修費（手すり・段差・トイレなど）",
+  "by": "国",
+  "cat": "介護・高齢",
+  "amount": "工事20万円まで・最大18万円もどる",
+  "what": "手すりをつける、段差をなくすなど、介護が必要な人の家の工事費の7〜9割が出る。",
+  "who": "要介護・要支援の認定を受け、自宅で暮らす人。住民票のある家の工事だけ。新築・増築は対象外。",
+  "when": "工事の前に申請し、市の確認の通知が来てから着工",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "介護保険課",
+  "tel": "076-220-2264",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8304.html",
+  "any": [
+   "kaigo",
+   "old",
+   "disab"
+  ],
+  "all": [],
+  "income": false,
+  "note": "まずケアマネジャーか地域包括支援センターに相談。支払いから2年で権利が消える。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "利用限度額（対象となる工事費）は20万円…支給される金額は18万円まで…2割負担の方は16万円まで、3割負担の方は14万円まで",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8304.html"
+   },
+   {
+    "quote": "介護保険制度において要介護または要支援と認定された方。在宅で生活されている方。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8304.html"
+   },
+   {
+    "quote": "工事着工前に事前申請書類を提出し…",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8304.html"
+   },
+   {
+    "quote": "介護保険課 電話番号：076-220-2264",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/gyomuannai/1/1/3/4523.html"
+   },
+   {
+    "quote": "支給される金額は18万円までです。…20万円を超えるまで重ねて申請可能…2年経つと給付を受けられなくなります…「確認結果のお知らせ」が届いてから着工",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8304.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "sumaizukuri",
+  "name": "お風呂・トイレ改修の上乗せ助成（要介護高齢者等の生活自立のための住まいづくり助成）",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "最大50万〜100万円（世帯で違う）",
+  "what": "介護保険だけでは足りない、お風呂やトイレの改修、段差解消機などの費用を市が助ける制度。",
+  "who": "要介護・要支援か、身体障害者手帳1・2級（下肢・体幹）など。市税を完納し、住む人全員の所得税の合計が年5万円以下。",
+  "when": "工事の前に申請。助成の通知を受けてから着工",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "介護保険課",
+  "tel": "076-220-2264",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8306.html",
+  "any": [
+   "kaigo",
+   "old",
+   "disab"
+  ],
+  "all": [],
+  "income": true,
+  "note": "生活保護は100万円、非課税世帯は70万円、ほかは50万円まで。介護保険などの分を含む。年度内の完了が必要。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "生活保護世帯 100％ 100万円／所得税または市民税非課税世帯 90％ 70万円／所得税5万円以下世帯 70％ 50万円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8306.html"
+   },
+   {
+    "quote": "市税を完納していること…居住者全員の合計年間所得税額が5万円以下であること",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8306.html"
+   },
+   {
+    "quote": "必ず通知を受け取ってから着工をしてください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8306.html"
+   },
+   {
+    "quote": "担当 介護保険課（電話番号076-220-2264）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8306.html"
+   },
+   {
+    "quote": "生活保護世帯 100％ 100万円／非課税世帯 90％ 70万円／所得税5万円以下世帯 70％ 50万円…居住者全員の合計年間所得税額が5万円以下…必ず通知を受け取ってから着工",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8306.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kogaku_kaigo",
+  "name": "高額介護サービス費",
+  "by": "国",
+  "cat": "介護・高齢",
+  "amount": "月の上限をこえた分が戻る",
+  "what": "介護サービスで払ったお金が1か月の上限をこえたら、こえた分が戻る制度。",
+  "who": "介護サービスを使う人。多くの課税世帯は月44,400円、全員が非課税の世帯は月24,600円などが上限。",
+  "when": "2年以内。1回申請すれば次からは自動",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "介護保険課",
+  "tel": "076-220-2264",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8301.html",
+  "any": [
+   "kaigo"
+  ],
+  "all": [],
+  "income": false,
+  "note": "対象になりそうな人には市から申請書が届く。施設の食費・部屋代は対象外",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "同じ月に利用したサービスの自己負担額が負担上限額を超えた場合、申請により超えた額が払い戻されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8301.html"
+   },
+   {
+    "quote": "世帯全員が市民税非課税の方 ２４，６００円 市民税課税世帯で市民税課税所得 380 万円未満 ４４，４００円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/51/202608_kougaku.pdf"
+   },
+   {
+    "quote": "支給を受ける権利は2年で時効となりますので、お早めにお手続きください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8301.html"
+   },
+   {
+    "quote": "電話番号：076-220-2264",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8301.html"
+   },
+   {
+    "quote": "PDF「市民税課税世帯で市民税課税所得380万円未満 ４４，４００円」「世帯全員が市民税非課税の方 ２４，６００円」／「支給を受ける権利は2年で時効」「一度申請を行えば…自動的に指定口座に振り込まれます」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8301.html ; https://www4.city.kanazawa.lg.jp/material/files/group/51/202608_kougaku.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "futan_gendogaku",
+  "name": "介護施設の食費・部屋代の軽減（負担限度額認定）",
+  "by": "国",
+  "cat": "介護・高齢",
+  "amount": "施設の食費・部屋代が安くなる",
+  "what": "特別養護老人ホームなどの施設やショートステイで払う、食費と部屋代を安くする制度。",
+  "who": "世帯全員（別世帯の配偶者も）が市民税非課税で、貯金などが基準以下の人（単身500万〜1,000万円以下など）。",
+  "when": "申請した月の初日から適用。毎年8月に更新の申請が必要",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "介護保険課",
+  "tel": "076-220-2264",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html",
+  "any": [
+   "kaigo"
+  ],
+  "all": [],
+  "income": true,
+  "note": "さかのぼれないので早めに申請を。通帳の写しが必要",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "預貯金等の資産要件に該当する方については、申請により負担額が軽減されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html"
+   },
+   {
+    "quote": "世帯全員が非課税であること。別世帯の配偶者（事実婚を含む）がいる場合は、配偶者も非課税であること。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html"
+   },
+   {
+    "quote": "限度額認定は申請のあった月の初日から適用されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html"
+   },
+   {
+    "quote": "この制度の適用の期間は、8月1日から翌年7月31日までです。適用期間ごとに申請が必要になります",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html"
+   },
+   {
+    "quote": "電話番号：076-220-2264",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html"
+   },
+   {
+    "quote": "「単身1,000万円以下（夫婦2,000万円以下）」〜「単身500万円以下（夫婦1,500万円以下）」「申請のあった月の初日から適用」「8月1日から翌年7月31日まで…適用期間ごとに申請が必要」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8303.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "fukushi_yogu",
+  "name": "介護保険の福祉用具購入費",
+  "by": "国",
+  "cat": "介護・高齢",
+  "amount": "年10万円までの9〜7割",
+  "what": "腰かけ便座やお風呂のいすなど、介護に使う道具を買ったお金の多くが後から戻る制度。",
+  "who": "要介護・要支援の認定を受けている人。市などが指定した店で、決められた品目を買うこと。",
+  "when": "買ってから2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "介護保険課",
+  "tel": "076-220-2264",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8300.html",
+  "any": [
+   "kaigo"
+  ],
+  "all": [],
+  "income": false,
+  "note": "先に全額払う。買う前にケアマネジャーか市に相談を",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "利用限度額の範囲内でかかった費用の9割（一定以上の所得者は8割又は7割）が支給されます。／年間（4月～翌年3月）10万円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8300.html"
+   },
+   {
+    "quote": "介護認定を受けている被保険者／指定事業者以外から購入した場合は、支給されません。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8300.html"
+   },
+   {
+    "quote": "支給を受ける権利は2年で時効となりますので、お早めにお手続きください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8300.html"
+   },
+   {
+    "quote": "電話番号：076-220-2264",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8300.html"
+   },
+   {
+    "quote": "「かかった費用の9割（一定以上の所得者は8割又は7割）」「年間（4月～翌年3月）10万円」「指定事業者以外から購入した場合は、支給されません」「2年で時効」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kaigohokenka/shinseishodownload/8300.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kamiomutsu",
+  "name": "紙おむつの給付",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "紙おむつが無料でもらえる",
+  "what": "家で介護を受けている、ねたきりなどの高齢者に紙おむつを無料で渡す制度。",
+  "who": "65歳以上で要介護4・5、家で3か月をこえてねたきりか重い認知症の人。本人・家族の市民税所得割が各69,000円以下。",
+  "when": "いつでも申請できる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html",
+  "any": [
+   "kaigo"
+  ],
+  "all": [],
+  "income": true,
+  "note": "入院・施設に入ると止まる。重い認知症は要介護3でも対象になる場合がある",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "紙おむつが必要な方に現物給付します。／費用 無料",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html"
+   },
+   {
+    "quote": "本人、配偶者および扶養義務者の市民税所得割額が各々69,000円以下の方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html"
+   },
+   {
+    "quote": "要介護4または5の方に限ります（重度の認知症の方は要介護3でも支給する場合があります）。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html"
+   },
+   {
+    "quote": "申請に必要なもの 紙おむつ給付申請書",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html"
+   },
+   {
+    "quote": "「紙おむつが必要な方に現物給付します」「市民税所得割額が各々69,000円以下の方」「重度の認知症の方は要介護3でも支給する場合があります」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4461.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kaigo_teate",
+  "name": "介護手当金（ねたきり高齢者等介護手当金）",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "月5,000円",
+  "what": "家でねたきりなどの高齢者を介護している家族に、毎月お金を出す金沢市の制度。",
+  "who": "65歳以上・要介護4・5の人を、家で3か月以上介護する配偶者か3親等以内の親族。介護者は無職か、週6時間以内の内職など、自宅での自営業・農作業の人。",
+  "when": "年3回（4月・8月・12月）に支給。早めに申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4465.html",
+  "any": [
+   "kaigo"
+  ],
+  "all": [],
+  "income": false,
+  "note": "外に働きに出ている人は対象外。重い認知症は要介護3でも対象の場合がある。入院・施設入所中は対象外",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "月額5,000円が年3回（4月、8月、12月）に分けて支給されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4465.html"
+   },
+   {
+    "quote": "介護者が、無職または1週間で6時間を超えない範囲での内職等、自宅での自営業又は農作業であること。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4465.html"
+   },
+   {
+    "quote": "基準日時点（4月1日、8月1日、12月1日）で、在宅で3か月を経過して常時介護している方に対して",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4465.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4465.html"
+   },
+   {
+    "quote": "「介護者が、無職または1週間で6時間を超えない範囲での内職等、自宅での自営業又は農作業であること。」「（重度の認知症の場合は要介護3でも支給する場合があります）」「月額5,000円が年3回（4月、8月、12月）」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4465.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shingu_rihatsu",
+  "name": "寝具乾燥消毒・理髪美容カットサービス",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "無料（寝具年12回・散髪年2回）",
+  "what": "ふとんの乾燥や水洗いと、家まで来てくれる散髪を無料で使えるサービス。",
+  "who": "家で3か月をこえてねたきりか重い認知症の、おおむね65歳以上の人。寝具はヘルパーを使う一人暮らしの65歳以上も対象。",
+  "when": "いつでも申請できる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4464.html",
+  "any": [
+   "kaigo"
+  ],
+  "all": [],
+  "income": false,
+  "note": "2つは別々の申請書",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "（乾燥消毒 年9回、水洗い 年3回）／費用 無料",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4464.html"
+   },
+   {
+    "quote": "出張して自宅で年2回まで利用できます。／費用 無料",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4467.html"
+   },
+   {
+    "quote": "在宅で3か月を経過してねたきりまたは重度の認知症のおおむね65歳以上の方及びヘルパーを利用している65歳以上のひとり暮らしの方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4464.html"
+   },
+   {
+    "quote": "申請に必要なもの 寝具乾燥消毒サービス利用申請書",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4464.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4464.html"
+   },
+   {
+    "quote": "「乾燥消毒 年9回、水洗い 年3回」費用無料／「自宅で年2回まで利用できます」費用無料「ヘルパーを利用している65歳以上のひとり暮らしの方」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4464.html ; https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4467.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "gps_josei",
+  "name": "認知症の人のGPS機器の助成（見守りサービス利用助成）",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "最大1万円",
+  "what": "認知症で道に迷うおそれのある人が持つ、GPS機器の購入やレンタルの費用を助ける制度。",
+  "who": "金沢市の自宅で暮らす65歳以上（若年性は40歳以上）の認知症またはその疑いがある人と、介護する家族。",
+  "when": "買う・借りる前に申請",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/4/5/32014.html",
+  "any": [
+   "kaigo",
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "1回・1台まで。スマホや腕時計型、毎月の利用料は対象外",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "対象経費の額（上限10,000円）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/4/5/32014.html"
+   },
+   {
+    "quote": "65歳以上で、認知症またはその疑いがあり、行方不明になるおそれがある方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/4/5/32014.html"
+   },
+   {
+    "quote": "購入・レンタルをする前に、まず市へ申請してください（購入・レンタル後の申請不可）。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/4/5/32014.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/4/5/32014.html"
+   },
+   {
+    "quote": "「購入・レンタルをする前に、まず市へ申請してください（購入・レンタル後の申請不可）」「上限10,000円」「40歳以上65歳未満で、若年性認知症」「1回、かつ1台まで」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/4/5/32014.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kinkyu_tsuho",
+  "name": "ひとり暮らし高齢者緊急通報システム",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "月300円で緊急ボタンを借りる",
+  "what": "ボタンを押すと24時間、看護師などにつながる機械を借りられる制度。人の動きを見るセンサーも付く。",
+  "who": "75歳以上の一人暮らし。または75歳以上だけの世帯で、要介護4・5のねたきりの人がいる世帯。",
+  "when": "いつでも申請できる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "携帯電話回線は月620円。申込みは地域包括支援センターへ",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "固定電話回線・・・ 月額300円 携帯電話回線・・・ 月額620円 ※生活保護世帯は無料",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html"
+   },
+   {
+    "quote": "75歳以上のひとり暮らし高齢者世帯",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html"
+   },
+   {
+    "quote": "担当の金沢市地域包括支援センター 午前9時から午後5時まで",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html"
+   },
+   {
+    "quote": "「75歳以上のひとり暮らし高齢者世帯」「固定電話回線・・・ 月額300円 携帯電話回線・・・ 月額620円 ※生活保護世帯は無料」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "koreisha_bus",
+  "name": "高齢者公共交通乗車券購入助成",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "定期券代 月1,200円〜8,170円",
+  "what": "免許のない75歳以上の人が、バスや鉄道の定期券などを買うお金を助ける制度。",
+  "who": "金沢市に住む75歳以上で、運転免許証を持たない人。免許を自分で返した人は助成が大きい。",
+  "when": "買う前に申請し、届いた助成券で買う。返納者の分は返納日から1年以内",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "交通政策課",
+  "tel": "076-220-2038",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kotsuseisakuka/gyomuannai/1/3/23930.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "免許返納者は月8,170円を3か月、または回数券など月1,000円を1年間。その後は月1,200円",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "75歳以上の自主返納者（申請後3か月間）8,170円 運転免許なし1,200円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kotsuseisakuka/gyomuannai/1/3/23930.html"
+   },
+   {
+    "quote": "運転免許証自主返納者など運転免許証を持たない高齢者（75歳以上の方）への外出支援として、バスや鉄道の定期券等の購入費の助成を行っています。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kotsuseisakuka/gyomuannai/1/3/23930.html"
+   },
+   {
+    "quote": "自主返納者として助成を受けるためには、自主返納日から1年以内の申請が必要です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kotsuseisakuka/gyomuannai/1/3/23930.html"
+   },
+   {
+    "quote": "電話番号：076-220-2038",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kotsuseisakuka/gyomuannai/1/3/23930.html"
+   },
+   {
+    "quote": "令和8年度チラシ p2「助成の申請→ご自宅に『助成券』が届く→『助成券』を使って公共交通乗車券を購入」「申請してからご自宅へ『助成券』が届くまで10日間程度」／ページ「自主返納日から1年以内の申請が必要」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kotsuseisakuka/gyomuannai/1/3/23930.html ; https://www4.city.kanazawa.lg.jp/material/files/group/8/seidochirashiR8.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nyuyoku_ken",
+  "name": "ふれあい入浴補助券",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "銭湯が1回170円（年22枚）",
+  "what": "65歳以上の人が、市内の銭湯に1回170円で入れる券をもらえる制度。",
+  "who": "金沢市に住民登録がある65歳以上の人。所得は関係なし。",
+  "when": "令和8年度の券は2027年3月31日まで使える",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9270.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "電子申請・はがきでも申し込める。なくしても再発行なし",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "交付枚数 年間22枚 自己負担 1回あたり170円（令和8年4月1日（水曜日）から）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9270.html"
+   },
+   {
+    "quote": "金沢市に住民登録されている65歳以上の方に入浴補助券を交付します。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9270.html"
+   },
+   {
+    "quote": "有効期間 4月1日～3月31日",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9270.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9270.html"
+   },
+   {
+    "quote": "「交付枚数 年間22枚」「自己負担 1回あたり170円（令和8年4月1日（水曜日）から）」「有効期間 4月1日～3月31日」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9270.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "hari_kyu",
+  "name": "はり・きゅう・マッサージ施術費助成券",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "1回1,300円の券を年18枚まで",
+  "what": "健康保険がきかない、はり・きゅう・マッサージで使える割引券をもらえる制度。",
+  "who": "金沢市に住民票がある70歳以上の人。65〜69歳は一定の障害がある人（手帳1〜3級など）。",
+  "when": "いつでも。もらえる枚数は申請した月で減る",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishanokenkozukuri/12213.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "市が指定した施術所だけで使える",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "1回1,300円の助成券を年間18枚を限度に交付（月割）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishanokenkozukuri/12213.html"
+   },
+   {
+    "quote": "金沢市に住民票がある方で、満70歳以上の方および満65歳以上で一定の障害をお持ちの方",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishanokenkozukuri/12213.html"
+   },
+   {
+    "quote": "【即日交付開始日】令和8年3月23日（月曜日）から",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishanokenkozukuri/12213.html"
+   },
+   {
+    "quote": "電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishanokenkozukuri/12213.html"
+   },
+   {
+    "quote": "「1回1,300円の助成券を年間18枚を限度に交付（月割）」「身体障害者手帳の1〜3級、4級の一部など」",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishanokenkozukuri/12213.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "choju_oiwai",
+  "name": "長寿お祝い金・お祝い品",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "100歳に5万円",
+  "what": "長生きをお祝いして、100歳の人にお金と品物、88歳の人に品物をおくる制度。",
+  "who": "その年度に100歳か88歳になる人で、9月15日に金沢市に1年以上住民登録して住んでいる人。",
+  "when": "申請はいらない。9月15日ごろに届く",
+  "deadline": null,
+  "before": false,
+  "auto": true,
+  "place": "福祉政策課",
+  "tel": "076-220-2288",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4460.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "88歳はお祝い品だけ",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "お祝い品・お祝い金（50,000円）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4460.html"
+   },
+   {
+    "quote": "年度内に満100歳の誕生日を迎える方で、支給日（9月15日）に金沢市において1年以上住民登録をして居住している方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4460.html"
+   },
+   {
+    "quote": "いずれも申請の必要はありません。市から対象者の方へ事前にお知らせします。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4460.html"
+   },
+   {
+    "quote": "電話番号：076-220-2288",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4460.html"
+   },
+   {
+    "quote": "「お祝い品・お祝い金（50,000円）」「支給日（9月15日）に金沢市において1年以上住民登録をして居住している方」「いずれも申請の必要はありません」",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/4460.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "koreisha_shogai_kojo",
+  "name": "手帳がない高齢者の障害者控除対象者認定",
+  "by": "金沢市",
+  "cat": "介護・高齢",
+  "amount": "所得税・住民税が安くなる",
+  "what": "障害者手帳がなくても、体の不自由や認知症がある高齢者なら、税金の障害者控除を使える証明を出す制度。",
+  "who": "12月31日に65歳以上で、手帳がもらえる程度の体の不自由や認知症がある人。本人か、養っている家族に税金がかかること。",
+  "when": "対象の年の翌年1月1日から5年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "介護保険課",
+  "tel": "076-220-2264",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/todokede/15561.html",
+  "any": [
+   "old",
+   "kaigo"
+  ],
+  "all": [],
+  "income": false,
+  "note": "6か月以上ねたきりの人はこの申請は不要。要介護認定があれば診断書はいらない場合がある。過去の年の分も申請できる",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "身体障害者手帳等の交付を受けていない高齢者で障害者に準ずると認められる方について、所得税及び地方税の障害者控除対象者の認定を行います。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/todokede/15561.html"
+   },
+   {
+    "quote": "控除の対象となる年の12月31日現在65歳以上の方で、身体障害者手帳等の交付を受けられる程度の肢体不自由や認知症等の障害がある方",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/todokede/15561.html"
+   },
+   {
+    "quote": "控除の対象となる年の翌年1月1日から5年以内。なお、本年分所得に係る申請受付は、12月より開始します。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/todokede/15561.html"
+   },
+   {
+    "quote": "電話番号：076-220-2264",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/todokede/15561.html"
+   },
+   {
+    "quote": "「12月31日現在65歳以上」「翌年1月1日から5年以内。なお、本年分所得に係る申請受付は、12月より開始」「ねたきり老人（6ヶ月以上ねたきり状態）の方は、この申請をする必要はありません」",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/todokede/15561.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kaigo_kyugyo",
+  "name": "介護休業給付金",
+  "by": "国",
+  "cat": "介護・高齢",
+  "amount": "休む前の賃金の67%・通算93日まで",
+  "what": "家族の介護で仕事を休み、給料が出ない間に出るお金。同じ家族につき3回まで分けて使える。",
+  "who": "雇用保険に入り、休む前2年間に11日以上働いた月が12か月以上ある人。2週間以上つねに介護が必要な家族（親・配偶者・子・祖父母など）の介護が対象。",
+  "when": "休業終了の翌日から2か月たつ日の月末まで（会社経由）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "勤務先・ハローワーク金沢 雇用保険適用課",
+  "tel": "076-253-3030",
+  "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_continue.html",
+  "any": [
+   "kaigo",
+   "leave"
+  ],
+  "all": [],
+  "income": false,
+  "note": "1か月の上限は366,222円（毎年8月に変わる）。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "原則として休業開始時賃金日額×支給日数×67％です。…介護休業給付金の上限額は、366,222円…支給対象となる同じ家族について93日を限度に３回までに限り支給します。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_continue.html"
+   },
+   {
+    "quote": "介護休業開始日前2年間に、賃金支払基礎日数が11日以上ある完全月…が12か月以上ある方…2週間以上にわたり常時介護…を必要とする状態にある家族",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_continue.html"
+   },
+   {
+    "quote": "各介護休業終了日（介護休業が3か月を経過したときは介護休業開始日から3か月経過した日）の翌日から起算して2か月を経過する日の属する月の末日までに行う必要があります。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_continue.html"
+   },
+   {
+    "quote": "電話076-253-3030 （コールセンター自動音声案内） 「1#」でオペレーターが対応します",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "休業開始時賃金日額×支給日数×67％／上限額は、366,222円／93日を限度に３回まで／翌日から起算して2か月を経過する日の属する月の末日まで",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_continue.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "tokubetsu_jido",
+  "name": "特別児童扶養手当",
+  "by": "国",
+  "cat": "障害",
+  "amount": "1級 月58,450円・2級 月38,930円",
+  "what": "障害のある20歳未満の子を育てている人に、国から手当が出る制度。1級と2級で金額が違う。",
+  "who": "障害の基準に当てはまる20歳未満の子を育てる人。施設に入所している子は対象外。所得制限あり。",
+  "when": "市の窓口に申請。4・8・12月に前月の分まで出る",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "障害福祉課",
+  "tel": "076-220-2289",
+  "url": "https://www.kanazawa-kosodate.net/handi/service.html",
+  "any": [
+   "c0",
+   "c3",
+   "c6",
+   "c12",
+   "c15",
+   "c18"
+  ],
+  "all": [
+   "disab"
+  ],
+  "income": true,
+  "note": "手帳は身体1〜3級と4級の一部、療育手帳AとBの一部がおおよその目安。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "1級月額…58,450円 （令和8年4月現在） 2級月額…38,930円 （令和8年4月現在）",
+    "url": "https://www.kanazawa-kosodate.net/handi/service.html"
+   },
+   {
+    "quote": "身体、知的、精神に障害がある20歳未満の児童を養育している方に支給される手当です。(1) 支給対象となるのは、次頁の障害基準に該当する児童です（施設入所の場合を除く）。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "手当の支給月は、４月、８月、12月で、指定金融機関へ振替預入されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "住所地の市区町村の窓口へ申請してください。",
+    "url": "https://www.mhlw.go.jp/bunya/shougaihoken/jidou/huyou.html"
+   },
+   {
+    "quote": "障害福祉課（TEL 076-220-2289）",
+    "url": "https://www.kanazawa-kosodate.net/handi/service.html"
+   },
+   {
+    "quote": "1級 58,450円 2級 38,930円（令和８年４月より適用）／毎年4月、8月、12月に、それぞれの前月分までが支給",
+    "url": "https://www.mhlw.go.jp/bunya/shougaihoken/jidou/huyou.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "tokushi_shorei",
+  "name": "特別支援教育就学奨励費",
+  "by": "金沢市",
+  "cat": "障害",
+  "amount": "学用品費・修学旅行費などの一部",
+  "what": "特別支援学級などに通う子の、学用品や修学旅行などのお金の一部を出してくれる制度。",
+  "who": "小中学校の特別支援学級などに通う子の保護者。所得によって出る項目が変わる。",
+  "when": "書類は学校から配られる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "教育総務課",
+  "tel": "076-220-2477",
+  "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf",
+  "any": [
+   "c6",
+   "c12"
+  ],
+  "all": [
+   "disab"
+  ],
+  "income": false,
+  "note": "所得が多いと、出る項目が一部だけになる。給食費が出るのは中学生だけ。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "学校給食費（小学生を除く）、交通費、校外活動費、修学旅行費、学用品費、新入学児童生徒学用品費、体育実技用具費",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "小・中学校の特別支援学級等に就学している児童・生徒の保護者に対し",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "手続きの書類は、学校をとおして配布されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "教育総務課 220－2477",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "学校給食費（小学生を除く）、交通費、校外活動費、修学旅行費、学用品費、新入学児童生徒学用品費、体育実技用具費／手続きの書類は、学校をとおして配布されます。／教育総務課 220－2477",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "tokubetsu_shogaisha",
+  "name": "特別障害者手当",
+  "by": "国",
+  "cat": "障害",
+  "amount": "月30,450円",
+  "what": "家で暮らす、とても重い障害があって、いつも介護が必要な大人に出る手当。",
+  "who": "20歳以上で、おおむね重い障害が2つ以上ある在宅の人。施設に入っている人、3か月をこえて入院中の人は対象外。",
+  "when": "いつでも申請できる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "障害福祉課",
+  "tel": "076-220-2289",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/10835.html",
+  "any": [
+   "disab",
+   "kaigo"
+  ],
+  "all": [],
+  "income": true,
+  "note": "本人と家族の所得制限あり。3か月をこえて入院するともらえなくなる",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "手当額は、月額30,450円（令和8年4月現在）です。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/10835.html"
+   },
+   {
+    "quote": "在宅の重度の障害のある方（20歳以上）です（おおむね重度の障害が二つ以上ある方）。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/10835.html"
+   },
+   {
+    "quote": "申請は、市役所1階81番〜86番窓口（福祉と健康の総合窓口）又は福祉健康センター（駅西、泉野、元町）で受け付けます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/10835.html"
+   },
+   {
+    "quote": "電話番号：076-220-2289",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/10835.html"
+   },
+   {
+    "quote": "手当額は、月額30,450円（令和8年4月現在）です。／病院または診療所に3か月を超えて入院されると受給資格がなくなります。／施設に入所されている方は対象になりません。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/10835.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shogaiji_fukushi",
+  "name": "障害児福祉手当",
+  "by": "国",
+  "cat": "障害",
+  "amount": "月16,560円",
+  "what": "家で暮らす、とても重い障害があって、いつも介護が必要な子どもに出る手当。",
+  "who": "20歳未満の在宅の重い障害がある子。目安は身体手帳1・2級の一部、療育手帳Aの一部。施設に入っている子、障害年金を受けている人は対象外。",
+  "when": "いつでも申請できる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "障害福祉課",
+  "tel": "076-220-2289",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaijimukenosupport/1/10811.html",
+  "any": [
+   "disab"
+  ],
+  "all": [],
+  "income": true,
+  "note": "所得制限あり。親などに出る特別児童扶養手当（月38,930円か58,450円）もある",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "手当額は、月額16,560円（令和8年4月現在）です。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaijimukenosupport/1/10811.html"
+   },
+   {
+    "quote": "おおよその目安として、身体障害者手帳の１級・２級の一部又は療育手帳Ａの一部の方が該当します。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "申請は、市役所1階81番〜86番窓口（福祉と健康の総合窓口）又は福祉健康センター（駅西、泉野、元町）で受け付けます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaijimukenosupport/1/10811.html"
+   },
+   {
+    "quote": "電話番号：076-220-2289",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaijimukenosupport/1/10811.html"
+   },
+   {
+    "quote": "手当額は、月額16,560円（令和8年4月現在）です。／施設に入所したり、障害年金を受給すると受給資格がなくなります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaijimukenosupport/1/10811.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shogai_iryohi",
+  "name": "障害者医療費助成（心身障害者医療費助成）",
+  "by": "金沢市",
+  "cat": "障害",
+  "amount": "県内の病院の窓口が無料",
+  "what": "障害のある人が健康保険で病院にかかったときの、自分で払う分を助ける制度。",
+  "who": "身体手帳1〜3級、療育手帳A・B、精神手帳1級など。療育手帳Bは入院費だけ。65歳以上は4級の一部も対象。",
+  "when": "先に受給者証を申請。払い戻しは診療の翌月から5年間",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/28387.html",
+  "any": [
+   "disab"
+  ],
+  "all": [],
+  "income": true,
+  "note": "所得制限あり",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "障害者医療費受給者証を提示することにより、県内の医療機関では無料となります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/28387.html"
+   },
+   {
+    "quote": "身体障害者手帳1〜3級の方 療育手帳AまたはBの方（療育手帳Bの場合、入院費のみ助成） 精神障害者保健福祉手帳1級の方",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/28387.html"
+   },
+   {
+    "quote": "申請期間は診療月の翌月から5年間です。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/28387.html"
+   },
+   {
+    "quote": "電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/28387.html"
+   },
+   {
+    "quote": "障害者医療費受給者証を提示することにより、県内の医療機関では無料となります。／申請期間は診療月の翌月から5年間です。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/28387.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "jiritsu_iryo",
+  "name": "自立支援医療（精神通院・更生・育成医療）",
+  "by": "国",
+  "cat": "障害",
+  "amount": "医療費の負担が原則1割に",
+  "what": "心の病気での通院や、障害を軽くする手術・透析などの医療費の負担を減らす制度。",
+  "who": "精神の病気で通院を続ける人、身体手帳がある18歳以上で手術などを受ける人、18歳未満で体の障害の治療を受ける子。",
+  "when": "いつでも。治療を受ける前に申請",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "障害福祉課",
+  "tel": "076-220-2289",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/12239.html",
+  "any": [
+   "disab",
+   "med"
+  ],
+  "all": [],
+  "income": true,
+  "note": "市民税所得割23万5千円以上の世帯は対象外のことがある。月の上限あり。使えるのは指定の病院・薬局",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "医療費の自己負担分は、原則として1割となります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/12239.html"
+   },
+   {
+    "quote": "通院による精神医療を継続的に要する程度の病状にある方です。／対象となるのは、18歳以上で身体障害者手帳を所持する方です。／対象は18歳未満の児童です。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "事前に「自立支援医療受給者証（育成医療）」の交付を受け、「指定育成医療機関」に提示する必要があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "電話番号：076-220-2289",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/shogaishafukushi/shogaishamukenosupport/1/12239.html"
+   },
+   {
+    "quote": "市町村民税所得割額23万5千円以上の世帯は、公費負担の対象外となります。ただし、高額治療継続者（重度かつ継続に該当する方）は、公費負担の対象になります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/yokuarushitsumon/2938.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shitei_nanbyo",
+  "name": "指定難病の医療費助成（特定医療費）",
+  "by": "石川県",
+  "cat": "障害",
+  "amount": "自己負担が2割以下・月上限あり",
+  "what": "治し方がはっきりしない「指定難病」の人の、医療費の負担を減らす制度。",
+  "who": "国が決めた348の病気で、症状が基準以上の人。軽くても、月の医療費総額33,330円超が1年に3回以上あれば対象。",
+  "when": "診断されたら早めに。さかのぼりは原則1か月前まで",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "県健康推進課（申請は市の福祉健康センター）",
+  "tel": "076-225-1448",
+  "url": "https://www.pref.ishikawa.lg.jp/kenkou/nanbyo/tokuteiiryouhi.html",
+  "any": [
+   "disab",
+   "med"
+  ],
+  "all": [],
+  "income": false,
+  "note": "指定医の診断書が必要。毎年更新。やむを得ない理由があれば最長3か月さかのぼれる",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "各指定医療機関では、受診のつど自己負担上限月額の範囲内で医療費の２割（又は１割）を徴収します。",
+    "url": "https://www.nanbyou.or.jp/entry/5460"
+   },
+   {
+    "quote": "申請日の属する月以前の12カ月の間に、指定難病に関する月ごとの医療費総額が33,330円を超える月が3回以上ある方",
+    "url": "https://www.pref.ishikawa.lg.jp/kenkou/nanbyo/tokuteiiryouhi.html"
+   },
+   {
+    "quote": "遡り可能な期間は、原則申請日から1カ月前までです。",
+    "url": "https://www.pref.ishikawa.lg.jp/kenkou/nanbyo/tokuteiiryouhi.html"
+   },
+   {
+    "quote": "石川県 健康推進課 難病対策グループ 076-225-1448",
+    "url": "https://www.pref.ishikawa.lg.jp/kenkou/nanbyo/tokuteiiryouhi.html"
+   },
+   {
+    "quote": "遡り可能な期間は、原則申請日から1カ月前までです。…最長3カ月前までとなります。／申請日の属する月以前の12カ月の間に…33,330円を超える月が3回以上ある方",
+    "url": "https://www.pref.ishikawa.lg.jp/kenkou/nanbyo/tokuteiiryouhi.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shogai_nenkin",
+  "name": "障害年金",
+  "by": "国",
+  "cat": "障害",
+  "amount": "2級 年847,300円から",
+  "what": "病気やけがで生活や仕事がとても難しくなったときにもらえる年金。",
+  "who": "初診日の前に年金保険料を一定期間納めている人で、障害が基準以上の人。初診日が20歳前なら納付の条件なし。",
+  "when": "原則、初診日から1年6か月後。さかのぼりは5年分まで",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課 国民年金係（予約制）",
+  "tel": "050-1792-1620",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html",
+  "any": [
+   "disab",
+   "sick"
+  ],
+  "all": [],
+  "income": false,
+  "note": "1級は年1,059,125円から。後から重くなった人の請求は65歳の誕生日の前々日まで。厚生年金なら3級もある",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "1級 昭和31年4月2日以後生まれの方 1,059,125円 + 子の加算額※／2級 昭和31年4月2日以後生まれの方 847,300円 + 子の加算額※",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html"
+   },
+   {
+    "quote": "20歳前の年金制度に加入していない期間に初診日がある場合は、納付要件は不要です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html"
+   },
+   {
+    "quote": "遡及して受けられる年金は、時効により、5年分が限度です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html"
+   },
+   {
+    "quote": "(1) 初診日から１年６カ月経過した日",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "障害基礎年金のご相談は、事前に予約のお電話（050-1792-1620(自動応答)）をお願いします。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/kokuminnenkin/24742.html"
+   },
+   {
+    "quote": "2級 昭和31年4月2日以後生まれの方 847,300円 + 子の加算額／遡及して受けられる年金は、時効により、5年分が限度です。／請求書は65歳の誕生日の前々日までに提出する必要があります。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "fukushi_taxi",
+  "name": "福祉タクシー乗車券",
+  "by": "金沢市",
+  "cat": "障害",
+  "amount": "1回700円の券を年36枚",
+  "what": "重い障害のある人がタクシーに乗るとき、料金の一部に使える券をもらえる制度。",
+  "who": "下肢1・2級、体幹・視覚1〜3級、内部1級、療育A、精神1・2級の人。自分で車を運転する人や施設に入っている人は対象外。",
+  "when": "いつでも。新規は申請した月で枚数が減る",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "障害福祉課",
+  "tel": "076-220-2289",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shogaifukushika/gyomuannai/3/6/2/9294.html",
+  "any": [
+   "disab"
+  ],
+  "all": [],
+  "income": true,
+  "note": "精神障害は年24枚。市民税所得割が16万円以上の人は対象外",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "36枚（身体障害、知的障害）または24枚（精神障害）綴りの乗車券を年度に1冊交付します。／助成額は700円です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shogaifukushika/gyomuannai/3/6/2/9294.html"
+   },
+   {
+    "quote": "下肢障害1〜2級、体幹障害1〜3級、視覚障害1〜3級、内部障害1級の身体障害者手帳所持者",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shogaifukushika/gyomuannai/3/6/2/9294.html"
+   },
+   {
+    "quote": "※新規申請は月割で交付",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shogaifukushika/gyomuannai/3/6/2/9294.html"
+   },
+   {
+    "quote": "電話番号：076-220-2289",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shogaifukushika/gyomuannai/3/6/2/9294.html"
+   },
+   {
+    "quote": "36枚（身体障害、知的障害）または24枚（精神障害）綴りの乗車券を年度に1冊交付します。※新規申請は月割で交付／助成額は700円です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shogaifukushika/gyomuannai/3/6/2/9294.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "techo_waribiki",
+  "name": "障害者手帳の割引（バス・JR・施設など）",
+  "by": "国",
+  "cat": "障害",
+  "amount": "バス半額・JR5割引など",
+  "what": "手帳を見せると、バスや鉄道、有料道路、美術館や体育館などが安く、または無料になる。",
+  "who": "身体障害者手帳・療育手帳・精神障害者保健福祉手帳を持つ人。等級や乗る距離で変わる。介護する人も割引の場合あり。",
+  "when": "使うときに手帳を見せる。有料道路などは先に登録が必要",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "障害福祉課",
+  "tel": "076-220-2289",
+  "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf",
+  "any": [
+   "disab"
+  ],
+  "all": [],
+  "income": false,
+  "note": "JRは一人なら片道100kmをこえるときだけ。NHK受信料・携帯電話の割引もある",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "身体障害者手帳、療育手帳または精神障害者保健福祉手帳、障害者手帳アプリ「ミライロＩＤ」の提示のみで半額に取り扱っています。／割引率は、５割です。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "対象となるのは、身体障害者手帳、療育手帳および精神障害者保健福祉手帳、マイナポータルとの連携を完了した「ミライロＩＤ」所持者です。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "割引を受けるには、手帳を乗車券発売窓口に提示し、行先、乗車券類の種類等を口頭又はメモの提示により申し込みます。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "〈問い合わせ先〉障害福祉課 220－2289",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf"
+   },
+   {
+    "quote": "手帳…の提示のみで半額に取り扱っています／割引率は、５割です。／片道の営業キロが100㎞を超える区間に限ります。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/52/benrichou2026.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "koyou_kihon",
+  "name": "失業手当（雇用保険の基本手当）と再就職手当",
+  "by": "国",
+  "cat": "仕事",
+  "amount": "前の賃金の約5〜8割を90〜360日分",
+  "what": "仕事をやめて次をさがす間、1日ごとのお金が出る。早く就職が決まると、残り日数の6〜7割が「再就職手当」として出る。",
+  "who": "すぐ働ける状態で仕事をさがす人。原則、やめる前2年間に雇用保険12か月以上（倒産・解雇などは1年間に6か月以上）。65歳以上は別の一時金。",
+  "when": "やめたら早めに。受け取れるのは原則、離職の翌日から1年間",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "ハローワーク金沢 雇用保険給付課",
+  "tel": "076-253-3030",
+  "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html",
+  "any": [
+   "lost"
+  ],
+  "all": [],
+  "income": false,
+  "note": "再就職手当の申請は就職の翌日から1か月以内。病気や出産ですぐ働けない人は受給期間の延長を申請できる。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "所定給付日数（基本手当の支給を受けることができる日数）は…90日～360日の間でそれぞれ決められます。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html"
+   },
+   {
+    "quote": "「賃金日額」といいます。）のおよそ50～80％（60歳～64歳については45～80％）となっており、賃金の低い方ほど高い率となっています。…（令和8年8月1日現在） 30歳未満 7,450円 30歳以上45歳未満 8,270円 45歳以上60歳未満 9,110円 60歳以上65歳未満 7,830円",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html"
+   },
+   {
+    "quote": "３分の２以上残して早期に再就職した場合……基本手当の支給残日数の70％の額３分の１以上残して早期に再就職した場合……基本手当の支給残日数の60％の額",
+    "url": "https://www.hellowork.mhlw.go.jp/doc/saishuushokuteate.pdf"
+   },
+   {
+    "quote": "離職の日以前2年間に、被保険者期間（※補足2）が通算して12か月以上あること。ただし、特定受給資格者又は特定理由離職者については、離職の日以前1年間に、被保険者期間が通算して6か月以上ある場合でも可。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html"
+   },
+   {
+    "quote": "雇用保険の受給期間は、原則として、離職した日の翌日から1年間",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html"
+   },
+   {
+    "quote": "再就職手当の支給申請書は、就職した日の翌日から１か月以内に本人、代理の方、又は郵送によりご提出ください。",
+    "url": "https://www.hellowork.mhlw.go.jp/doc/saishuushokuteate.pdf"
+   },
+   {
+    "quote": "電話076-253-3030 （コールセンター自動音声案内） 「1#」でオペレーターが対応します",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "およそ50～80％（60歳～64歳については45～80％）／90日～360日の間／（令和8年8月1日現在）30歳未満 7,450円 30歳以上45歳未満 8,270円 45歳以上60歳未満 9,110円 60歳以上65歳未満 7,830円／支給残日数の70％の額…60％の額／就職した日の翌日から１か月以内",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kyoiku_kunren",
+  "name": "教育訓練給付金（一般・特定一般・専門実践）",
+  "by": "国",
+  "cat": "仕事",
+  "amount": "受講料の20〜80%・最大3年で192万円",
+  "what": "国が指定した講座で学ぶと、払った受講料の一部がもどる。資格の講座から専門学校まで、講座の種類で割合がちがう。",
+  "who": "雇用保険に通算3年以上入った人（初めてなら一般・特定一般は1年、専門実践は2年）。やめた人は1年以内に受講開始。過去3年以内に受給した人は対象外。",
+  "when": "一般は修了翌日から1か月以内。他の2つは開始2週間前までに手続き",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "ハローワーク金沢 雇用保険給付課",
+  "tel": "076-253-3030",
+  "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html",
+  "any": [
+   "skill"
+  ],
+  "all": [],
+  "income": false,
+  "note": "特定一般・専門実践は申しこむ前にハローワークへ。開始後では間に合わない。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "専門実践教育訓練…（最大給付率80％） ・特定一般教育訓練…（最大給付率50％） ・一般教育訓練…（給付率20％）",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "給付は最大３年間受けることができ、その場合の上限は192万円となります。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "教育訓練経費の20％（上限10万円）…40％（上限20万円）…50％（上限25万円）…50％（年間上限40万円）…70％（年間上限56万円）…80％（年間上限64万円）",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "受講開始日に、雇用保険に加入していた期間が3年以上…離職日の翌日）以降、受講開始日までが1年以内",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "（専門実践の項）初めて教育訓練給付を受給しようとする方については、雇用保険に加入していた期間が２年以上あれば受給可能となります。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "（特定一般・一般の項）初めて教育訓練給付を受給しようとする方については、雇用保険に加入していた期間が1年以上あれば受給可能となります。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "受講開始日の2週間前までにハローワークで受給資格確認の手続きを行う必要があります。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "（一般の項）給付を受けるには、訓練修了日の翌日から起算して１か月以内にハローワークに申請が必要です。",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html"
+   },
+   {
+    "quote": "電話076-253-3030 （コールセンター自動音声案内） 「1#」でオペレーターが対応します",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "専門実践50％（年間上限40万円）・70％（56万円）・80％（64万円）、最大３年で192万円／特定一般40％（上限20万円）・50％（25万円）／一般20％（上限10万円）／受講開始日の2週間前までに…受給資格確認",
+    "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kyushokusha_shien",
+  "name": "求職者支援制度（職業訓練受講給付金）",
+  "by": "国",
+  "cat": "仕事",
+  "amount": "月10万円＋無料の職業訓練",
+  "what": "失業手当がもらえない人などが、月10万円を受け取りながら無料で職業訓練を受けられる。",
+  "who": "失業手当を受けられない人や収入の少ないパートなど。本人収入月8万円以下、世帯収入月30万円以下、世帯の金融資産300万円以下など。訓練は原則全日出席。",
+  "when": "訓練が始まる前。募集期間はコースごとにちがう",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "ハローワーク金沢（職業訓練の相談）",
+  "tel": "076-253-3030",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html",
+  "any": [
+   "lost",
+   "down",
+   "skill",
+   "low"
+  ],
+  "all": [],
+  "income": true,
+  "note": "収入や資産の条件に合わず10万円が出ない人も、訓練だけなら無料で受けられる。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "月10万円の生活支援の給付金を受給しながら、無料の職業訓練を受講する制度です",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html"
+   },
+   {
+    "quote": "本人収入が月8万円以下 世帯全体の収入が月30万円以下 世帯全体の金融資産が300万円以下 現在住んでいるところ以外に土地・建物を所有していない 訓練実施日全てに出席する",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html"
+   },
+   {
+    "quote": "ハローワークで、受講の申し込みを行っていただきます…訓練コースを、都道府県、分野、募集期間、訓練期間ごとに検索できます",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html"
+   },
+   {
+    "quote": "電話076-253-3030 （コールセンター自動音声案内） 「1#」でオペレーターが対応します",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "本人収入が月8万円以下 世帯全体の収入が月30万円以下 世帯全体の金融資産が300万円以下／職業訓練受講手当 月10万円",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "ishikawa_shogakukin",
+  "name": "いしかわ就職応援奨学金返還助成制度",
+  "by": "石川県",
+  "cat": "仕事",
+  "amount": "奨学金の返還を最大200万円助成",
+  "what": "石川県内の登録企業に就職して3年働くと、県と会社が奨学金の返還を助けてくれる。",
+  "who": "2027年度に就職予定の大学生・院生・高専生（短大は除く）。日本学生支援機構か県育英資金を借りていて、まだ内定をもらっていない人。県外高校卒などは増額。",
+  "when": "2027年2月28日まで（定員200人・早く締め切る場合あり）",
+  "deadline": "2027-02-28",
+  "before": true,
+  "auto": false,
+  "place": "ジョブカフェ石川",
+  "tel": "076-235-4535",
+  "url": "https://www.jobcafe-ishikawa.jp/recruit/shogakukin/",
+  "any": [
+   "c18"
+  ],
+  "all": [],
+  "income": false,
+  "note": "内定の前に認定が必要。200万円は県外高校卒などの大学院生の最高額で、額は会社ごとにちがう。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "① １５０万円（２００万円） － － ②１００万円（１５０万円）１００万円（１５０万円）１００万円（１５０万円）③ ５０万円（１００万円）…※括弧内は UI ターン者（県外の高等学校卒業者又は県外在学者）の場合の助成額",
+    "url": "https://www.jobcafe-ishikawa.jp/uploads/download/FiKYTwVAA"
+   },
+   {
+    "quote": "大学(短期大学は除く。)、大学院若しくは高等専門学校…に在学中の者で、２０２７年度中に就職を予定している者…日本学生支援機構の第一種奨学金又は第二種奨学金イ 石川県育英資金…企業からの内定を得ていない者",
+    "url": "https://www.jobcafe-ishikawa.jp/uploads/download/FiKYTwVAA"
+   },
+   {
+    "quote": "認定申込受付期間２０２５年３月２６日（水）～２０２７年２月２８日（土）（定員に達し次第締め切り）",
+    "url": "https://www.jobcafe-ishikawa.jp/uploads/download/FiKYTwVAA"
+   },
+   {
+    "quote": "いしかわ就職・定住総合サポートセンター（ジョブカフェ石川）TEL：076-235-4535",
+    "url": "https://www.jobcafe-ishikawa.jp/recruit/shogakukin/"
+   },
+   {
+    "quote": "認定申込受付期間 ２０２５年３月２６日（水）～２０２７年２月２８日（土）（定員に達し次第締め切り）／募集定員 ２００人／大学院生 １５０万円（２００万円）／TEL 076-235-4535",
+    "url": "https://www.jobcafe-ishikawa.jp/recruit/shogakukin/",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kanazawa_shogakukin",
+  "name": "保育士・障害福祉職の奨学金返還支援",
+  "by": "金沢市",
+  "cat": "仕事",
+  "amount": "年間最大24万円・最長10年",
+  "what": "金沢市内の保育園や障害福祉の事業所などで働く若い人の、奨学金の返還を市が助ける。",
+  "who": "金沢市に住み、令和7年4月以降に市内の対象施設に新しく常勤で採用され、採用時30歳未満で自分で奨学金を返している人。保育士などの資格が必要。",
+  "when": "4〜9月分は10月中、10〜3月分は4月中に毎期申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保育幼稚園課（障害福祉は障害福祉課 076-220-2289）",
+  "tel": "076-220-2299",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/hoikuyochienka/gyomugaiyo/1/1/28816.html",
+  "any": [
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "介護人材・児童養護施設などの職員向けの同じような事業もある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "補助対象期間 最長10年間 補助額 返還した奨学金の額 （ただし、年間24万円を上限とします）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/hoikuyochienka/gyomugaiyo/1/1/28816.html"
+   },
+   {
+    "quote": "金沢市内に住民票を有する方 ・令和7年4月1日以降に市内の認可保育所・認定こども園・幼稚園に新たに採用された方で…常勤で勤務する方 ・雇用開始時点の年齢が30歳未満の方",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/hoikuyochienka/gyomugaiyo/1/1/28816.html"
+   },
+   {
+    "quote": "上期（4～9 月返還分） 上期終了後1か月以内（ 10 月中） 下期（10 ～3 月返還分） 下期終了後1か月以内（ 4 月中）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/hoikuyochienka/gyomugaiyo/1/1/28816.html"
+   },
+   {
+    "quote": "保育幼稚園課…電話番号：076-220-2299",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/hoikuyochienka/gyomugaiyo/1/1/28816.html"
+   },
+   {
+    "quote": "最長10年間／年間24万円を上限／雇用開始時点の年齢が30歳未満／上期…10月中 下期…4月中／保育幼稚園課 076-220-2299",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/hoikuyochienka/gyomugaiyo/1/1/28816.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kunren_kyuka",
+  "name": "教育訓練休暇給付金",
+  "by": "国",
+  "cat": "仕事",
+  "amount": "失業手当と同じ額を90〜150日分",
+  "what": "会社をやめずに無給の休みをとって学ぶ間、失業手当と同じくらいのお金が出る。2025年10月に始まった。",
+  "who": "雇用保険に5年以上入り、会社の制度で30日以上続けて無給の教育訓練休暇をとる人。会社の承認が必要。",
+  "when": "休む前に会社と合意。休暇開始後30日ごとに申請",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "ハローワーク金沢 雇用保険給付課",
+  "tel": "076-253-3030",
+  "url": "https://www.mhlw.go.jp/content/001773739.pdf",
+  "any": [
+   "skill"
+  ],
+  "all": [],
+  "income": false,
+  "note": "受けると雇用保険の加入期間がリセットされ、しばらく失業手当を受けられない。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "20年以上10年以上20年未満５年以上10年未満加 入 期 間１50日１２0日90日所 定 給 付 日 数…（失業給付の算定方法と同じであり、休暇開始日の前日を離職日とみなして算定します）",
+    "url": "https://www.mhlw.go.jp/content/001773739.pdf"
+   },
+   {
+    "quote": "休暇開始前に５年以上、雇用保険に加入していた期間があること…就業規則等に基づき連続した30日以上の無給の教育訓練休暇を取得する場合",
+    "url": "https://www.mhlw.go.jp/content/001773739.pdf"
+   },
+   {
+    "quote": "休暇開始日から30日ごとにハローワークに認定申告書等を提出します。",
+    "url": "https://www.mhlw.go.jp/content/001773739.pdf"
+   },
+   {
+    "quote": "電話076-253-3030 （コールセンター自動音声案内） 「1#」でオペレーターが対応します",
+    "url": "https://jsite.mhlw.go.jp/ishikawa-roudoukyoku/hw/hw_kanazawa_access.html"
+   },
+   {
+    "quote": "20年以上…１50日 １２0日 90日／５年以上、雇用保険に加入／連続した30日以上の無給の教育訓練休暇／期間はリセットされ",
+    "url": "https://www.mhlw.go.jp/content/001773739.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "ijuu",
+  "name": "金沢市移住支援金（東京圏から）",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "世帯100万円＋子1人100万円・単身60万円",
+  "what": "東京圏から金沢に引っ越して、働く・テレワークする・起業するなどした人がもらえるお金。",
+  "who": "直前10年で通算5年以上かつ直前1年以上、東京23区に住むか東京圏から23区へ通勤し、就業・テレワーク・起業等の条件に合う人。",
+  "when": "引っ越しから1年以内。令和8年度分は令和9年1月末まで",
+  "deadline": "2027-01-31",
+  "before": false,
+  "auto": false,
+  "place": "商工労働課",
+  "tel": "076-220-2193",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shokogyoshinkoka/gyomuannai/kanazawarou/ijyu/26630.html",
+  "any": [
+   "move"
+  ],
+  "all": [],
+  "income": false,
+  "note": "県の予算上限で早く終わることも。早めに相談を。途中で県外に出ると返すお金になる。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "世帯での移住の場合：100万円（18歳未満の世帯員1人につき100万円を加算） 単身での移住の場合： 60万円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shokogyoshinkoka/gyomuannai/kanazawarou/ijyu/26630.html"
+   },
+   {
+    "quote": "転入日…の直前の10年間のうち、通算5年以上、東京23区内に住所を有していたこと。…連続して1年以上",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shokogyoshinkoka/gyomuannai/kanazawarou/ijyu/24895.html"
+   },
+   {
+    "quote": "令和9年1月末までに申請をおねがいします。…転入日から1年以内であること。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shokogyoshinkoka/gyomuannai/kanazawarou/ijyu/26630.html"
+   },
+   {
+    "quote": "商工労働課 電話番号：076-220-2193",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shokogyoshinkoka/gyomuannai/kanazawarou/ijyu/26630.html"
+   },
+   {
+    "quote": "令和9年1月末までに申請をおねがいします。…例年1月末を申請期限としており、2～3月は受付を停止しております。…世帯での移住の場合：100万円（18歳未満の世帯員1人につき100万円を加算） 単身…60万円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shokogyoshinkoka/gyomuannai/kanazawarou/ijyu/26630.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "soene",
+  "name": "太陽光・蓄電池・エネファーム・断熱窓の補助（創エネ・省エネ・蓄エネ設備設置費補助）",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "蓄電池10万円・太陽光5万円・断熱窓最大5万円",
+  "what": "家に太陽光パネルや蓄電池、省エネの給湯器、断熱窓をつけた人に市がお金を出す制度。",
+  "who": "自分が住む市内の住宅につけた人。市税の滞納なし。1住宅1回。太陽光はHEMSも必要、断熱窓は既存住宅だけ。",
+  "when": "つけた後、完了日から30日以内か3月31日の早い方（必着）",
+  "deadline": "2027-03-31",
+  "before": false,
+  "auto": false,
+  "place": "ゼロカーボンシティ推進課",
+  "tel": "076-220-2507",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeroc/ondankataisaku/ippankateimukehojokin/7434.html",
+  "any": [
+   "eco",
+   "fix",
+   "buy"
+  ],
+  "all": [],
+  "income": false,
+  "note": "30日を過ぎると出せない。国や県の補助と両方もらえる。予算の範囲内。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "太陽光・HEMSと蓄電池を一緒に導入すると15万円！…エネファーム：補助額５万円…ハイブリッド給湯器：補助額４万円…④断熱窓 上限５万円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/107/soshochiku_flyer.pdf"
+   },
+   {
+    "quote": "自己が居住する市内の住宅に補助対象設備を設置する方…市税を滞納していないこと…１住宅（建物）につき１回限り",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/107/soshochiku_flyer.pdf"
+   },
+   {
+    "quote": "補助対象事業の完了日から30日以内または当該年度の3月31日のいずれか早い日（必着）…設備設置後の申請です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeroc/ondankataisaku/ippankateimukehojokin/7434.html"
+   },
+   {
+    "quote": "ゼロカーボンシティ推進課 電話番号：076-220-2507",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeroc/ondankataisaku/ippankateimukehojokin/7434.html"
+   },
+   {
+    "quote": "補助対象事業の完了日から30日以内または当該年度の3月31日のいずれか早い日（必着）…蓄電システム 補助金額 10万円…太陽光 ５万円…断熱窓 上限５万円",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeroc/ondankataisaku/ippankateimukehojokin/7434.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "namagomi",
+  "name": "生ごみ処理機を買う補助（生ごみ処理機器購入費補助金）",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "買った値段の半分・最大4万円",
+  "what": "生ごみを乾かしたり堆肥にしたりする電気の機械を買うと、市が半分出してくれる。",
+  "who": "金沢市民。1世帯1台。前にもらった世帯は5年たてばまた使える。ネット通販で買ってもよい。",
+  "when": "買った年度内（3月31日までに買った分は4月10日まで）",
+  "deadline": "2027-04-10",
+  "before": false,
+  "auto": false,
+  "place": "ごみ減量推進課",
+  "tel": "076-220-2302",
+  "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/4/23418.html",
+  "any": [
+   "eco",
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "指定店なら補助分を引いた値段で買える。2か月の無料貸し出しもある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "購入価格（税込み）の2分の1相当額…40,000円を限度とします。",
+    "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/4/23418.html"
+   },
+   {
+    "quote": "金沢市民（1世帯あたり1台まで）",
+    "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/4/23418.html"
+   },
+   {
+    "quote": "原則購入年度内（最終受付は翌年度4月10日）…令和8年度（令和8年4月1日～令和9年3月31日）購入分の申請を受付しております。",
+    "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/4/23418.html"
+   },
+   {
+    "quote": "ごみ減量推進課 電話番号：076-220-2302",
+    "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/4/23418.html"
+   },
+   {
+    "quote": "購入価格（税込み）の2分の1相当額…40,000円を限度…3月31日までに購入された方は、翌月の4月10日までに…令和8年度…購入分の申請を受付しております。",
+    "url": "https://www4.city.kanazawa.lg.jp/hojokin_joseikin/4/23418.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "amamizu",
+  "name": "雨水タンクなどの補助（雨水貯留施設等設置費補助制度）",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "費用の3分の2・最大8万円",
+  "what": "屋根の雨水をためるタンクや、地面にしみこませる「ます」をつける費用を市が助ける。",
+  "who": "公共下水道の計画区域などに、持っている・住んでいる家や土地があり、市税を完納している人。タンクは雨水用で100リットル以上のもの。",
+  "when": "買う前に申請。交付決定の通知が届いてから買う・工事する",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "河川水防課",
+  "tel": "076-220-2341",
+  "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/anzen_anshin/bosai/2/6/15695.html",
+  "any": [
+   "eco",
+   "buy",
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "通知の前に買うと対象外。予算がなくなりしだい終了。タンクは容量で上限2万〜8万円、浸透ますは1.8万〜3.5万円。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "雨水貯留施設等設置費の2/3 雨水貯留槽【限度額：20,000円～80,000円】…雨水浸透ます【限度額：18,000円～35,000円】",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "（対象者の記載なし）雨水貯留施設等設置費の2/3",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "（申請時期の記載なし）",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "河川水防課：TEL.076-220-2341",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+   },
+   {
+    "quote": "交付決定通知前に購入及び工事着工したものは対象になりません。事前に必ず申請書類等を提出してください。…予算額に達し次第、受付を終了します。…容量100ℓ以上のものが対象",
+    "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/anzen_anshin/bosai/2/6/15695.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nenkin_kyufukin",
+  "name": "年金生活者支援給付金",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "障害2級・遺族は月5,620円",
+  "what": "年金をもらっていて収入が少ない人に、年金に足して出るお金。老齢・障害・遺族の3種類がある。",
+  "who": "老齢は65歳以上で世帯全員が住民税非課税、年金などの収入が年826,500円以下の人。障害・遺族は所得が基準以下の人。",
+  "when": "請求した月の翌月分から。早めに請求",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "日本年金機構（給付金専用ダイヤル）",
+  "tel": "0570-05-4092",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/rourei.html",
+  "any": [
+   "old",
+   "disab",
+   "die"
+  ],
+  "all": [],
+  "income": true,
+  "note": "老齢は保険料を納めた月数で額が変わる。92万6,500円以下の人にも減額して出る",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "障害等級が1級の方 7,025円（月額）障害等級が2級の方 5,620円（月額）",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/syougai.html"
+   },
+   {
+    "quote": "5,620円×保険料納付済期間（※1）÷480月（※2）",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/rourei.html"
+   },
+   {
+    "quote": "65歳以上（※1）で、老齢基礎年金（※2）を受けている請求者本人を含む世帯全員の市町村民税が非課税となっている／老齢年金生活者支援給付金は826,500円以下である方",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/rourei.html"
+   },
+   {
+    "quote": "原則、請求した月の翌月分からの受け取りとなります。お早めの手続きをお願いします。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/sonota-kyufu/shienkyufukin/seikyu/roureikiso.files/leaflet1.pdf"
+   },
+   {
+    "quote": "0570-05-4092",
+    "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/sonota-kyufu/shienkyufukin/seikyu/roureikiso.files/leaflet1.pdf"
+   },
+   {
+    "quote": "826,500円以下である方、補足的老齢年金生活者支援給付金は、826,500円を超え926,500円以下である方／障害等級が2級の方 5,620円（月額）／遺族 5,620円（月額）／原則、請求した月の翌月分からの受け取りとなります。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/rourei.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "sosaihi",
+  "name": "葬祭費（国保・後期高齢者医療）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "5万円",
+  "what": "国民健康保険か後期高齢者医療の人が亡くなったとき、お葬式をした人に出るお金。",
+  "who": "金沢市国保か後期高齢者医療に入っていた人のお葬式をした人（喪主）。ほかの保険から出る場合は対象外。",
+  "when": "お葬式の翌日から2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/shinseishodownload/8169.html",
+  "any": [
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "市民センターでも申請できる。会社の健康保険だった人は「埋葬料」",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "葬祭を行った方に5万円が支給されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/shinseishodownload/8169.html"
+   },
+   {
+    "quote": "葬祭を行った方（喪主）に葬祭費として5万円が支給されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/koukikourei/sousai/29271.html"
+   },
+   {
+    "quote": "国保加入者が死亡したとき、葬祭を行った方（葬祭執行者、喪主の方）が支給申請の際に提出します。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/shinseishodownload/8169.html"
+   },
+   {
+    "quote": "葬祭を行った日の翌日から2年を経過すると時効となり、申請ができなくなります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/shinseishodownload/8169.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/shinseishodownload/8169.html"
+   },
+   {
+    "quote": "葬祭を行った方に5万円が支給されます。／葬祭を行った日の翌日から2年を経過すると時効となり、申請ができなくなります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/shinseishodownload/8169.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "maisoryo",
+  "name": "埋葬料・家族埋葬料（会社の健康保険）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "5万円",
+  "what": "会社の健康保険に入る人や、その扶養家族が亡くなったときに出るお金。",
+  "who": "本人が亡くなったときは、養われていた家族。扶養家族が亡くなったときは、保険に入っている本人。",
+  "when": "亡くなった日の翌日から2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "協会けんぽ石川支部（ほかの保険の人は加入先）",
+  "tel": "076-264-7200",
+  "url": "https://www.kyoukaikenpo.or.jp/benefit/burial_charges/",
+  "any": [
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "養われていた人がいなければ、埋葬した人に5万円以内の実費。退職後3か月以内に亡くなったときも対象",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "埋葬料50,000円が支給される",
+    "url": "https://www.kyoukaikenpo.or.jp/g3/cat315/sb3100/r149/"
+   },
+   {
+    "quote": "被保険者により生計を維持されていた方※1が申請",
+    "url": "https://www.kyoukaikenpo.or.jp/g3/cat315/sb3100/r149/"
+   },
+   {
+    "quote": "健康保険給付を受ける権利は、受けることができるようになった日の翌日（消滅時効の起算日）から2年で時効になります。",
+    "url": "https://www.kyoukaikenpo.or.jp/application_form/benefit/012/index.html"
+   },
+   {
+    "quote": "電話番号：076-264-7200（代表）",
+    "url": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/about/location/index.html"
+   },
+   {
+    "quote": "埋葬料50,000円が支給される／埋葬料 家族埋葬料 死亡年月日の翌日（消滅時効の起算日・2年）",
+    "url": "https://www.kyoukaikenpo.or.jp/benefit/burial_charges/",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "izoku_nenkin",
+  "name": "遺族年金",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "子がいれば年847,300円から",
+  "what": "家計を支えていた人が亡くなったとき、残された家族がもらえる年金。",
+  "who": "国民年金は、18歳の年度末までの子がいる配偶者か、その子。会社員などの厚生年金は、子がいなくても対象になりうる。",
+  "when": "5年で時効。早めに請求",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "年金事務所（ねんきんダイヤル）",
+  "tel": "0570-05-1165",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/izokunenkin/jukyu-yoken/20150401-04.html",
+  "any": [
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "亡くなった人の保険料の納付状況などの条件あり。2028年4月に見直し予定",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "子のある配偶者が受け取るとき 昭和31年4月2日以後生まれの方 847,300円 ＋ 子の加算額",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/izokunenkin/jukyu-yoken/20150401-04.html"
+   },
+   {
+    "quote": "死亡した方に生計を維持されていた以下の遺族が受け取ることができます。／子のある配偶者 子",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/izokunenkin/jukyu-yoken/20150401-04.html"
+   },
+   {
+    "quote": "子のない30歳未満の妻は、5年間のみ受給できます。また、子のない夫は、55歳以上である方に限り受給できますが、受給開始は60歳からとなります",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/izokunenkin/jukyu-yoken/20150424.html"
+   },
+   {
+    "quote": "遺族年金 5年 支給事由が生じた日の翌日（※）",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/kyotsu/shikyu/20140421-01.html"
+   },
+   {
+    "quote": "ねんきんダイヤル0570-05-1165",
+    "url": "https://www.nenkin.go.jp/section/soudan/ishikawa/kanazawaminami.html"
+   },
+   {
+    "quote": "昭和31年4月2日以後生まれの方 847,300円 ＋ 子の加算額／2人目の子の加算額 243,800円／法律では、遺族厚生年金の見直しは2028年４月施行予定です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/izokunenkin/jukyu-yoken/20150401-04.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shibo_ichijikin",
+  "name": "死亡一時金（国民年金）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "12万〜32万円",
+  "what": "自営業などで国民年金を払っていた人が、年金をもらわないまま亡くなったとき、家族に出るお金。",
+  "who": "国民年金の保険料を36か月以上納め、老齢・障害基礎年金をもらわずに亡くなった人と、生計が同じだった家族。",
+  "when": "亡くなった日の翌日から2年以内",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "年金事務所（ねんきんダイヤル）",
+  "tel": "0570-05-1165",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/1go-dokuji/20140422-01.html",
+  "any": [
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "遺族基礎年金をもらえる場合は出ない。寡婦年金とはどちらか一つ",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "死亡一時金の額は、保険料を納めた月数に応じて120,000円～320,000円です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/1go-dokuji/20140422-01.html"
+   },
+   {
+    "quote": "保険料を納めた月数（中略）が36月以上ある方が、老齢基礎年金・障害基礎年金を受けないまま亡くなった時、その方によって生計を同じくしていた遺族",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/1go-dokuji/20140422-01.html"
+   },
+   {
+    "quote": "死亡一時金を受ける権利の時効は、死亡日の翌日から2年です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/1go-dokuji/20140422-01.html"
+   },
+   {
+    "quote": "ねんきんダイヤル0570-05-1165",
+    "url": "https://www.nenkin.go.jp/section/soudan/ishikawa/kanazawaminami.html"
+   },
+   {
+    "quote": "死亡一時金の額は、保険料を納めた月数に応じて120,000円～320,000円です。／時効は、死亡日の翌日から2年です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/1go-dokuji/20140422-01.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "mishikyu_nenkin",
+  "name": "未支給年金",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "まだ受け取っていない年金",
+  "what": "年金をもらっていた人が亡くなったとき、まだ受け取っていない年金を家族がもらえる制度。",
+  "who": "亡くなった人と生計が同じだった、配偶者・子・父母・孫・祖父母・兄弟姉妹・その他3親等内の親族（この順）。",
+  "when": "すみやかに。5年で時効",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "年金事務所（ねんきんダイヤル）",
+  "tel": "0570-05-1165",
+  "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/kyotsu/jukyu/20140731-01.html",
+  "any": [
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "年金を止める届け出と同じ用紙で請求できる。届け出が遅れると返金になることも",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "年金受給権者死亡届（報告書）兼 未支給年金・未支払給付金請求書",
+    "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/kyotsu/jukyu/20140731-01.html"
+   },
+   {
+    "quote": "年金を受けていた方が亡くなった当時、その方と生計を同じくしていた、（1）配偶者 （2）子 （3）父母 （4）孫 （5）祖父母 （6）兄弟姉妹",
+    "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/kyotsu/jukyu/20140731-01.html"
+   },
+   {
+    "quote": "未支給年金 5年 受給権者の年金の支払日の翌月の初日",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/kyotsu/shikyu/20140421-01.html"
+   },
+   {
+    "quote": "ねんきんダイヤル0570-05-1165",
+    "url": "https://www.nenkin.go.jp/section/soudan/ishikawa/kanazawaminami.html"
+   },
+   {
+    "quote": "（1）配偶者 （2）子 （3）父母 （4）孫 （5）祖父母 （6）兄弟姉妹 （7）その他（1）から（6）以外の3親等内の親族です。／未支給年金 5年 受給権者の年金の支払日の翌月の初日",
+    "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/kyotsu/jukyu/20140731-01.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kokuho_keigen",
+  "name": "国民健康保険料の軽減（7割・5割・2割）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "均等割・平等割が最大7割引",
+  "what": "収入が少ない世帯の国民健康保険料が、自動で安くなるしくみ。",
+  "who": "国保の世帯で、前年の所得が基準以下の世帯。例：1人世帯で所得43万円以下なら7割引。",
+  "when": "申請はいらないが、所得の申告は必要",
+  "deadline": null,
+  "before": false,
+  "auto": true,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12379.html",
+  "any": [
+   "low",
+   "down"
+  ],
+  "all": [],
+  "income": true,
+  "note": "収入ゼロでも申告しないと安くならない。小学校に入る前の子は均等割がさらに半額",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "割合別判定基準の詳細(令和8年度） 軽減割合 判定基準 7割軽減 総所得金額等が 43万円＋10万円×（給与所得者等（注釈1）の数－1）以下の世帯",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12379.html"
+   },
+   {
+    "quote": "同一世帯内の被保険者及び世帯主（国保加入者でない場合も含む）の前年中の総所得金額等の合計（基礎控除前）に応じて、平等割額と均等割額が軽減されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12379.html"
+   },
+   {
+    "quote": "保険料の平等割額・均等割額の軽減は、世帯主と被保険者全員が所得の申告をしている場合のみ適用されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12379.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12379.html"
+   },
+   {
+    "quote": "7割軽減 総所得金額等が 43万円＋10万円×（給与所得者等の数－1）以下の世帯／世帯主と被保険者全員が所得の申告をしている場合のみ適用されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokuminkenkohoken/12379.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kokuho_genmen",
+  "name": "国民健康保険料の軽減・減免（失業・災害など）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "前年の給料を30％とみなし計算",
+  "what": "倒産やクビで仕事を失った人の国保料を安くする制度。災害や廃業などで払えないときの減免もある。",
+  "who": "離職したとき65歳未満で、倒産・解雇・雇い止めなどにより失業給付を受ける人。災害・廃業などは市に相談。",
+  "when": "退職して国保に入ったら早めに届け出",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/keisan/30245.html",
+  "any": [
+   "lost",
+   "down",
+   "quake"
+  ],
+  "all": [],
+  "income": false,
+  "note": "自分の都合の退職は原則対象外。離職理由の番号で決まる",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "軽減は、前年の給与所得をその 30/100 とみなして行います。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/keisan/30245.html"
+   },
+   {
+    "quote": "離職した時点で65歳未満の方で、 雇用保険の特定受給資格者 （倒産・解雇などによる離職） 雇用保険の特定理由離職者 （雇い止めなどによる離職） として失業等給付を受ける方です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/keisan/30245.html"
+   },
+   {
+    "quote": "災害、失業、廃業等で保険料を納めていただくことが困難なときは、保険料の減免を受けられる場合があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/shiharai/2806.html"
+   },
+   {
+    "quote": "軽減期間は、離職の翌日から翌年度末までです。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/keisan/30245.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/keisan/30245.html"
+   },
+   {
+    "quote": "非自発的失業者に対する保険料の軽減を受けるためには、必ず届出が必要です。／軽減は、前年の給与所得をその 30/100 とみなして行います。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/yokuarushitsumon/kokuminkenkohoken/keisan/30245.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "kouki_keigen",
+  "name": "後期高齢者医療保険料の軽減・減免",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "均等割が最大7.2割引",
+  "what": "75歳以上の人などが入る医療保険の保険料が、収入の少ない世帯で自動で安くなるしくみ。",
+  "who": "後期高齢者医療の人で、世帯の所得が基準以下の人。会社員の家族の扶養に入っていた人は加入後2年間5割引。",
+  "when": "軽減は所得で決まる。災害などの減免は申請",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "保険年金課",
+  "tel": "050-1792-1620",
+  "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokikoreishairyoseido/12372.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": true,
+  "note": "災害などで払えないときの減免は申請が必要",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "保険料（均等割額）の7割（令和8・9年度医療分については7.2割）・5割・2割が軽減されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokikoreishairyoseido/12372.html"
+   },
+   {
+    "quote": "均等割額…加入後2年間に限り5割軽減されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokikoreishairyoseido/12372.html"
+   },
+   {
+    "quote": "災害等により、保険料を納めることが困難になったときは、申請により減免する制度があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokikoreishairyoseido/12372.html"
+   },
+   {
+    "quote": "電話番号：050-1792-1620（自動応答）",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokikoreishairyoseido/12372.html"
+   },
+   {
+    "quote": "保険料（均等割額）の7割（令和8・9年度医療分については7.2割）・5割・2割が軽減されます。／均等割額…加入後2年間に限り5割軽減されます。",
+    "url": "https://www4.city.kanazawa.lg.jp/kenko_fukushi/iryo_kenko/kokikoreishairyoseido/12372.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "seikatsu_fukushi_shikin",
+  "name": "生活福祉資金の貸付（緊急小口資金・総合支援資金など）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "急な出費に10万円まで無利子で借りられる",
+  "what": "銀行などで借りにくい世帯が、生活費や学費などを無利子か低い利子で借りられる公的な貸付。もらえるお金ではなく返す必要がある。",
+  "who": "収入の少ない世帯、障害者手帳のある人の世帯、療養や介護が必要な65歳以上の人がいる世帯（それぞれ所得制限あり）。返せる見込みがあるかの審査がある。",
+  "when": "必要になったとき（決まった締切の記載なし）",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "金沢自立生活サポートセンター（金沢市社協）",
+  "tel": "076-231-3720",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1",
+  "any": [
+   "down",
+   "lost",
+   "low"
+  ],
+  "all": [],
+  "income": true,
+  "note": "返済が必要。払った後・契約した後の費用は対象外。生活費（月15万〜20万円）や学費の貸付もある。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "緊急小口資金 ・緊急かつ一時的に生計の維持が困難となった場合に貸し付ける 少額の費用 10万円以内 貸付けの日から２月以内 据置期間経過後12 月以内 無利子 不要",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html"
+   },
+   {
+    "quote": "生活支援費…（二人以上）月20万円以内 （単身） 月15万円以内…教育支援費…<高校>月3.5万円以内…<大学>月6.5万円以内",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html"
+   },
+   {
+    "quote": "低所得者世帯 必要な資金を他から借り受けることが困難な世帯（市町村民税非課税程度） 障害者世帯…高齢者世帯 65歳以上の高齢者の属する世帯",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1"
+   },
+   {
+    "quote": "※ 貸付の決定に当たっては、これらの貸付条件に加え、償還可能性の有無が考慮されることとなります。",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html"
+   },
+   {
+    "quote": "本事業に関するお問い合わせは、お住まいの地域の市区町村社会福祉協議会にてお受けしております。",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1"
+   },
+   {
+    "quote": "貸付対象（3）日常生活上療養または介護を要する65歳以上の高齢者のいる世帯／（3）すでに支払い済みの経費や、発注・契約済みの経費は貸付対象となりません。／緊急小口資金 10万円以内 無利子／〈問い合わせ先〉金沢市社会福祉協議会☎231－3720 金沢自立生活サポートセンター",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/45/r7machigurumi.pdf",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "seikatsu_hogo",
+  "name": "生活保護",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "国の基準の生活費に足りない分を支給",
+  "what": "病気や失業などで生活が立ちゆかないとき、足りない分を国の基準で支え、自立を手助けする制度。申請は国民の権利。",
+  "who": "世帯全員の収入や資産、ほかの制度を活用しても、国の基準で計算した最低生活費に届かない世帯。",
+  "when": "困ったときにいつでも相談できる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "生活支援課",
+  "tel": "076-220-2292",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html",
+  "any": [
+   "down",
+   "low",
+   "lost",
+   "sick"
+  ],
+  "all": [],
+  "income": true,
+  "note": "家賃・医療・介護・教育などの扶助もある。まず窓口で相談を。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "国の定める基準により最低生活費を計算し、資産や扶養さらに他法他施策を活用しても、その世帯の収入が最低生活を下回った場合に保護が受けられます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html"
+   },
+   {
+    "quote": "日本国憲法第25条により、健康で文化的な最低限度の生活を行うことが国民の権利として定められており、その権利を実現するための国の制度のひとつです。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html"
+   },
+   {
+    "quote": "生活保護は原則世帯単位で行い、世帯員全員の収入だけでは最低生活を営むことができない方の生活を保障するものです。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html"
+   },
+   {
+    "quote": "生活に困ったときは 窓口 生活支援課 076-220-2292",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html"
+   },
+   {
+    "quote": "窓口 生活支援課 076-220-2292",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html"
+   },
+   {
+    "quote": "国の定める基準により最低生活費を計算し…その世帯の収入が最低生活を下回った場合に保護が受けられます。／窓口 生活支援課 076-220-2292",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/seikatsushienka/gyomuannai/3/2/4536.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nenkin_menjo",
+  "name": "国民年金保険料の免除・納付猶予",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "保険料が全額〜4分の1免除",
+  "what": "収入が減ったり失業したりして年金保険料が払えないとき、申請すると免除や先のばしができる。未納のままより将来の年金で有利。",
+  "who": "自営業・無職などで国民年金に入り、前年の所得が基準以下の人（1人世帯の全額免除は67万円以下）。失業した人は前年の所得に関係なく申請できる特例あり。",
+  "when": "いつでも。過去2年1か月前の分までさかのぼれる",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "市役所 保険年金課・年金事務所",
+  "tel": "0570-003-004",
+  "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html",
+  "any": [
+   "lost",
+   "down",
+   "low"
+  ],
+  "all": [],
+  "income": true,
+  "note": "免除分だけ将来の年金は減る。10年以内なら後から払える。猶予は50歳未満が対象。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "免除される額は、全額、4分の3、半額、4分の1の4種類があります。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html"
+   },
+   {
+    "quote": "全額免除（扶養親族等の数+1）×35万円+32万円…失業・倒産・事業の廃止などの事実を確認できたときは、失業等した方の前年所得にかかわらず、免除・納付猶予を受けられる特例があります。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html"
+   },
+   {
+    "quote": "保険料の納付期限から2年を経過していない期間（申請時点から2年1カ月前までの期間）が申請できます。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html"
+   },
+   {
+    "quote": "国民年金の保険料は月額17,920円（令和8年度）です。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/iryohokenka/gyomuannai/3/3404.html"
+   },
+   {
+    "quote": "国民年金保険料の免除、学生納付特例…ねんきん加入者ダイヤル（国民年金）0570-003-004",
+    "url": "https://www.nenkin.go.jp/section/soudan/ishikawa/kanazawakita.html"
+   },
+   {
+    "quote": "全額、4分の3、半額、4分の1の4種類／全額免除（扶養親族等の数+1）×35万円+32万円／申請時点から2年1カ月前までの期間／20歳以上50歳未満の方",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nenkin_gakusei",
+  "name": "国民年金の学生納付特例",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "在学中の年金保険料の支払いを先のばし",
+  "what": "20歳以上の学生が、在学中の国民年金保険料を後ばらいにできる。手続きすれば、事故や病気で障害が残ったときの年金の条件も守られる。",
+  "who": "大学・専門学校などの学生で、本人の前年所得が128万円以下（扶養や社会保険料の分は上乗せ）。家族の所得は関係ない。",
+  "when": "20歳になったら早めに。年度ごとに申請（2年1か月前まで可）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "市役所 保険年金課・年金事務所・学校",
+  "tel": "0570-003-004",
+  "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html",
+  "any": [
+   "c18"
+  ],
+  "all": [],
+  "income": false,
+  "note": "後から払わないと、その分の年金額は増えない。10年以内なら払える。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "申請により在学中の保険料の納付が猶予される「学生納付特例制度」が設けられています。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html"
+   },
+   {
+    "quote": "所得基準（申請者本人のみ） 128万円+扶養親族等の数×38万円+社会保険料控除等…なお、家族の方の所得の多寡は問いません。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html"
+   },
+   {
+    "quote": "4月から翌年3月まで（申請日が1月から3月までの場合は、前年4月から3月まで）の期間を対象として審査します。ただし…（申請時点から2年1カ月前までの期間）についても、さかのぼって申請することができます。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html"
+   },
+   {
+    "quote": "10年以内であれば保険料をさかのぼって納めること（追納）ができます。",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html"
+   },
+   {
+    "quote": "国民年金保険料の免除、学生納付特例…ねんきん加入者ダイヤル（国民年金）0570-003-004",
+    "url": "https://www.nenkin.go.jp/section/soudan/ishikawa/kanazawakita.html"
+   },
+   {
+    "quote": "128万円+扶養親族等の数×38万円+社会保険料控除等／家族の方の所得の多寡は問いません／10年以内であれば…追納",
+    "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "shizei_yuyo",
+  "name": "市税の減免と納税の猶予",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "市県民税などの減免や1年以内の分割納付",
+  "what": "災害や病気、生活が苦しいなどで市の税金が払えないとき、減らしてもらったり分けて払ったりできる場合がある。",
+  "who": "減免は生活保護、大きな災害、特別の事情がある人など。猶予は災害・盗難、病気やけが、廃業・休業、事業の大きな損失などで一度に払えない人。",
+  "when": "減免は納期限まで（過ぎた分は対象外）。早めに相談",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "納税課（猶予）・市民税課（減免 076-220-2161）",
+  "tel": "076-220-2171",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeimuka/gyomuannai/2/9/23291.html",
+  "any": [
+   "down",
+   "lost",
+   "sick",
+   "quake",
+   "low"
+  ],
+  "all": [],
+  "income": false,
+  "note": "だまって滞納せず先に相談を。固定資産税の減免は資産税課（076-220-2151）。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "下記の理由で市税を一括納付できない場合は、1年以内に限り、徴収猶予（分割納付）を受けられる場合があります。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeimuka/gyomuannai/2/9/23291.html"
+   },
+   {
+    "quote": "災害（火災・風水害など）を受け、又は盗難にあったとき。 本人若しくは家族が病気にかかったり、負傷したとき。 事業を廃止又は休止したとき。 事業に著しい損失を受けたとき。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeimuka/gyomuannai/2/9/23291.html"
+   },
+   {
+    "quote": "減免・免除の対象となる主な事由 生活保護を受けている場合 災害により著しい被害を受けた場合 特別の事情がある場合",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shiminzeika/gyomuannai/1/1/01/4353.html"
+   },
+   {
+    "quote": "納期限までに申請することにより減免・免除となる場合があります。…納期限が過ぎた税額については、減免・免除の対象となりませんので、ご注意ください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shiminzeika/gyomuannai/1/1/01/4353.html"
+   },
+   {
+    "quote": "納税課…電話番号：076-220-2171",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeimuka/gyomuannai/2/9/23291.html"
+   },
+   {
+    "quote": "市民税課…電話番号：076-220-2161",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shiminzeika/gyomuannai/1/1/01/4353.html"
+   },
+   {
+    "quote": "1年以内に限り、徴収猶予（分割納付）／納期限までに申請／納税課 076-220-2171／市民税課 076-220-2161／資産税課 076-220-2151",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeimuka/gyomuannai/2/9/23291.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "nhk_menjo",
+  "name": "NHK受信料の免除",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "受信料が全額または半額免除",
+  "what": "条件に当てはまると、申請でNHKの受信料が0円か半額になる。親元をはなれて一人ぐらしをする学生も対象になる。",
+  "who": "全額：生活保護世帯、障害者手帳のある人がいて全員が市民税非課税の世帯、親と別に住む扶養中などの学生。半額：視覚・聴覚障害や重い障害のある世帯主。",
+  "when": "いつでも（申請が必要）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "NHK（受信料の窓口）",
+  "tel": "0570-077-077",
+  "url": "https://www.nhk-cs.jp/jushinryo/exemption_list.html",
+  "any": [
+   "disab",
+   "c18",
+   "low"
+  ],
+  "all": [],
+  "income": false,
+  "note": "市民税がかからないだけでは対象にならない（障害者手帳などの条件も必要）。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "「日本放送協会受信料免除基準」に該当する場合は、受信料の全額または半額が免除となります",
+    "url": "https://www.nhk-cs.jp/jushinryo/exemption_list.html"
+   },
+   {
+    "quote": "身体障害者手帳をお持ちの方がいる世帯で、かつ、世帯構成員全員が市町村民税（特別区民税含む）非課税の場合…親元などから離れて暮らしており、以下のいずれかにあてはまる学生 ●健康保険等の被扶養者である場合…前年の年間収入が１８７万円以下の場合",
+    "url": "https://www.nhk-cs.jp/jushinryo/exemption_list.html"
+   },
+   {
+    "quote": "免除の適用を受ける場合は、申請手続きが必要です。免除に該当する場合は、すみやかにお手続きをお願いいたします",
+    "url": "https://www.nhk-cs.jp/jushinryo/exemption_list.html"
+   },
+   {
+    "quote": "その他受信料に関するお電話 ご請求内容の確認や、ご意見ご要望など 0570-077-077 ※受付時間：午前9時～午後6時（土・日・祝日も受付）",
+    "url": "https://www.nhk-cs.jp/support/tel/"
+   },
+   {
+    "quote": "受信料の全額または半額が免除／親元などから離れて暮らしており…学生／0570-077-077 午前9時～午後6時",
+    "url": "https://www.nhk-cs.jp/jushinryo/exemption_list.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "gekirei",
+  "name": "国際・全国スポーツ大会の激励費",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "1人5千円〜5万円（令和8年4月〜新基準）",
+  "what": "予選を勝ちぬいて全国大会や国際大会に出る金沢市民に、市が激励のお金をわたす制度。",
+  "who": "市民の選手・監督・コーチ（大学生は金沢出身者も）。全国大会は予選のある小中高生・レディース大会などの団体に限る。中体連の大会や高校の部活は対象外。",
+  "when": "大会の3週間前までに電子申請。終わった大会は対象外",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "スポーツ振興課",
+  "tel": "076-220-2443",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23432.html",
+  "any": [
+   "sport"
+  ],
+  "all": [],
+  "income": false,
+  "note": "少年・レディース大会は原則クラブから申請。口座振込なしで窓口受け取り。1人年3回まで。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "（金額表の画像）オリンピック、世界選手権大会、アジア大会…国内1人30千円・国外1人50千円／上記大会以外の国際大会 国内1人10千円（チーム上限100千円）・国外1人30千円（チーム上限300千円）／都市対抗大会 1チーム50千円／スポーツ少年大会 団体に限る。1人５千円／レディース大会 団体に限る。1人５千円",
+    "url": "https://www4.city.kanazawa.lg.jp/material/images/group/25/HPgekirei.jpg"
+   },
+   {
+    "quote": "国際大会・全国大会に出場する金沢市民（※）で…金沢市内に居住している方、金沢市内に住民登録があり市外に居住している方。 なお、大学生については金沢市出身者を含みます。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23432.html"
+   },
+   {
+    "quote": "中学生については公益財団法人中学校体育連盟が主催する大会を除き、高校生については地域スポーツクラブ等で出場する大会に限る。…予選のある大会に限る（予選のない場合は、県協会長等の推薦をもって代える。）…１年度当たり３回までとする。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/images/group/25/HPgekirei.jpg"
+   },
+   {
+    "quote": "（大会の3週間前まで）金沢市電子申請サービスにて申請…※開催後の大会は対象外となりますので、ご留意ください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23432.html"
+   },
+   {
+    "quote": "スポーツ振興課…電話番号：076-220-2443",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23432.html"
+   },
+   {
+    "quote": "オリンピック等 国内1人30千円・国外1人50千円／その他の国際大会 1人10千円・30千円／都市対抗大会 1チーム50千円／スポーツ少年大会 団体に限る。1人５千円／レディース大会 団体に限る。1人５千円／（大会の3週間前まで）",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23432.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "houterasu",
+  "name": "法テラスの無料法律相談・弁護士費用の立替",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "相談無料（1件につき3回まで）",
+  "what": "借金・離婚・相続・労働などの悩みを弁護士に無料で相談できる。たのむときの費用も立てかえてもらい、利息なしの分割で返せる。",
+  "who": "収入と資産が基準以下の人。金沢なら1人世帯で手取り月18万2千円・預貯金180万円以下、2人で25万1千円・250万円以下がめやす（賞与ふくむ）。",
+  "when": "いつでも（予約制）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "法テラス石川",
+  "tel": "0570-078349",
+  "url": "https://www.houterasu.or.jp/site/soudan-tatekae/goriyounonagare.html",
+  "any": [
+   "down",
+   "low",
+   "other"
+  ],
+  "all": [],
+  "income": true,
+  "note": "1回30分。立替は審査あり・返済が必要。家賃などを払っていると基準がゆるむ。刑事事件は対象外。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "相談時間は１回30 分です。 同一の問題につき、３回まで無料で相談できます。",
+    "url": "https://www.houterasu.or.jp/site/soudan-tatekae/goriyounonagare.html"
+   },
+   {
+    "quote": "立替えた費用は、分割でのお支払いとなります。利息等はありません。",
+    "url": "https://www.houterasu.or.jp/site/soudan-tatekae/goriyou.html"
+   },
+   {
+    "quote": "上記以外の地域にお住いの場合の基準 家族人数 収入基準 資産基準 1人 182,000円 180万円以下 2人 251,000円 250万円以下 3人 272,000円 270万円以下 4人 299,000円 300万円以下",
+    "url": "https://www.houterasu.or.jp/site/soudan-tatekae/goriyounonagare.html"
+   },
+   {
+    "quote": "相談は原則として事前の予約が必要です。",
+    "url": "https://www.houterasu.or.jp/site/soudan-tatekae/goriyounonagare.html"
+   },
+   {
+    "quote": "法テラス石川：0570-078349（受付時間：平日9時から17時）",
+    "url": "https://www.houterasu.or.jp/site/chihoujimusho-ishikawa/"
+   },
+   {
+    "quote": "1人 182,000円 180万円以下 2人 251,000円 250万円以下／３回まで無料／利息等はありません／法テラス石川：0570-078349",
+    "url": "https://www.houterasu.or.jp/site/soudan-tatekae/goriyounonagare.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "hanzai_mimai",
+  "name": "犯罪被害者等見舞金・日常生活支援",
+  "by": "金沢市",
+  "cat": "くらし",
+  "amount": "見舞金10万〜30万円・転居費20万円まで",
+  "what": "犯罪で家族を亡くした人や大けがをした人、性犯罪の被害にあった人に見舞金を出し、家事・保育・引っこしの費用も助ける。",
+  "who": "事件のときに金沢市民だった人とその遺族。故意の犯罪で、警察などで被害が確認できること。",
+  "when": "見舞金は被害を知って2年以内（発生から7年以内）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "犯罪被害者等支援窓口（ダイバーシティ人権政策課）",
+  "tel": "076-220-2095",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/divercityjinkenseisakuka/gyomuannai/1/1_1/9257.html",
+  "any": [
+   "other"
+  ],
+  "all": [],
+  "income": false,
+  "note": "秘密は守られる。家事・保育・転居の支援は期限が別なので窓口へ。",
+  "checked": "2026-12-31",
+  "evidence": [
+   {
+    "quote": "遺族見舞金 30万円 重傷病見舞金 10万円 性犯罪被害見舞金 10万円…転居支援…1回あたり上限20万円 1つの事件について、2回まで",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/divercityjinkenseisakuka/gyomuannai/1/1_1/9257.html"
+   },
+   {
+    "quote": "故意に人の生命又は身体を害する犯罪行為が対象となります 犯罪被害を警察への照会等により客観的に確認できることが必要です 被害者が犯罪発生時に金沢市民であることが必要です",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/divercityjinkenseisakuka/gyomuannai/1/1_1/9257.html"
+   },
+   {
+    "quote": "犯罪被害の発生を知った日から２年を経過したとき、又は当該犯罪被害が発生した日から７年を経過したときは、することができない。",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/42/20241220hanzai-mimaikin.pdf"
+   },
+   {
+    "quote": "犯罪被害者等支援窓口（金沢市ダイバーシティ人権政策課内） 電話番号：076-220-2095",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/divercityjinkenseisakuka/gyomuannai/1/1_1/9257.html"
+   },
+   {
+    "quote": "遺族見舞金 30万円 重傷病見舞金 10万円 性犯罪被害見舞金 10万円／転居 1回あたり上限20万円／知った日から２年…発生した日から７年を経過したときは、することができない",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/divercityjinkenseisakuka/gyomuannai/1/1_1/9257.html",
+    "by": "別のAIによる照合"
+   }
+  ]
+ }
+]
