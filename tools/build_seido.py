@@ -7,6 +7,7 @@
   amount, what, who, when, deadline（YYYY-MM-DD か null。過ぎると画面から自動で消える）,
   before（払う前・工事の前などに申請が必要なら true）, beforeText（印の文を変えるときだけ）,
   auto（申請いらずなら true）, place, tel, url, any（どれか1つに当てはまれば出す）, all（全部に当てはまれば出す）,
+  any2（もう1組。any と any2 の両方から1つずつ当てはまれば出す）,
   grp（biz なら会社・お店・個人事業主向け）, kinds・inds（会社向けで、事業の形・仕事の種類が限られるとき）,
   status（next なら今は受付外）, season（例年の募集の時期。過去の例が見つからなければ「不明」）,
   income（所得の条件があれば true）, note, checked（公式で確かめた日）, evidence（根拠の引用）
@@ -21,7 +22,7 @@
 import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 IDX = os.path.join(HERE, '..', 'index.html')
-KEEP = ['id','name','by','cat','amount','what','who','when','deadline','before','beforeText','auto','place','tel','url','any','all','income','note','checked','grp','kinds','inds','status','season','start']
+KEEP = ['id','name','by','cat','amount','what','who','when','deadline','before','beforeText','auto','place','tel','url','any','all','income','note','checked','grp','kinds','inds','status','season','start','any2']
 TAGS = set('preg c0 c3 c6 c12 c15 c18 single old disab buy fix rent akiya move quake eco lost down skill leave sick low med kaigo die vax sport other b_it b_equip b_ad b_shop b_new b_start b_heir b_hire b_train b_wage b_care b_eco b_loan b_tax b_world b_event b_quake b_help'.split())
 KINDS = set('k_start k_solo k_corp k_org'.split()); INDS = set('i_shop i_food i_inn i_make i_build i_serv i_care i_culture i_farm'.split())
 CATS = ['子ども','住まい','医療','介護・高齢','障害','仕事','くらし']
@@ -125,7 +126,7 @@ def main():
         assert x['id'] not in ids, ('idが重複', x['id']); ids.add(x['id'])
         assert x['cat'] in (BCATS if x.get('grp') == 'biz' else CATS), (x['id'], x['cat'])
         assert set(x.get('kinds') or []) <= KINDS and set(x.get('inds') or []) <= INDS and x.get('status', 'open') in ('open', 'next'), x['id']
-        for t in x.get('any', []) + x.get('all', []): assert t in TAGS, (x['id'], t)
+        for t in x.get('any', []) + x.get('all', []) + x.get('any2', []): assert t in TAGS, (x['id'], t)
         for k in ('name','by','amount','what','who','when','place','url','checked'): assert x.get(k), (x['id'], k, 'が空')
     yp = os.path.join(HERE, 'seido_yomi.json'); Y = json.load(open(yp, encoding='utf-8')) if os.path.exists(yp) else {}
     used = {re.sub(r'\s+', ' ', x[k]).strip() for x in rows for k in FIELDS if x.get(k)}
