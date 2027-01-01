@@ -121,6 +121,7 @@ def dynamic_check(path):
     host = os.path.join(tmp, 'host.html')
     open(host, 'w').write('<!doctype html><html><body style="margin:0"><iframe id="f" src="site.html" '
                           'style="width:390px;height:844px;border:0"></iframe></body></html>')
+    os.environ.setdefault('WEBKIT_DISABLE_DMABUF_RENDERER', '1')  # 絵をかく部品がCPUと合わず落ちるのを防ぐ（点検の中身は同じ）
     d = webdriver.WebKitGTK(service=Service('/usr/bin/WebKitWebDriver'))
     try:
         d.set_window_size(500, 950)

@@ -38,6 +38,7 @@ def conv(text, st):
         dot = p.endswith('。'); q = p[:-1] if dot else p
         m = re.search(r'（[^（）]*）$', q); tail = m.group(0) if m else ''; q = q[:len(q)-len(tail)] if tail else q
         a = q
+        q = q.replace('れていない', 'れとらん')
         q = re.sub(r'(っ|し|い|え|け|せ|て|ね|べ|め|れ|き|び|み|り)ている', r'\1とる', q); q = q.replace('んでいる', 'んどる')
         q = q.replace('られない', 'れん') if re.search(r'(受け|借り|預け|見)られない$', q) else q
         q = re.sub(r'(受け|借り|預け|見)られる$', r'\1れる', q)
