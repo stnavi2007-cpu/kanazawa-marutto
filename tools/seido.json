@@ -713,7 +713,8 @@
   ],
   "any2": [
    "single",
-   "disab"
+   "disab",
+   "div"
   ]
  },
  {
@@ -767,7 +768,8 @@
   ],
   "any2": [
    "single",
-   "disab"
+   "disab",
+   "div"
   ]
  },
  {
@@ -1182,9 +1184,7 @@
    "c12",
    "c15"
   ],
-  "all": [
-   "single"
-  ],
+  "all": [],
   "income": false,
   "note": "先に弁護士と契約すると対象外。前に同じ助成を受けた人は原則対象外。予算がなくなると受けられない。",
   "checked": "2027-01-01",
@@ -1214,6 +1214,10 @@
     "url": "https://www4.city.kanazawa.lg.jp/kosodate_kyoiku/jidofukushi_hitorioyafukushi/hitorioyakateimukenosupport/26736.html",
     "by": "別のAIによる照合"
    }
+  ],
+  "any2": [
+   "single",
+   "div"
   ]
  },
  {
@@ -5522,7 +5526,8 @@
   "any": [
    "down",
    "low",
-   "other"
+   "other",
+   "div"
   ],
   "all": [],
   "income": true,
@@ -5599,6 +5604,450 @@
     "quote": "遺族見舞金 30万円 重傷病見舞金 10万円 性犯罪被害見舞金 10万円／転居 1回あたり上限20万円／知った日から２年…発生した日から７年を経過したときは、することができない",
     "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/divercityjinkenseisakuka/gyomuannai/1/1_1/9257.html",
     "by": "別のAIによる照合"
+   }
+  ]
+ },
+ {
+  "id": "haigusha_kojo",
+  "name": "配偶者控除・配偶者特別控除",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "所得から最大38万円（70歳以上は48万円）を引く",
+  "what": "夫や妻の収入が少ないとき、もう一人の所得税と住民税が安くなる。",
+  "who": "本人の所得が1,000万円以下で、夫か妻の所得が133万円以下（パートだけなら年収207万円以下）の人。事実婚や、家の商売の専従者として給料をもらう人は対象外。",
+  "when": "会社員は年末調整、自営業などは確定申告で。忘れた分は翌年1月1日から5年間、税務署へ",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm",
+  "any": [
+   "sp"
+  ],
+  "all": [],
+  "income": false,
+  "note": "満額は、パート年収169万円以下で本人の所得900万円以下のとき。70歳以上の48万円は相手の所得62万円以下だけ。所得税の2026年分の額で、住民税の額はもっと小さい。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "一般の控除対象配偶者 900万円以下 38万円／老人控除対象配偶者 48万円／62万円超133万円以下…配偶者特別控除",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm"
+   },
+   {
+    "quote": "パート収入が169万円以下の方の配偶者は…38万円の配偶者(特別)控除",
+    "url": "https://www.nta.go.jp/publication/pamph/koho/kurashi/html/02_2.htm"
+   }
+  ]
+ },
+ {
+  "id": "fuyo_kojo",
+  "name": "扶養控除・特定親族特別控除",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "1人につき所得から最大63万円を引く",
+  "what": "16歳以上の子や親などを養っていると、所得税と住民税が安くなる。",
+  "who": "生計が同じ16歳以上の家族（夫・妻は別の制度）の所得が62万円以下（給料だけなら年収136万円以下）の人。19〜22歳は、所得123万円以下（給料だけなら年収197万円以下）まで使える。",
+  "when": "会社員は年末調整、自営業などは確定申告で。忘れた分は翌年1月1日から5年間、税務署へ",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm",
+  "any": [
+   "c15",
+   "c18",
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "19〜22歳は63万円（所得85万円をこえると3万円まで下がる）、70歳以上は48万円（同居の親などは58万円）、ほかは38万円。仕送りで養う別居の家族も対象。所得税の2026年分の額で、住民税の額はもっと小さい。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "一般の控除対象扶養親族 38万円 特定扶養親族 63万円 老人扶養親族 同居老親等以外の者 48万円 同居老親等 58万円",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm"
+   }
+  ]
+ },
+ {
+  "id": "hitorioya_kojo",
+  "name": "ひとり親控除・寡婦控除",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "所得から35万円か27万円を引く",
+  "what": "ひとり親の人や、夫と死別・離婚した人の所得税と住民税が安くなる。",
+  "who": "所得500万円以下で、結婚や事実婚をしていない人。子を養うひとり親（父も未婚も）は35万円。ほかに、夫と死別した人、夫と離婚して養う家族がいる人は27万円。",
+  "when": "会社員は年末調整、自営業などは確定申告で。忘れた分は翌年1月1日から5年間、税務署へ",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1171.htm",
+  "any": [
+   "single",
+   "div",
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "養っている子の所得は62万円以下。父子家庭も使える。所得税の2026年分の額で、ひとり親控除は2027年分から38万円に上がる。住民税の額はこれより小さい。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "ひとり親控除 35万円／合計所得金額が500万円以下",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1171.htm"
+   },
+   {
+    "quote": "寡婦控除 27万円／夫と死別した後婚姻をしていない人…扶養親族の要件はありません",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1170.htm"
+   }
+  ]
+ },
+ {
+  "id": "shogai_kojo",
+  "name": "障害者控除（税金）",
+  "by": "国",
+  "cat": "障害",
+  "amount": "1人につき所得から27万〜75万円を引く",
+  "what": "本人や、養っている夫・妻・子・親などに障害があると、所得税と住民税が安くなる。",
+  "who": "障害者手帳を持つ人など。養っている家族の分は、その家族の所得が62万円以下のとき。16歳未満の子の分も使える。",
+  "when": "会社員は年末調整、自営業などは確定申告で。忘れた分は翌年1月1日から5年間、税務署へ",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1160.htm",
+  "any": [
+   "disab"
+  ],
+  "all": [],
+  "income": false,
+  "note": "重い障害（身体1・2級、精神1級など）は40万円、同居の家族なら75万円。手帳がない65歳以上も市の認定で使える場合あり。所得税の2026年分の額で、住民税の額はもっと小さい。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "障害者 27万円 特別障害者 40万円 同居特別障害者 75万円／16歳未満の扶養親族を有する場合においても適用",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1160.htm"
+   }
+  ]
+ },
+ {
+  "id": "nenkin_3go",
+  "name": "会社員の夫・妻に扶養される人の年金（第3号被保険者）",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "国民年金の保険料が0円",
+  "what": "会社員や公務員の夫・妻に扶養されている人は、保険料を払わずに国民年金に入れる。",
+  "who": "厚生年金に入る人に扶養されている20〜59歳の夫・妻。年収130万円未満などの条件あり。",
+  "when": "扶養に入った日から14日以内に、相手の会社へ届ける",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "入るときは相手の会社、外れたときは市役所 保険年金課（電話はねんきん加入者ダイヤル）",
+  "tel": "0570-003-004",
+  "url": "https://www.nenkin.go.jp/service/kokunen/kanyu/20140710-04.html",
+  "any": [
+   "sp"
+  ],
+  "all": [],
+  "income": false,
+  "note": "相手の退職・65歳、離婚、自分の収入増で扶養を外れたら、市役所で切りかえの届け出がいる（自分が厚生年金に入るときは会社がする）。忘れると未納になる。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "扶養されることになった日から14日以内に…配偶者の勤務している会社に提出…保険料を納める必要はありません",
+    "url": "https://www.nenkin.go.jp/section/faq/kokunen/seido/kanyu/haigusha/20130322.html"
+   }
+  ]
+ },
+ {
+  "id": "nenkin_bunkatsu",
+  "name": "離婚したときの年金分割",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "結婚していた間の厚生年金の記録を分ける",
+  "what": "離婚したとき、結婚していた間の相手の厚生年金の記録を分けてもらい、自分の年金を増やせる。",
+  "who": "結婚していた間に厚生年金の記録がある元の夫婦。扶養されていた期間（2008年4月以後）は、相手の同意なしで半分に分けられる。",
+  "when": "離婚の翌日から5年以内（2026年3月までの離婚は2年以内）",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "年金事務所（ねんきんダイヤル）",
+  "tel": "0570-05-1165",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/kyotsu/rikon/20140421-04.html",
+  "any": [
+   "div"
+  ],
+  "all": [],
+  "income": false,
+  "note": "ほかの期間は、話し合いか裁判所で割合を決める。相手が亡くなったときの期限は1か月以内。話し合いの分は、亡くなる前に割合が決まっていた場合だけ請求できる。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "離婚等をした日の翌日から起算して5年以内（令和8年4月1日前に離婚等をした場合は2年以内）",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/kyotsu/rikon/20140421-04.html"
+   },
+   {
+    "quote": "平成20年4月1日以後の…2分の1ずつ…当事者双方の合意は必要ありません",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/kyotsu/rikon/20140421-03.html"
+   }
+  ]
+ },
+ {
+  "id": "pre_ninkatsu",
+  "name": "プレ妊活健診（いしかわプレ妊活健診）",
+  "by": "金沢市",
+  "cat": "子ども",
+  "amount": "夫婦2人分の健診が無料（3万円相当）",
+  "what": "子どもがほしい夫婦が、本格的な妊活の前に、体の検査と専門家による妊娠の話を無料で受けられる。",
+  "who": "夫婦のどちらかが金沢市民で、妻が40歳未満の夫婦（事実婚もOK）。妻が30歳以上なら、結婚（事実婚の開始）から2年以内。前に受けた夫婦は対象外。",
+  "when": "健診の前に申請する。申請から約2週間で受診券が届き、それから病院を予約",
+  "deadline": null,
+  "before": true,
+  "auto": false,
+  "place": "健康政策課",
+  "tel": "076-220-2233",
+  "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/9/1/7268.html",
+  "any": [
+   "sp",
+   "preg"
+  ],
+  "all": [],
+  "income": false,
+  "note": "妻の年齢と結婚からの年数は、健診を受ける日で見る。検査項目にない検査は有料。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "3万円相当の検査が無料で受けられます。／※ただし、検査項目に含まれない検査を受ける場合は、別途費用が発生します。",
+    "url": "https://www.pref.ishikawa.lg.jp/kosodate/05boshi/preninkatsu.html"
+   },
+   {
+    "quote": "金沢市に住所を有し（夫婦の一方でも可）、妻の年齢が40歳未満の夫婦（事実婚を含む）／妻の年齢が30歳以上の場合、婚姻日（事実婚の場合は事実婚開始日）から2年以内であること／過去に金沢市または県内他市町のプレ妊活健診を受けたことのない夫婦",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/9/1/7268.html"
+   },
+   {
+    "quote": "健診日時点で以下の全てに該当する方",
+    "url": "https://www.pref.ishikawa.lg.jp/kosodate/05boshi/preninkatsu.html"
+   },
+   {
+    "quote": "申請から約2週間後に、受診券が自宅へ届く／医療機関への予約は、受診券が届いてから行ってください。",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/9/1/7268.html"
+   },
+   {
+    "quote": "健康政策課 電話番号：076-220-2233",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenkoseisakuka/gyomuannai/9/1/7268.html"
+   }
+  ]
+ },
+ {
+  "id": "kakyu_nenkin",
+  "name": "加給年金（老齢厚生年金の家族の加算）",
+  "by": "国",
+  "cat": "介護・高齢",
+  "amount": "65歳未満の夫か妻がいると年42万3,700円",
+  "what": "厚生年金を長くかけた人が65歳になったとき、養っている年下の夫や妻、子がいると年金が増える。",
+  "who": "厚生年金に20年以上入り、65歳未満の夫か妻、または18歳になった年度末までの子（障害1・2級は20歳未満）を養う人。相手の前年の年収が850万円未満か、所得が655万5千円未満のこと。",
+  "when": "65歳で年金を請求するとき。あとから条件に合った人も届け出が必要",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "ねんきんダイヤル",
+  "tel": "0570-05-1165",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kakyu-hurikae/20150401.html",
+  "any": [
+   "old"
+  ],
+  "all": [],
+  "income": false,
+  "note": "子は1人24万3,800円（3人目から8万1,300円）。相手が厚生年金20年以上の年金をもらう権利を持つ間や、障害年金を受ける間は止まる。受け取りを遅らせて待つ間も出ない。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "加給年金額（令和8年4月から） 配偶者 243,800円／昭和18年4月2日以後 179,900円 423,700円／1人目・2人目の子 各243,800円／3人目以降の子 各81,300円",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kakyu-hurikae/20150401.html"
+   },
+   {
+    "quote": "厚生年金保険の被保険者期間が20年（※）以上ある方が、65歳到達時点（または定額部分支給開始年齢に到達した時点）で、その方に生計を維持されている配偶者または子がいるときに加算されます。／配偶者 65歳未満であること／18歳到達年度の末日までの間の子または1級・2級の障害の状態にある20歳未満の子",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kakyu-hurikae/20150401.html"
+   },
+   {
+    "quote": "収入要件を満たしていること。（前年の収入が850万円未満であること。または所得が655万5千円未満であること。）",
+    "url": "https://www.nenkin.go.jp/service/yougo/sagyo/20160824.html"
+   },
+   {
+    "quote": "加給年金額加算のためには、届出が必要です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kakyu-hurikae/20150401.html"
+   },
+   {
+    "quote": "「老齢厚生年金・退職共済年金 加給年金額加算開始事由該当届」の提出が必要です。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/rourei/jukyu/20140421-27.html"
+   },
+   {
+    "quote": "受け取る権利がある場合（在職により支給停止となっている場合等）は、配偶者加給年金額は支給停止されます。／障害年金を受けられる間は、配偶者加給年金額は支給停止されます。",
+    "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kakyu-hurikae/20150401.html"
+   },
+   {
+    "quote": "繰下げ待機期間（年金を受け取っていない期間）中は、加給年金額や振替加算を受け取ることができません。",
+    "url": "https://www.nenkin.go.jp/service/pamphlet/kyufu.files/LK03.pdf"
+   },
+   {
+    "quote": "「ねんきんダイヤル」 0570-05-1165（ナビダイヤル）",
+    "url": "https://www.nenkin.go.jp/section/tel/toiawase_ippan.html"
+   }
+  ]
+ },
+ {
+  "id": "konpass",
+  "name": "婚パス（石川しあわせ婚応援パスポート）",
+  "by": "石川県",
+  "cat": "くらし",
+  "amount": "協賛のお店で割引や記念品など",
+  "what": "結婚する予定の2人や新婚の夫婦が協賛のお店で見せると、割引などの特典を受けられるパスポート。",
+  "who": "2年以内に結婚届を出す予定の2人か、出してから2年以内の夫婦。どちらか1人が石川県に住んでいること（結婚前なら、結婚届から2年以内に住む予定でもよい）。年齢の制限なし。",
+  "when": "結婚届を出す前か、出してから2年以内にホームページで取る",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "いしかわ結婚支援センター",
+  "tel": "076-255-1535",
+  "url": "https://www.i-oyacomi.net/konpass/about/",
+  "any": [
+   "sp"
+  ],
+  "all": [],
+  "income": false,
+  "note": "使えるのは、結婚前に取れば発行日から2年、新婚なら結婚届を出した日から2年。特典は店ごとにちがう。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "特典サービスは、割引、ポイント付与、記念品プレゼント等となり、協賛店舗により独自に設定されます。",
+    "url": "https://www.i-oyacomi.net/konpass/about/"
+   },
+   {
+    "quote": "結婚を予定しているカップル（2年以内に婚姻届提出予定） → 「婚パス」発行日から2年／新婚夫婦（婚姻届提出後2年以内）→ 婚姻届提出日から2年",
+    "url": "https://www.i-oyacomi.net/konpass/about/"
+   },
+   {
+    "quote": "少なくともどちらか1人が石川県内に居住又は婚姻届提出後2年以内に県内に居住予定／少なくともどちらか1人が石川県内に居住／※年齢制限はありません。",
+    "url": "https://www.i-oyacomi.net/konpass/faq/"
+   },
+   {
+    "quote": "「婚パス」取得には、「婚パス用パスワード」が必要です。パスワードは石川県内での婚姻届提出時、もしくはホームページからの申請により、入手できます。",
+    "url": "https://www.i-oyacomi.net/konpass/about/"
+   },
+   {
+    "quote": "いしかわ結婚支援センター 公益財団法人いしかわ結婚・子育て支援財団 電話：076-255-1535",
+    "url": "https://www.i-oyacomi.net/konpass/about/"
+   }
+  ]
+ },
+ {
+  "id": "zoyo_haigusha",
+  "name": "贈与税の配偶者控除",
+  "by": "国",
+  "cat": "住まい",
+  "amount": "最高2,000万円まで贈与税がかからない",
+  "what": "長く連れそった夫婦の間で、住む家や土地、それを買うお金をあげたとき、贈与税が軽くなる。",
+  "who": "結婚して20年を過ぎた夫婦。もらった人が翌年3月15日までにその家に住み、その後も住み続ける見込みのこと。国内の住まいだけが対象。",
+  "when": "もらった年の翌年2月1日〜3月15日に贈与税の申告",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4452.htm",
+  "any": [
+   "sp"
+  ],
+  "all": [],
+  "income": false,
+  "note": "税金が0円でも申告が必要。ふつうの控除110万円も合わせて使える。同じ相手からは一生に1回だけ。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "贈与税の申告をすることにより基礎控除額110万円のほかに最高2,000万円まで控除（配偶者控除）できるという特例です。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4452.htm"
+   },
+   {
+    "quote": "夫婦の婚姻期間が20年を過ぎた後に贈与が行われたこと。／贈与を受けた年の翌年3月15日までに、…贈与を受けた者が現実に住んでおり、その後も引き続き住む見込みであること。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4452.htm"
+   },
+   {
+    "quote": "その婚姻期間が19年を超え20年未満であるときは、贈与税の配偶者控除の適用がない。",
+    "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/11.htm"
+   },
+   {
+    "quote": "もらった年の翌年の2月1日から3月15日までにすることになっています。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4429.htm"
+   },
+   {
+    "quote": "この特例の適用を受けるためには、一定の書類を添付して、贈与税の申告をすることが必要です。／配偶者控除は同じ配偶者からの贈与については一生に一度しか適用を受けることができません。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4452.htm"
+   },
+   {
+    "quote": "税務署代表番号へ 076-261-3221（代表電話番号）",
+    "url": "https://www.nta.go.jp/about/organization/kanazawa/location/ishikawa/kanazawa/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "sozoku_haigusha",
+  "name": "相続税の配偶者の税額軽減",
+  "by": "国",
+  "cat": "くらし",
+  "amount": "1億6千万円か法定相続分まで相続税0円",
+  "what": "亡くなった人の夫や妻が受けつぐ財産は、1億6千万円か法律で決まった取り分の、多いほうまで相続税がかからない。",
+  "who": "亡くなった人の夫か妻で、遺産分けや遺言で実際に財産を受けついだ人。結婚届を出していない内縁の人は対象外。",
+  "when": "亡くなったと知った日の翌日から10か月以内に相続税の申告",
+  "deadline": null,
+  "before": false,
+  "auto": false,
+  "place": "金沢税務署",
+  "tel": "076-261-3221",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4158.htm",
+  "any": [
+   "die"
+  ],
+  "all": [],
+  "income": false,
+  "note": "これで税金が0円になる人も申告が必要。期限までに分けていない財産は対象外だが、見込書を出し、期限から3年以内に分けて、分けた日の翌日から4か月以内に手続きすれば使える。遺産が3,000万円＋600万円×相続する人の数以下なら、申告はいらない。",
+  "checked": "2027-01-01",
+  "evidence": [
+   {
+    "quote": "次の金額のどちらか多い金額までは配偶者に相続税はかからないという制度です。／（1） 1億6千万円（2） 配偶者の法定相続分相当額",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4158.htm"
+   },
+   {
+    "quote": "配偶者が遺産分割や遺贈により実際に取得した正味の遺産額",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4158.htm"
+   },
+   {
+    "quote": "婚姻の届出をしていないいわゆる内縁関係にある者は、当該配偶者には該当しない",
+    "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/06.htm"
+   },
+   {
+    "quote": "相続税の申告は、被相続人が死亡したことを知った日（通常の場合は、被相続人の死亡の日）の翌日から10か月以内に行うことになっています。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4205.htm"
+   },
+   {
+    "quote": "納付すべき相続税額が「０」となる人であっても、…相続税の申告書に…一定の書類を添付して提出する必要があります。",
+    "url": "https://www.keisan.nta.go.jp/oshirase/sozoku/yohihantei/yohihantei/haigusha.html"
+   },
+   {
+    "quote": "「申告期限後3年以内の分割見込書」を添付した上で、申告期限までに分割されなかった財産について申告期限から3年以内に分割したときは、税額軽減の対象になります。",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4158.htm"
+   },
+   {
+    "quote": "3,000万円＋600万円×法定相続人の数＝基礎控除額／正味の遺産額が基礎控除額を超えない場合には、相続税はかかりません。",
+    "url": "https://www.nta.go.jp/publication/pamph/koho/kurashi/html/05_5.htm"
+   },
+   {
+    "quote": "税務署代表番号へ 076-261-3221（代表電話番号）",
+    "url": "https://www.nta.go.jp/about/organization/kanazawa/location/ishikawa/kanazawa/index.htm"
    }
   ]
  },

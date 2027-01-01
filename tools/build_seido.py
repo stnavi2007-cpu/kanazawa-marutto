@@ -23,7 +23,7 @@ import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 IDX = os.path.join(HERE, '..', 'index.html')
 KEEP = ['id','name','by','cat','amount','what','who','when','deadline','before','beforeText','auto','place','tel','url','any','all','income','note','checked','grp','kinds','inds','status','season','start','any2']
-TAGS = set('preg c0 c3 c6 c12 c15 c18 single old disab buy fix rent akiya move quake eco lost down skill leave sick low med kaigo die vax sport other b_it b_equip b_ad b_shop b_new b_start b_heir b_hire b_train b_wage b_care b_eco b_loan b_tax b_world b_event b_quake b_help'.split())
+TAGS = set('sp div preg c0 c3 c6 c12 c15 c18 single old disab buy fix rent akiya move quake eco lost down skill leave sick low med kaigo die vax sport other b_it b_equip b_ad b_shop b_new b_start b_heir b_hire b_train b_wage b_care b_eco b_loan b_tax b_world b_event b_quake b_help'.split())
 KINDS = set('k_start k_solo k_corp k_org'.split()); INDS = set('i_shop i_food i_inn i_make i_build i_serv i_care i_culture i_farm'.split())
 CATS = ['子ども','住まい','医療','介護・高齢','障害','仕事','くらし']
 BCATS = ['設備・IT','売る・広げる','始める・継ぐ','人を雇う・育てる','省エネ','お金を借りる・税','文化・スポーツ','相談']  # 会社・お店向け（grp が biz の件）
